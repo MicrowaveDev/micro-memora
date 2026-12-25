@@ -39,6 +39,10 @@ Report top-1 and top-3 hits, wrong first results, false positives and abstention
 
 [Offline report](m2.md) and [replay](../README.md#replay-m2). With 44 calibration and 120 held-out queries, displayed top-three hits were 11/84 lexical, 53/84 E5 and 55/84 hybrid. False positives were 14/36, 17/36 and 19/36 respectively. Both semantic methods passed the latency gate but failed both quality gates. Keep M3 on hold. M2 replay reproduced all ranks and scores locally. The independent M1 probe again had zero changed lists and maximum absolute score deltas 0.000004574 dev and 0.000005053 test. Other operating systems and live Memora parity remain unchecked.
 
+### M2b — second offline split (#7)
+
+[Report and replay](m2b.md). No-go. Query centering retained M2 vector order but reduced displayed Russian top-three hits from 14/42 to zero. Overall FP fell from 14/36 to 1/36 with only 4/84 displayed hits. Search p95 was 3.164 ms. Replay matched all ranks and scores. The M1 probe had zero changed lists and maximum absolute score deltas 0.000004574 dev and 0.000005053 test.
+
 ## M3 — Hand off to the host
 
 After review, pin the accepted revision in Micro Trainer through Cargo and commit its lockfile. Test a standalone checkout without sibling repositories. The host owns model setup, optional library sync, company tags, full answers, translations, styles, GPT permissions and fallback policy. Keep the previous search available for rollback. The Live accordion can ship independently.
