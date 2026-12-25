@@ -1,0 +1,20 @@
+dev	stack	How does a stack remove elements?	Pop takes the most recently pushed item first.
+dev	deque	What makes a deque double ended?	Items can be inserted or removed at either end.
+dev	crop	What does image cropping change?	It discards the outer regions outside a selected rectangle.
+dev	scale	How does image resizing work?	Resample pixels to new dimensions while retaining the whole scene.
+dev	lazy	Why load images lazily?	Delay fetching offscreen pictures until they approach the viewport.
+test	grid	What is CSS grid layout?	Place elements in two dimensions using rows and columns.
+test	flex	How does flexbox arrange children?	Distribute space along a single main axis in a row or column.
+test	bubble	How do browser events bubble?	After reaching the target an event travels up through ancestor elements.
+test	capture	What happens during event capture?	An event passes down from the root toward the target before target handlers run.
+test	debounce	Why debounce user input?	Restart a timer on each keystroke and call the handler after a quiet period.
+test	throttle	How does throttling limit scroll handlers?	Allow at most one call per interval even during continuous scrolling.
+test	sprite	What is a CSS sprite?	Combine small icons into one sheet and show a region by shifting the background.
+test	vector	How do vector graphics stay sharp?	Redraw geometric paths at the requested size without enlarging a bitmap.
+test	alt	Why add alternative text to an image?	A screen reader can speak a description when a picture cannot be seen.
+test	label	How do form labels help users?	Clicking an associated caption focuses the input and gives it an accessible name.
+test	session	When does session storage expire?	Data belongs to a tab and is cleared when that tab closes.
+test	local	How long does local storage persist?	Values survive browser restarts until explicitly removed or evicted.
+test	worker	Why use a web worker?	Run expensive computation on a background thread to keep the interface responsive.
+test	service	How can a service worker enable offline browsing?	Intercept page requests and return saved responses when disconnected.
+test	blank	Who maintains the sprite sheet?

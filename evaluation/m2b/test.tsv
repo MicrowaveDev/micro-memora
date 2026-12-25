@@ -1,0 +1,60 @@
+grid	paraphrase	How can I align tiles across both rows and columns?	Как выровнять плитки по строкам и столбцам одновременно?
+grid	speech	what is see ess ess grit layout	что такое си эс эс грид раз метка
+grid	near	Which layout controls two axes instead of a flex line?	Что управляет двумя осями вместо одной линии флекса?
+grid	missing	Which browser version first shipped CSS grid?	В какой версии браузера впервые появилась сетка CSS?
+flex	paraphrase	How can I share free space along one axis?	Как распределить свободное место вдоль одной оси?
+flex	speech	how does flex box arrange child elements	как флекс бокс рас ставляет дочерние элементы
+flex	near	How does flexbox distribute space without a two dimensional grid?	Как флекс распределяет место без двумерной сетки?
+flex	missing	What is the default flex shrink factor?	Какой коэффициент сжатия по умолчанию у флекс элемента?
+bubble	paraphrase	Where does a click go after the target?	Куда идёт клик после целевого элемента?
+bubble	speech	how do events bub bull up	как всплы вают события
+bubble	near	Which direction does propagation take once capture and target are done?	Куда распространяется событие после захвата и целевой фазы?
+bubble	missing	Which events never bubble?	Какие события никогда не всплывают?
+capture	paraphrase	Which nodes receive the click before the target?	Какие узлы получают клик до целевого элемента?
+capture	speech	what happens in event cap chair	как идёт за хват события
+capture	near	Which phase descends the tree rather than bubbling up?	На какой фазе идём вниз по дереву вместо всплытия?
+capture	missing	How do I register a capture listener in code?	Как в коде зарегистрировать слушатель на фазе захвата?
+debounce	paraphrase	How can I wait until the user finishes typing?	Как дождаться пока пользователь перестанет печатать?
+debounce	speech	why dee bounce keyboard input	зачем де баунс при вводе
+debounce	near	Which timer resets on input instead of allowing periodic calls?	Какой таймер сбрасывается при вводе вместо периодических вызовов?
+debounce	missing	What debounce delay in milliseconds did we choose?	Сколько миллисекунд задержки выбрали для дебаунса?
+throttle	paraphrase	How can I cap calls while scrolling continuously?	Как ограничить частоту вызовов при непрерывной прокрутке?
+throttle	speech	how does throat ling work on scroll	как работает трот линг при скролле
+throttle	near	How do I keep periodic scroll updates without waiting for silence?	Как обновляться периодически при прокрутке без ожидания паузы?
+throttle	missing	Which package supplies our scroll throttle?	Какой пакет ограничивает частоту обработчика прокрутки в проекте?
+sprite	paraphrase	How can many icons share one background file?	Как разместить много иконок в одном фоновом файле?
+sprite	speech	what is a sea ess ess spright	что такое си эс эс сп райт
+sprite	near	How do I show one icon from a sheet without cropping the file?	Как показать одну иконку из набора без обрезки файла?
+sprite	missing	Who updates the CSS sprite sheet?	Кто обновляет таблицу спрайтов CSS?
+vector	paraphrase	Why do paths look crisp when zoomed in?	Почему контуры остаются чёткими при увеличении?
+vector	speech	how do vect or graphics stay sharp	почему век торная графика не размывается
+vector	near	What avoids pixelation unlike resizing a bitmap?	Что позволяет избежать пикселизации в отличие от увеличения растра?
+vector	missing	Which editor created our vector graphics?	В каком редакторе сделали нашу векторную графику?
+alt	paraphrase	How can a blind visitor hear what a picture depicts?	Как незрячему посетителю узнать что на фотографии?
+alt	speech	why add all text to images	для чего аль т текст у картинки
+alt	near	What describes a photo to readers instead of naming a form field?	Что описывает фото для программы чтения вместо подписи поля формы?
+alt	missing	What is our character limit for alternative text?	Сколько символов разрешено в альтернативном тексте у нас?
+label	paraphrase	Why can clicking a caption focus the field?	Почему щелчок по подписи переводит фокус в поле?
+label	speech	how do four m labels help	как помогают мет ки формы
+label	near	What names an input rather than describing an image?	Что задаёт имя полю ввода вместо описания картинки?
+label	missing	Which font do form labels use?	Каким шрифтом набраны подписи формы?
+session	paraphrase	What happens to tab scoped data on close?	Что происходит с данными вкладки при её закрытии?
+session	speech	when does sesh un storage expire	когда очищается сешн сто радж
+session	near	Which store ends with the tab instead of surviving restarts?	Какое хранилище исчезает с вкладкой вместо сохранения после перезапуска?
+session	missing	What is the session storage quota in megabytes?	Сколько мегабайт выделено для хранилища сеанса?
+local	paraphrase	Where can values survive reopening the browser?	Где значения переживут повторное открытие браузера?
+local	speech	how long does low cal storage last	как долго живёт ло кал сторидж
+local	near	What persists between restarts unlike tab storage?	Что сохраняется между перезапусками в отличие от хранилища вкладки?
+local	missing	Which key holds the theme in local storage?	По какому ключу хранится тема в локальном хранилище?
+worker	paraphrase	How can I run heavy calculations without freezing the page?	Как выполнять тяжёлые расчёты без зависания страницы?
+worker	speech	why use a web work her	зачем нужен веб вор кер
+worker	near	Which worker offloads computation instead of intercepting requests?	Какой воркер разгружает вычисления вместо перехвата запросов?
+worker	missing	How many web workers may a tab spawn?	Сколько веб воркеров разрешено запустить во вкладке?
+service	paraphrase	How can a page serve saved responses without internet?	Как страница отдаёт сохранённые ответы без интернета?
+service	speech	how does a serve is worker work offline	как сервис вор кер работает офлайн
+service	near	Which worker intercepts requests rather than running calculations?	Какой воркер перехватывает запросы вместо выполнения расчётов?
+service	missing	What is our service worker update schedule?	По какому расписанию обновляется наш сервис воркер?
+-	unrelated	How do I repair a bicycle chain?	Как починить велосипедную цепь?
+-	unrelated	Which spices go into mulled wine?	Какие специи кладут в глинтвейн?
+-	unrelated	Why do tides change?	Почему меняются приливы?
+-	unrelated	When should roses be pruned?	Когда обрезать розы?

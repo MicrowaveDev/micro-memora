@@ -1,0 +1,22 @@
+stack	paraphrase	Which item comes off the top after a push?	Что снимется с вершины сразу после добавления?
+stack	speech	how do you pop a st ack	как снимают элемент со стекаа
+stack	near	Which end of a stack can I pop from unlike a deque?	С какого конца можно извлекать из стека в отличие от дека?
+stack	missing	What is the stack capacity in bytes?	Сколько байт вмещает стек?
+deque	paraphrase	Which container accepts inserts at both ends?	Какая структура допускает вставку с двух сторон?
+deque	speech	can i remove from either side of a deck queue	можно ли удалять с двух концов дэ ка
+deque	near	How does a deque extend a stack's removal options?	Какие варианты удаления добавляет дек по сравнению со стеком?
+deque	missing	Which library implements our deque?	Из какой библиотеки взяли дек?
+crop	paraphrase	How can I cut the borders off a photo?	Как отрезать поля у фотографии?
+crop	speech	what does image cropp ing do	что делает об резка фото
+crop	near	Which edit loses the edges instead of scaling everything?	Какая правка убирает края вместо изменения масштаба?
+crop	missing	What crop ratio is required for avatars?	Какие пропорции нужны при обрезке аватара?
+scale	paraphrase	How can I shrink a picture without losing the edges?	Как уменьшить картинку и оставить края?
+scale	speech	how to re size a whole photo	как из менить размер всего снимка
+scale	near	What happens to pixels during resizing instead of cropping?	Что происходит с пикселями при масштабировании вместо обрезки?
+scale	missing	Which interpolation filter is used for resizing?	Каким фильтром интерполируют при изменении размера?
+lazy	paraphrase	When should pictures below the fold be fetched?	Когда загружать картинки за пределами экрана?
+lazy	speech	why use lay zee image loading	зачем лени вая загрузка картинок
+lazy	near	Can I postpone image downloads instead of reducing dimensions?	Как отложить загрузку фото вместо уменьшения размера?
+lazy	missing	How many pixels ahead does lazy loading start?	За сколько пикселей начинается ленивая загрузка?
+-	unrelated	When do cranes migrate south?	Когда журавли улетают на юг?
+-	unrelated	How do I roast chestnuts?	Как запечь каштаны?
