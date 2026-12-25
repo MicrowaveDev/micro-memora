@@ -1,0 +1,133 @@
+lang	group	gold	query	method	raw	scores	shown	search_us	answer_us
+en	paraphrase	pool/q	Can we recycle sessions to the database?	lex				17	-
+en	paraphrase	pool/q	Can we recycle sessions to the database?	vector	pool/q,size/q,lock/q	0.8246320176900678,0.8134125802676763,0.8099614115517211	pool/q,size/q,lock/q	5238	5240
+en	paraphrase	pool/q	Can we recycle sessions to the database?	hybrid	pool/q,size/q,lock/q	0.8246320176900678,0.8134125802676763,0.8099614115517211	pool/q,size/q,lock/q	4171	4171
+ru	paraphrase	pool/q	Как повторно использовать подключения к базе?	lex				21	-
+ru	paraphrase	pool/q	Как повторно использовать подключения к базе?	vector	pool/q,blue/q,lock/q	0.8129641672546866,0.7819897923982009,0.7749881458097686	pool/q	4698	4698
+ru	paraphrase	pool/q	Как повторно использовать подключения к базе?	hybrid	pool/q,blue/q,lock/q	0.8129641672546866,0.7819897923982009,0.7749881458097686	pool/q	4013	4013
+en	speech	pool/q	what is connection pull	lex	pool/q	40	pool/q	22	22
+en	speech	pool/q	what is connection pull	vector	pool/q,trace/q,fan/q	0.8455764579053698,0.8054685741616674,0.7916883506952886	pool/q,trace/q	4368	4369
+en	speech	pool/q	what is connection pull	hybrid	pool/q,trace/q,fan/q	0.8855764579053699,0.8054685741616674,0.7916883506952886	pool/q,trace/q	3483	3483
+ru	speech	pool/q	зачем коннекшен пулл	lex				19	-
+ru	speech	pool/q	зачем коннекшен пулл	vector	pool/q,flag/q,trace/q	0.8097266611525282,0.7714924085776784,0.7714174764246478	pool/q	3924	3925
+ru	speech	pool/q	зачем коннекшен пулл	hybrid	pool/q,flag/q,trace/q	0.8097266611525282,0.7714924085776784,0.7714174764246478	pool/q	3790	3790
+en	near	pool/q	Which pool avoids database handshakes rather than thread creation?	lex	thread/q,pool/q	36,16	thread/q	19	19
+en	near	pool/q	Which pool avoids database handshakes rather than thread creation?	vector	pool/q,thread/q,lock/q	0.8584266892127339,0.845560132451796,0.7939641491368787	pool/q,thread/q	7577	7578
+en	near	pool/q	Which pool avoids database handshakes rather than thread creation?	hybrid	thread/q,pool/q,lock/q	0.881560132451796,0.8744266892127339,0.7939641491368787	thread/q,pool/q	5656	5656
+ru	near	pool/q	Какой пул экономит на установке соединений вместо создания потоков?	lex				28	-
+ru	near	pool/q	Какой пул экономит на установке соединений вместо создания потоков?	vector	pool/q,thread/q,lock/q	0.774887508287195,0.7699386214741274,0.7614492607395883		7803	-
+ru	near	pool/q	Какой пул экономит на установке соединений вместо создания потоков?	hybrid	pool/q,thread/q,lock/q	0.774887508287195,0.7699386214741274,0.7614492607395883		6369	-
+en	missing	-	What is the default connection pool capacity?	lex	pool/q,thread/q	57,33	pool/q	18	18
+en	missing	-	What is the default connection pool capacity?	vector	pool/q,thread/q,flag/q	0.8268858865932843,0.7808065723302393,0.7756210148931065	pool/q	4971	4971
+en	missing	-	What is the default connection pool capacity?	hybrid	pool/q,thread/q,flag/q	0.8838858865932844,0.8138065723302393,0.7756210148931065	pool/q,thread/q	4077	4077
+ru	missing	-	Какой лимит соединений в пуле по умолчанию?	lex				21	-
+ru	missing	-	Какой лимит соединений в пуле по умолчанию?	vector	pool/q,metric/q,flag/q	0.7613896910773432,0.7507698668952699,0.7483617054885219		5776	-
+ru	missing	-	Какой лимит соединений в пуле по умолчанию?	hybrid	pool/q,metric/q,flag/q	0.7613896910773432,0.7507698668952699,0.7483617054885219		4851	-
+en	paraphrase	thread/q	Why keep worker threads around between jobs?	lex	thread/q,flag/q,merge/q	25,22,22		14	-
+en	paraphrase	thread/q	Why keep worker threads around between jobs?	vector	thread/q,work/q,write/q	0.8767505078036674,0.8707610325740059,0.8447683796050461	thread/q,work/q,write/q	5357	5359
+en	paraphrase	thread/q	Why keep worker threads around between jobs?	hybrid	thread/q,work/q,write/q	0.9017505078036674,0.892761032574006,0.8647683796050462	thread/q,work/q,write/q	4973	4973
+ru	paraphrase	thread/q	Зачем сохранять рабочие потоки между заданиями?	lex				24	-
+ru	paraphrase	thread/q	Зачем сохранять рабочие потоки между заданиями?	vector	lock/q,write/q,thread/q	0.7966104188068442,0.7890534922924887,0.776885326113616		4933	-
+ru	paraphrase	thread/q	Зачем сохранять рабочие потоки между заданиями?	hybrid	lock/q,write/q,thread/q	0.7966104188068442,0.7890534922924887,0.776885326113616		4864	-
+en	speech	thread/q	tell me about the threat pool	lex	thread/q,pool/q	66,28	thread/q	18	18
+en	speech	thread/q	tell me about the threat pool	vector	pool/q,thread/q,lock/q	0.8262541326985932,0.8157555887780871,0.7975285154023154	pool/q,thread/q	4685	4685
+en	speech	thread/q	tell me about the threat pool	hybrid	thread/q,pool/q,lock/q	0.881755588778087,0.8542541326985932,0.7975285154023154	thread/q,pool/q	5248	5248
+ru	speech	thread/q	что такое тред пол	lex				22	-
+ru	speech	thread/q	что такое тред пол	vector	thread/q,trace/q,pool/q	0.7804997261308798,0.7639707734655931,0.7538983782331273		4860	-
+ru	speech	thread/q	что такое тред пол	hybrid	thread/q,trace/q,pool/q	0.7804997261308798,0.7639707734655931,0.7538983782331273		5601	-
+en	near	thread/q	Which pool runs jobs instead of holding database sessions?	lex	thread/q,pool/q	20,18		20	-
+en	near	thread/q	Which pool runs jobs instead of holding database sessions?	vector	thread/q,pool/q,size/q	0.845564464722954,0.8344191602260322,0.7886880273391721	thread/q,pool/q	5609	5610
+en	near	thread/q	Which pool runs jobs instead of holding database sessions?	hybrid	thread/q,pool/q,size/q	0.865564464722954,0.8524191602260323,0.7886880273391721	thread/q,pool/q	5318	5318
+ru	near	thread/q	Какой пул выполняет задачи вместо хранения подключений?	lex				25	-
+ru	near	thread/q	Какой пул выполняет задачи вместо хранения подключений?	vector	thread/q,pool/q,flag/q	0.7951989042760311,0.7843323604650392,0.7773882496272758		6214	-
+ru	near	thread/q	Какой пул выполняет задачи вместо хранения подключений?	hybrid	thread/q,pool/q,flag/q	0.7951989042760311,0.7843323604650392,0.7773882496272758		5723	-
+en	missing	-	How many threads does our pool have?	lex	thread/q,pool/q	57,25	thread/q	18	18
+en	missing	-	How many threads does our pool have?	vector	thread/q,metric/q,pool/q	0.854478238334401,0.7849506769659981,0.7837353802013678	thread/q	4523	4524
+en	missing	-	How many threads does our pool have?	hybrid	thread/q,pool/q,metric/q	0.911478238334401,0.8087353802013678,0.7849506769659981	thread/q,pool/q	4495	4495
+ru	missing	-	Сколько потоков в нашем пуле?	lex				21	-
+ru	missing	-	Сколько потоков в нашем пуле?	vector	thread/q,blue/q,pool/q	0.742542270624619,0.739909301571079,0.7337632791853824		4718	-
+ru	missing	-	Сколько потоков в нашем пуле?	hybrid	thread/q,blue/q,pool/q	0.742542270624619,0.739909301571079,0.7337632791853824		4048	-
+en	paraphrase	size/q	How can an index alone answer a query?	lex	size/q	28		17	-
+en	paraphrase	size/q	How can an index alone answer a query?	vector	size/q,sort/q,merge/q	0.8773170409279888,0.8342917898125574,0.8274762792814394	size/q,sort/q,merge/q	5225	5226
+en	paraphrase	size/q	How can an index alone answer a query?	hybrid	size/q,sort/q,merge/q	0.9053170409279888,0.8342917898125574,0.8274762792814394	size/q,sort/q,merge/q	4894	4895
+ru	paraphrase	size/q	Когда достаточно прочитать только индекс?	lex				24	-
+ru	paraphrase	size/q	Когда достаточно прочитать только индекс?	vector	size/q,lock/q,read/q	0.7953865337545091,0.776349876655456,0.7738913528230317		3820	-
+ru	paraphrase	size/q	Когда достаточно прочитать только индекс?	hybrid	size/q,lock/q,read/q	0.7953865337545091,0.776349876655456,0.7738913528230317		4378	-
+en	speech	size/q	what is covering in decks	lex	size/q	40	size/q	17	17
+en	speech	size/q	what is covering in decks	vector	size/q,lock/q,sort/q	0.8310764866615734,0.7983634813101264,0.7945014130255623	size/q	3644	3645
+en	speech	size/q	what is covering in decks	hybrid	size/q,lock/q,sort/q	0.8710764866615734,0.7983634813101264,0.7945014130255623	size/q	4476	4477
+ru	speech	size/q	что хранит покрывающий индэкс	lex				20	-
+ru	speech	size/q	что хранит покрывающий индэкс	vector	size/q,sort/q,flag/q	0.7969428900173878,0.7916728230032138,0.7816519995295891		5777	-
+ru	speech	size/q	что хранит покрывающий индэкс	hybrid	size/q,sort/q,flag/q	0.7969428900173878,0.7916728230032138,0.7816519995295891		5048	-
+en	near	size/q	Which index skips table access even without sorting?	lex	size/q,sort/q	18,18		20	-
+en	near	size/q	Which index skips table access even without sorting?	vector	size/q,sort/q,expire/q	0.8802338608624782,0.8297943265609647,0.7999112965968929	size/q,sort/q	6611	6613
+en	near	size/q	Which index skips table access even without sorting?	hybrid	size/q,sort/q,expire/q	0.8982338608624783,0.8477943265609648,0.7999112965968929	size/q,sort/q	4704	4704
+ru	near	size/q	Какой индекс позволяет пропустить чтение таблицы без сортировки?	lex				23	-
+ru	near	size/q	Какой индекс позволяет пропустить чтение таблицы без сортировки?	vector	size/q,lock/q,sort/q	0.8055087019375848,0.7728869777547155,0.770935819712257	size/q	5368	5369
+ru	near	size/q	Какой индекс позволяет пропустить чтение таблицы без сортировки?	hybrid	size/q,lock/q,sort/q	0.8055087019375848,0.7728869777547155,0.770935819712257	size/q	5905	5905
+en	missing	-	How large is the covering index in bytes?	lex	size/q	57	size/q	16	16
+en	missing	-	How large is the covering index in bytes?	vector	size/q,sort/q,metric/q	0.8377388959505421,0.7854778592069918,0.7814421315987721	size/q	4352	4352
+en	missing	-	How large is the covering index in bytes?	hybrid	size/q,sort/q,metric/q	0.8947388959505421,0.7854778592069918,0.7814421315987721	size/q	4594	4594
+ru	missing	-	Сколько байтов занимает покрывающий индекс?	lex				18	-
+ru	missing	-	Сколько байтов занимает покрывающий индекс?	vector	sort/q,size/q,lock/q	0.7654737789342584,0.7645677605994141,0.7512744663207013		3743	-
+ru	missing	-	Сколько байтов занимает покрывающий индекс?	hybrid	sort/q,size/q,lock/q	0.7654737789342584,0.7645677605994141,0.7512744663207013		4245	-
+en	paraphrase	flag/q	How can I turn functionality on after shipping?	lex				14	-
+en	paraphrase	flag/q	How can I turn functionality on after shipping?	vector	flag/q,write/q,lock/q	0.8620475251573801,0.8324147042392324,0.8249374997839476	flag/q,write/q,lock/q	4927	4929
+en	paraphrase	flag/q	How can I turn functionality on after shipping?	hybrid	flag/q,write/q,lock/q	0.8620475251573801,0.8324147042392324,0.8249374997839476	flag/q,write/q,lock/q	4773	4773
+ru	paraphrase	flag/q	Как включать функции после поставки кода?	lex				19	-
+ru	paraphrase	flag/q	Как включать функции после поставки кода?	vector	flag/q,fan/q,write/q	0.8153815067500911,0.7781090320117705,0.776590362464162	flag/q	4725	4725
+ru	paraphrase	flag/q	Как включать функции после поставки кода?	hybrid	flag/q,fan/q,write/q	0.8153815067500911,0.7781090320117705,0.776590362464162	flag/q	3854	3854
+en	speech	flag/q	what are future flags	lex	flag/q	40	flag/q	13	14
+en	speech	flag/q	what are future flags	vector	flag/q,write/q,blue/q	0.798564547037796,0.772068366050321,0.7716713746703052		3051	-
+en	speech	flag/q	what are future flags	hybrid	flag/q,write/q,blue/q	0.838564547037796,0.772068366050321,0.7716713746703052	flag/q	2897	2898
+ru	speech	flag/q	что такое фича флаги флаки	lex				16	-
+ru	speech	flag/q	что такое фича флаги флаки	vector	flag/q,join/q,fan/q	0.7935664656702123,0.7415373472312542,0.7373520876939021		3389	-
+ru	speech	flag/q	что такое фича флаги флаки	hybrid	flag/q,join/q,fan/q	0.7935664656702123,0.7415373472312542,0.7373520876939021		3994	-
+en	near	flag/q	How can we disable a feature without switching environments?	lex	flag/q	22		15	-
+en	near	flag/q	How can we disable a feature without switching environments?	vector	flag/q,blue/q,lock/q	0.8819745700760925,0.8389729910494205,0.8174831941790682	flag/q,blue/q,lock/q	6578	6585
+en	near	flag/q	How can we disable a feature without switching environments?	hybrid	flag/q,blue/q,lock/q	0.9039745700760925,0.8389729910494205,0.8174831941790682	flag/q,blue/q,lock/q	4570	4570
+ru	near	flag/q	Как отключить функцию без переключения окружений?	lex				17	-
+ru	near	flag/q	Как отключить функцию без переключения окружений?	vector	flag/q,blue/q,lock/q	0.784784096454984,0.7782775353794338,0.7719202131873656		4881	-
+ru	near	flag/q	Как отключить функцию без переключения окружений?	hybrid	flag/q,blue/q,lock/q	0.784784096454984,0.7782775353794338,0.7719202131873656		4691	-
+en	missing	-	Which feature flag vendor do we use?	lex	flag/q,pool/q	44,22	flag/q	15	15
+en	missing	-	Which feature flag vendor do we use?	vector	flag/q,blue/q,lock/q	0.8489719155592279,0.7793363727237799,0.7759457483258567	flag/q	4006	4007
+en	missing	-	Which feature flag vendor do we use?	hybrid	flag/q,blue/q,lock/q	0.892971915559228,0.7793363727237799,0.7759457483258567	flag/q	4675	4676
+ru	missing	-	Кто поставляет нам сервис флагов функций?	lex				34	-
+ru	missing	-	Кто поставляет нам сервис флагов функций?	vector	flag/q,trace/q,fan/q	0.7862930374382121,0.7431992681143961,0.7427807831048245		5114	-
+ru	missing	-	Кто поставляет нам сервис флагов функций?	hybrid	flag/q,trace/q,fan/q	0.7862930374382121,0.7431992681143961,0.7427807831048245		4417	-
+en	paraphrase	sort/q	What happens to ties in stable ordering?	lex	sort/q	28		20	-
+en	paraphrase	sort/q	What happens to ties in stable ordering?	vector	sort/q,flag/q,merge/q	0.8310208911955268,0.7856901256022095,0.7855850088644365	sort/q	3834	3834
+en	paraphrase	sort/q	What happens to ties in stable ordering?	hybrid	sort/q,flag/q,merge/q	0.8590208911955268,0.7856901256022095,0.7855850088644365	sort/q	4025	4025
+ru	paraphrase	sort/q	Что будет с одинаковыми ключами при устойчивой сортировке?	lex				20	-
+ru	paraphrase	sort/q	Что будет с одинаковыми ключами при устойчивой сортировке?	vector	sort/q,lock/q,write/q	0.8343360022039245,0.7958583292568563,0.769914792321179	sort/q	4843	4843
+ru	paraphrase	sort/q	Что будет с одинаковыми ключами при устойчивой сортировке?	hybrid	sort/q,lock/q,write/q	0.8343360022039245,0.7958583292568563,0.769914792321179	sort/q	4820	4820
+en	speech	sort/q	what makes a stable sword	lex	sort/q	66	sort/q	14	14
+en	speech	sort/q	what makes a stable sword	vector	sort/q,lock/q,flag/q	0.8246938867813683,0.7961103092423545,0.7900455143154594	sort/q	3292	3292
+en	speech	sort/q	what makes a stable sword	hybrid	sort/q,lock/q,flag/q	0.8906938867813683,0.7961103092423545,0.7900455143154594	sort/q	3506	3506
+ru	speech	sort/q	что значит устойчивая сортировка сортировка	lex				17	-
+ru	speech	sort/q	что значит устойчивая сортировка сортировка	vector	sort/q,lock/q,size/q	0.7984630338844538,0.7868639664663477,0.7698134850488108		4516	-
+ru	speech	sort/q	что значит устойчивая сортировка сортировка	hybrid	sort/q,lock/q,size/q	0.7984630338844538,0.7868639664663477,0.7698134850488108		4225	-
+en	near	sort/q	Is equal key order preserved by a stable sort before a merge join?	lex	sort/q,merge/q,join/q	30,30,14		16	-
+en	near	sort/q	Is equal key order preserved by a stable sort before a merge join?	vector	sort/q,merge/q,join/q	0.8923057742997879,0.8455826408371409,0.8325432245471472	sort/q,merge/q,join/q	7097	7098
+en	near	sort/q	Is equal key order preserved by a stable sort before a merge join?	hybrid	sort/q,merge/q,join/q	0.9223057742997879,0.8755826408371409,0.8465432245471473	sort/q,merge/q,join/q	6297	6298
+ru	near	sort/q	Сохранит ли устойчивая сортировка порядок равных ключей перед соединением?	lex				30	-
+ru	near	sort/q	Сохранит ли устойчивая сортировка порядок равных ключей перед соединением?	vector	sort/q,lock/q,write/q	0.7973762211431781,0.7744778153765703,0.7473184273011827		7500	-
+ru	near	sort/q	Сохранит ли устойчивая сортировка порядок равных ключей перед соединением?	hybrid	sort/q,lock/q,write/q	0.7973762211431781,0.7744778153765703,0.7473184273011827		7286	-
+en	missing	-	What is the runtime of our stable sort?	lex	sort/q	57	sort/q	18	18
+en	missing	-	What is the runtime of our stable sort?	vector	sort/q,lock/q,metric/q	0.8515191177650607,0.79469010335692,0.7915771364519207	sort/q	4416	4417
+en	missing	-	What is the runtime of our stable sort?	hybrid	sort/q,lock/q,metric/q	0.9085191177650608,0.79469010335692,0.7915771364519207	sort/q	4463	4463
+ru	missing	-	Какова сложность нашей устойчивой сортировки?	lex				19	-
+ru	missing	-	Какова сложность нашей устойчивой сортировки?	vector	sort/q,lock/q,size/q	0.7795279657909322,0.7699040723586625,0.7534128028466205		4887	-
+ru	missing	-	Какова сложность нашей устойчивой сортировки?	hybrid	sort/q,lock/q,size/q	0.7795279657909322,0.7699040723586625,0.7534128028466205		5149	-
+en	unrelated	-	How do I glaze pottery?	lex				21	-
+en	unrelated	-	How do I glaze pottery?	vector	flag/q,blue/q,write/q	0.7917386598628448,0.7898538370653402,0.7810750436429832		4072	-
+en	unrelated	-	How do I glaze pottery?	hybrid	flag/q,blue/q,write/q	0.7917386598628448,0.7898538370653402,0.7810750436429832		3926	-
+ru	unrelated	-	Как покрыть керамику глазурью?	lex				20	-
+ru	unrelated	-	Как покрыть керамику глазурью?	vector	canary/q,lock/q,flag/q	0.7280851474879564,0.7261861573497698,0.724003335357516		4251	-
+ru	unrelated	-	Как покрыть керамику глазурью?	hybrid	canary/q,lock/q,flag/q	0.7280851474879564,0.7261861573497698,0.724003335357516		4546	-
+en	unrelated	-	Where do swallows migrate?	lex				18	-
+en	unrelated	-	Where do swallows migrate?	vector	flag/q,fan/q,merge/q	0.7745510277151232,0.7652877029772115,0.7636113753678724		4783	-
+en	unrelated	-	Where do swallows migrate?	hybrid	flag/q,fan/q,merge/q	0.7745510277151232,0.7652877029772115,0.7636113753678724		4966	-
+ru	unrelated	-	Куда улетают ласточки?	lex				21	-
+ru	unrelated	-	Куда улетают ласточки?	vector	metric/q,lock/q,canary/q	0.7405874734759789,0.7344196560316834,0.7264863620914067		4533	-
+ru	unrelated	-	Куда улетают ласточки?	hybrid	metric/q,lock/q,canary/q	0.7405874734759789,0.7344196560316834,0.7264863620914067		3577	-

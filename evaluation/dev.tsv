@@ -1,0 +1,22 @@
+pool	paraphrase	Can we recycle sessions to the database?	Как повторно использовать подключения к базе?
+pool	speech	what is connection pull	зачем коннекшен пулл
+pool	near	Which pool avoids database handshakes rather than thread creation?	Какой пул экономит на установке соединений вместо создания потоков?
+pool	missing	What is the default connection pool capacity?	Какой лимит соединений в пуле по умолчанию?
+thread	paraphrase	Why keep worker threads around between jobs?	Зачем сохранять рабочие потоки между заданиями?
+thread	speech	tell me about the threat pool	что такое тред пол
+thread	near	Which pool runs jobs instead of holding database sessions?	Какой пул выполняет задачи вместо хранения подключений?
+thread	missing	How many threads does our pool have?	Сколько потоков в нашем пуле?
+size	paraphrase	How can an index alone answer a query?	Когда достаточно прочитать только индекс?
+size	speech	what is covering in decks	что хранит покрывающий индэкс
+size	near	Which index skips table access even without sorting?	Какой индекс позволяет пропустить чтение таблицы без сортировки?
+size	missing	How large is the covering index in bytes?	Сколько байтов занимает покрывающий индекс?
+flag	paraphrase	How can I turn functionality on after shipping?	Как включать функции после поставки кода?
+flag	speech	what are future flags	что такое фича флаги флаки
+flag	near	How can we disable a feature without switching environments?	Как отключить функцию без переключения окружений?
+flag	missing	Which feature flag vendor do we use?	Кто поставляет нам сервис флагов функций?
+sort	paraphrase	What happens to ties in stable ordering?	Что будет с одинаковыми ключами при устойчивой сортировке?
+sort	speech	what makes a stable sword	что значит устойчивая сортировка сортировка
+sort	near	Is equal key order preserved by a stable sort before a merge join?	Сохранит ли устойчивая сортировка порядок равных ключей перед соединением?
+sort	missing	What is the runtime of our stable sort?	Какова сложность нашей устойчивой сортировки?
+-	unrelated	How do I glaze pottery?	Как покрыть керамику глазурью?
+-	unrelated	Where do swallows migrate?	Куда улетают ласточки?
