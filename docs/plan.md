@@ -13,6 +13,22 @@ The [Micro Trainer probe](https://github.com/MicrowaveDev/micro-trainer/tree/88f
 - Reuse the pinned synthetic fixtures through the test harness. Compare ranked IDs against the probe, document numerical differences and inspect misses. Keep the existing lexical and hybrid methods as baselines. Do not copy application-specific ranking rules into the core.
 - Return explicit model and indexing errors. Never silently contact a service, download weights or treat a failed search as a valid empty result. Check distribution terms before shipping any model or runtime.
 
+### M1 findings — implemented and verified locally (#3)
+
+[Reproduction commands](../README.md#run-the-offline-comparison). The [fixtures](../fixtures/) copy contracts/cards.json and experiments/semantic-search/{dev.tsv,test.tsv,results.txt} from Micro Trainer commit 88f09e08d897c67532cd4bb594fb958f8055b04a. The harness skips the one blank answer and encodes 51 question + space + answer passages once. It uses Xenova/multilingual-e5-small q8 revision 761b726dd34fb83930e26aab4e9ac3899aa1fa78 with ONNX Runtime 1.21.0 CPU, two intra-op threads, macOS arm64. Each input has the original `passage: ` or `query: ` prefix, special tokens, masked mean pooling over the last hidden state and L2 normalization. The index scans all 384-dimensional vectors.
+
+All 20 dev and 36 test ordered top-three lists matched `vectorRaw`. Maximum absolute differences from `vectorMax` were 0.000004574 and 0.000005053 respectively. Only the best score is recorded to five decimals. Rust accumulates and normalizes in f64 from f32 outputs. Two test rows round differently at the last decimal, 0.862024947 vs 0.86203 for “how does low balancing work” and 0.749505014 vs 0.74950 for the Russian Go race detector query. The harness allows one last-place unit for rounding and arithmetic differences. It cannot verify the other two scores or ranks beyond third.
+
+| Method | Dev top 1 / top 3 of 12 | Dev negatives with hits of 8 | Test top 1 / top 3 of 24 | Test negatives with hits of 12 |
+| --- | --- | --- | --- | --- |
+| Recorded lexical | 1 / 1 | 2 | 8 / 8 | 5 |
+| Rust and recorded vector, raw | 7 / 10 | 8 | 19 / 21 | 12 |
+| Recorded hybrid, raw | 6 / 10 | 8 | 20 / 21 | 12 |
+
+The lexical and hybrid rows come from [results.txt](../fixtures/results.txt). No thresholds or host bonuses enter the library. Both dev top-three misses were Russian queries about retries and compression. On test, load balancing missed in both languages, led by message queues in English and safe deployment in Russian. The Russian backup cost query retrieved serialization first and missed the target entirely. The remaining two wrong first results put the Russian queue question third and the noisy latency question second behind a project-specific latency card. Raw search always returned candidates on negatives. Display safety remains open.
+
+The local model test confirms that 10,000 synthetic characters can exceed the 512-token input budget. Long documents and queries fail explicitly without truncation. Memora cards can reach 10,000 characters, so a host policy is needed before integration. No runtime or weights are distributed. Other platforms and redistribution terms remain unchecked.
+
 ## M2 — Check usefulness before integration
 
 Use a fresh labeled set with at least 100 queries, including paraphrases, simulated recognition errors, confusingly similar topics, missing facts and unrelated questions. Separate calibration and evaluation by target document. Freeze parameters before evaluation. Compare current lexical search, semantic ranking and any proposed hybrid on the same corpus. Evaluate both candidate lists and the host's decision to display an answer.
