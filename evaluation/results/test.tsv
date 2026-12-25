@@ -1,0 +1,361 @@
+lang	group	gold	query	method	raw	scores	shown	search_us	answer_us
+en	paraphrase	read/q	Who loads an absent entry on a read through miss?	lex	read/q	25		24	-
+en	paraphrase	read/q	Who loads an absent entry on a read through miss?	vector	read/q,size/q,lock/q	0.8265864454450783,0.8079332715215946,0.8063743713673301	read/q,size/q,lock/q	6363	6367
+en	paraphrase	read/q	Who loads an absent entry on a read through miss?	hybrid	read/q,size/q,lock/q	0.8515864454450783,0.8079332715215946,0.8063743713673301	read/q,size/q,lock/q	6481	6482
+ru	paraphrase	read/q	Кто подгружает значение при промахе в сквозном кеше чтения?	lex				36	-
+ru	paraphrase	read/q	Кто подгружает значение при промахе в сквозном кеше чтения?	vector	write/q,read/q,flag/q	0.7612065934754043,0.7488594759098629,0.7460945561536083		9102	-
+ru	paraphrase	read/q	Кто подгружает значение при промахе в сквозном кеше чтения?	hybrid	write/q,read/q,flag/q	0.7612065934754043,0.7488594759098629,0.7460945561536083		8566	-
+en	speech	read/q	how does reed threw cashing work	lex	thread/q,flag/q,merge/q	33,28,28		26	-
+en	speech	read/q	how does reed threw cashing work	vector	read/q,write/q,lock/q	0.8217176790179523,0.8196234993213565,0.8046694742713316	read/q,write/q,lock/q	5833	5836
+en	speech	read/q	how does reed threw cashing work	hybrid	write/q,read/q,work/q	0.8446234993213565,0.8217176790179523,0.8215323725064932	write/q,read/q,work/q	5344	5345
+ru	speech	read/q	как работает рид тру кэш кэш	lex				28	-
+ru	speech	read/q	как работает рид тру кэш кэш	vector	write/q,read/q,sort/q	0.8411561969612266,0.8390645450553329,0.8363335329113163	write/q,read/q,sort/q	6261	6262
+ru	speech	read/q	как работает рид тру кэш кэш	hybrid	write/q,read/q,sort/q	0.8411561969612266,0.8390645450553329,0.8363335329113163	write/q,read/q,sort/q	6381	6382
+en	near	read/q	Which caching pattern fetches missing data instead of deferring writes?	lex	write/q,read/q	30,18		25	-
+en	near	read/q	Which caching pattern fetches missing data instead of deferring writes?	vector	read/q,write/q,lock/q	0.8595133186294162,0.8496225650434797,0.8295859406348192	read/q,write/q,lock/q	7972	7974
+en	near	read/q	Which caching pattern fetches missing data instead of deferring writes?	hybrid	write/q,read/q,lock/q	0.8796225650434797,0.8775133186294162,0.8295859406348192	write/q,read/q,lock/q	7153	7154
+ru	near	read/q	В какой схеме кеш сам читает из базы при промахе вместо отложенной записи?	lex				30	-
+ru	near	read/q	В какой схеме кеш сам читает из базы при промахе вместо отложенной записи?	vector	lock/q,write/q,read/q	0.7851270822895801,0.7845391225884505,0.781479488282554		8103	-
+ru	near	read/q	В какой схеме кеш сам читает из базы при промахе вместо отложенной записи?	hybrid	lock/q,write/q,read/q	0.7851270822895801,0.7845391225884505,0.781479488282554		7727	-
+en	missing	-	How big is the read through cache?	lex	read/q,write/q	80,28	read/q	19	19
+en	missing	-	How big is the read through cache?	vector	read/q,write/q,size/q	0.8838755031748516,0.8434416187820879,0.820667483814569	read/q,write/q,size/q	4666	4667
+en	missing	-	How big is the read through cache?	hybrid	read/q,write/q,size/q	0.9638755031748516,0.8714416187820879,0.820667483814569	read/q,write/q,size/q	4755	4755
+ru	missing	-	Какой объём у кеша сквозного чтения?	lex				24	-
+ru	missing	-	Какой объём у кеша сквозного чтения?	vector	write/q,read/q,flag/q	0.730785626600117,0.7265937398735713,0.7171451161996942		5650	-
+ru	missing	-	Какой объём у кеша сквозного чтения?	hybrid	write/q,read/q,flag/q	0.730785626600117,0.7265937398735713,0.7171451161996942		5733	-
+en	paraphrase	write/q	Can cached writes finish before disk persistence?	lex	write/q,read/q	40,25	write/q	19	19
+en	paraphrase	write/q	Can cached writes finish before disk persistence?	vector	write/q,read/q,lock/q	0.8919158958300676,0.8530958833413143,0.8509986430934652	write/q,read/q,lock/q	5071	5073
+en	paraphrase	write/q	Can cached writes finish before disk persistence?	hybrid	write/q,read/q,lock/q	0.9319158958300676,0.8780958833413143,0.8509986430934652	write/q,read/q,lock/q	5290	5290
+ru	paraphrase	write/q	Когда можно подтвердить запись в кеш до сохранения на диск?	lex				33	-
+ru	paraphrase	write/q	Когда можно подтвердить запись в кеш до сохранения на диск?	vector	write/q,read/q,sort/q	0.8047806223136039,0.7892612206972813,0.7889296978105247	write/q	5630	5631
+ru	paraphrase	write/q	Когда можно подтвердить запись в кеш до сохранения на диск?	hybrid	write/q,read/q,sort/q	0.8047806223136039,0.7892612206972813,0.7889296978105247	write/q	4923	4923
+en	speech	write/q	what is right behind cashing	lex	write/q	28		15	-
+en	speech	write/q	what is right behind cashing	vector	write/q,read/q,lock/q	0.8522580530378226,0.8353751075732782,0.8202542318040207	write/q,read/q,lock/q	3529	3530
+en	speech	write/q	what is right behind cashing	hybrid	write/q,read/q,lock/q	0.8802580530378227,0.8353751075732782,0.8202542318040207	write/q,read/q,lock/q	3849	3849
+ru	speech	write/q	что такое райт бихайнд кэш инк	lex				18	-
+ru	speech	write/q	что такое райт бихайнд кэш инк	vector	read/q,write/q,metric/q	0.7513785132694213,0.7492818058801396,0.7450851096698505		4036	-
+ru	speech	write/q	что такое райт бихайнд кэш инк	hybrid	read/q,write/q,metric/q	0.7513785132694213,0.7492818058801396,0.7450851096698505		3807	-
+en	near	write/q	Which cache delays writes rather than loading on read misses?	lex	read/q,write/q	36,30	read/q	21	21
+en	near	write/q	Which cache delays writes rather than loading on read misses?	vector	read/q,write/q,lock/q	0.8673202344471886,0.8330329146788578,0.8173980274095098	read/q,write/q,lock/q	5688	5690
+en	near	write/q	Which cache delays writes rather than loading on read misses?	hybrid	read/q,write/q,lock/q	0.9033202344471887,0.8630329146788578,0.8173980274095098	read/q,write/q,lock/q	5784	5785
+ru	near	write/q	Какой кеш откладывает запись вместо загрузки по промаху чтения?	lex				25	-
+ru	near	write/q	Какой кеш откладывает запись вместо загрузки по промаху чтения?	vector	write/q,lock/q,read/q	0.7933788417080193,0.7813669829229287,0.7788866580082402		6294	-
+ru	near	write/q	Какой кеш откладывает запись вместо загрузки по промаху чтения?	hybrid	write/q,lock/q,read/q	0.7933788417080193,0.7813669829229287,0.7788866580082402		6188	-
+en	missing	-	How often is our write behind cache flushed?	lex	write/q,read/q	60,25	write/q	22	22
+en	missing	-	How often is our write behind cache flushed?	vector	write/q,read/q,lock/q	0.868357432798175,0.8150699023732563,0.8066240281841399	write/q,read/q,lock/q	5029	5031
+en	missing	-	How often is our write behind cache flushed?	hybrid	write/q,read/q,lock/q	0.928357432798175,0.8400699023732563,0.8066240281841399	write/q,read/q,lock/q	4467	4467
+ru	missing	-	Каков интервал сброса кеша отложенной записи?	lex				22	-
+ru	missing	-	Каков интервал сброса кеша отложенной записи?	vector	sort/q,expire/q,lock/q	0.7530384808445533,0.750837542774831,0.7499194150246705		5190	-
+ru	missing	-	Каков интервал сброса кеша отложенной записи?	hybrid	sort/q,expire/q,lock/q	0.7530384808445533,0.750837542774831,0.7499194150246705		4710	-
+en	paraphrase	lease/q	How can exclusive access expire automatically?	lex				14	-
+en	paraphrase	lease/q	How can exclusive access expire automatically?	vector	sort/q,flag/q,lock/q	0.8104615605493304,0.8094132313637985,0.8070051359043442	sort/q,flag/q,lock/q	4025	4027
+en	paraphrase	lease/q	How can exclusive access expire automatically?	hybrid	sort/q,flag/q,lock/q	0.8104615605493304,0.8094132313637985,0.8070051359043442	sort/q,flag/q,lock/q	3627	3627
+ru	paraphrase	lease/q	Как выдать исключительное право на ресурс на время?	lex				19	-
+ru	paraphrase	lease/q	Как выдать исключительное право на ресурс на время?	vector	lease/q,lock/q,expire/q	0.7969206619042107,0.7627644880551177,0.758633468677846		4409	-
+ru	paraphrase	lease/q	Как выдать исключительное право на ресурс на время?	hybrid	lease/q,lock/q,expire/q	0.7969206619042107,0.7627644880551177,0.758633468677846		4536	-
+en	speech	lease/q	what is a distributed least	lex	lease/q,trace/q	100,50	lease/q,trace/q	13	13
+en	speech	lease/q	what is a distributed least	vector	lease/q,trace/q,metric/q	0.8473039087935775,0.8331659920863485,0.8124968047880392	lease/q,trace/q,metric/q	3535	3536
+en	speech	lease/q	what is a distributed least	hybrid	lease/q,trace/q,metric/q	0.9473039087935775,0.8831659920863485,0.8124968047880392	lease/q,trace/q,metric/q	3827	3828
+ru	speech	lease/q	что такое распределённая арен да	lex				20	-
+ru	speech	lease/q	что такое распределённая арен да	vector	flag/q,lease/q,blue/q	0.7606639069169394,0.7594182724218712,0.7557355532827466		3837	-
+ru	speech	lease/q	что такое распределённая арен да	hybrid	flag/q,lease/q,blue/q	0.7606639069169394,0.7594182724218712,0.7557355532827466		3930	-
+en	near	lease/q	Which lock expires unless renewed instead of checking row versions?	lex	lock/q	14		17	-
+en	near	lease/q	Which lock expires unless renewed instead of checking row versions?	vector	lock/q,write/q,sort/q	0.8651031224049834,0.7998187610748854,0.7994604356094241	lock/q	4115	4115
+en	near	lease/q	Which lock expires unless renewed instead of checking row versions?	hybrid	lock/q,write/q,sort/q	0.8791031224049835,0.7998187610748854,0.7994604356094241	lock/q	4247	4247
+ru	near	lease/q	Что истекает без продления и не требует сверять версию строки?	lex				20	-
+ru	near	lease/q	Что истекает без продления и не требует сверять версию строки?	vector	lock/q,write/q,size/q	0.8042488370184029,0.7970099307893753,0.7832533370714034	lock/q	5803	5804
+ru	near	lease/q	Что истекает без продления и не требует сверять версию строки?	hybrid	lock/q,write/q,size/q	0.8042488370184029,0.7970099307893753,0.7832533370714034	lock/q	5231	5231
+en	missing	-	What is the default distributed lease duration?	lex	lease/q,trace/q	66,33	lease/q	16	16
+en	missing	-	What is the default distributed lease duration?	vector	lease/q,trace/q,metric/q	0.8539641609848279,0.771669573485331,0.7670458889765246	lease/q	3596	3597
+en	missing	-	What is the default distributed lease duration?	hybrid	lease/q,trace/q,metric/q	0.9199641609848279,0.8046695734853311,0.7670458889765246	lease/q,trace/q	3192	3192
+ru	missing	-	Какой срок аренды по умолчанию в нашем кластере?	lex				18	-
+ru	missing	-	Какой срок аренды по умолчанию в нашем кластере?	vector	lease/q,lock/q,write/q	0.7688344461374558,0.7606528304090394,0.7540968976982507		4694	-
+ru	missing	-	Какой срок аренды по умолчанию в нашем кластере?	hybrid	lease/q,lock/q,write/q	0.7688344461374558,0.7606528304090394,0.7540968976982507		3892	-
+en	paraphrase	lock/q	Why reject a save if the row changed since reading?	lex	read/q	22		15	-
+en	paraphrase	lock/q	Why reject a save if the row changed since reading?	vector	lock/q,read/q,write/q	0.861838923038137,0.8545377576720917,0.8391672773552075	lock/q,read/q,write/q	3989	3989
+en	paraphrase	lock/q	Why reject a save if the row changed since reading?	hybrid	read/q,lock/q,write/q	0.8765377576720917,0.861838923038137,0.8391672773552075	read/q,lock/q,write/q	4328	4328
+ru	paraphrase	lock/q	Почему при сохранении проверяют версию прочитанной строки?	lex				19	-
+ru	paraphrase	lock/q	Почему при сохранении проверяют версию прочитанной строки?	vector	lock/q,write/q,read/q	0.8268051518514351,0.8107271665303918,0.8044531836743528	lock/q,write/q,read/q	4951	4952
+ru	paraphrase	lock/q	Почему при сохранении проверяют версию прочитанной строки?	hybrid	lock/q,write/q,read/q	0.8268051518514351,0.8107271665303918,0.8044531836743528	lock/q,write/q,read/q	4535	4535
+en	speech	lock/q	how does optimistic logging stop lost updates	lex	lock/q	60	lock/q	14	14
+en	speech	lock/q	how does optimistic logging stop lost updates	vector	lock/q,write/q,canary/q	0.8839659968922481,0.8136282604132012,0.8057729235210936	lock/q,write/q,canary/q	3550	3551
+en	speech	lock/q	how does optimistic logging stop lost updates	hybrid	lock/q,write/q,canary/q	0.943965996892248,0.8136282604132012,0.8057729235210936	lock/q,write/q,canary/q	3201	3201
+ru	speech	lock/q	как оптимистическая блоки ровка спасает от потери изменений	lex				18	-
+ru	speech	lock/q	как оптимистическая блоки ровка спасает от потери изменений	vector	lock/q,write/q,read/q	0.8382279794563219,0.7885671852689521,0.7841272440735263	lock/q	4690	4690
+ru	speech	lock/q	как оптимистическая блоки ровка спасает от потери изменений	hybrid	lock/q,write/q,read/q	0.8382279794563219,0.7885671852689521,0.7841272440735263	lock/q	4229	4230
+en	near	lock/q	Which concurrency approach checks versions instead of renewing leases?	lex	lease/q	20		14	-
+en	near	lock/q	Which concurrency approach checks versions instead of renewing leases?	vector	lock/q,write/q,canary/q	0.8352133640684385,0.8030167159292898,0.7963862731627819	lock/q,write/q	5372	5373
+en	near	lock/q	Which concurrency approach checks versions instead of renewing leases?	hybrid	lock/q,lease/q,write/q	0.8352133640684385,0.8096821083178737,0.8030167159292898	lock/q,lease/q,write/q	4467	4468
+ru	near	lock/q	Где проверяют версии вместо продления аренды ресурса?	lex				18	-
+ru	near	lock/q	Где проверяют версии вместо продления аренды ресурса?	vector	lock/q,write/q,canary/q	0.7841222080630769,0.765664383251836,0.7619168062582863		3861	-
+ru	near	lock/q	Где проверяют версии вместо продления аренды ресурса?	hybrid	lock/q,write/q,canary/q	0.7841222080630769,0.765664383251836,0.7619168062582863		3913	-
+en	missing	-	How many optimistic locking retries are configured?	lex	lock/q	40	lock/q	13	13
+en	missing	-	How many optimistic locking retries are configured?	vector	lock/q,canary/q,trace/q	0.8215496769202649,0.7765485120987197,0.7634119261159694	lock/q	4033	4034
+en	missing	-	How many optimistic locking retries are configured?	hybrid	lock/q,canary/q,trace/q	0.861549676920265,0.7765485120987197,0.7634119261159694	lock/q	4018	4018
+ru	missing	-	Сколько повторов настроено при конфликте оптимистической блокировки?	lex				19	-
+ru	missing	-	Сколько повторов настроено при конфликте оптимистической блокировки?	vector	lock/q,blue/q,canary/q	0.7597669864713803,0.7501200284043761,0.7340189601178936		4912	-
+ru	missing	-	Сколько повторов настроено при конфликте оптимистической блокировки?	hybrid	lock/q,blue/q,canary/q	0.7597669864713803,0.7501200284043761,0.7340189601178936		4393	-
+en	paraphrase	join/q	Which join builds a lookup table from the smaller relation?	lex	merge/q,join/q	18,16		19	-
+en	paraphrase	join/q	Which join builds a lookup table from the smaller relation?	vector	join/q,merge/q,size/q	0.8422866977490082,0.8306262524714383,0.7758155035712636	join/q,merge/q	3827	3828
+en	paraphrase	join/q	Which join builds a lookup table from the smaller relation?	hybrid	join/q,merge/q,size/q	0.8582866977490082,0.8486262524714383,0.7758155035712636	join/q,merge/q	3616	3616
+ru	paraphrase	join/q	При каком соединении строят таблицу поиска по меньшему набору?	lex				19	-
+ru	paraphrase	join/q	При каком соединении строят таблицу поиска по меньшему набору?	vector	join/q,size/q,merge/q	0.7748922678497516,0.7616550475456045,0.7533681460486864		3824	-
+ru	paraphrase	join/q	При каком соединении строят таблицу поиска по меньшему набору?	hybrid	join/q,size/q,merge/q	0.7748922678497516,0.7616550475456045,0.7533681460486864		3420	-
+en	speech	join/q	when to use ash joint	lex	join/q,pool/q,merge/q	50,28,28	join/q	14	14
+en	speech	join/q	when to use ash joint	vector	join/q,write/q,merge/q	0.8541624789142213,0.8165945333233168,0.8135579411750945	join/q,write/q,merge/q	3023	3023
+en	speech	join/q	when to use ash joint	hybrid	join/q,merge/q,pool/q	0.9041624789142213,0.8415579411750945,0.8243318331663342	join/q,merge/q,pool/q	2674	2675
+ru	speech	join/q	когда нужен хэш джон	lex				13	-
+ru	speech	join/q	когда нужен хэш джон	vector	join/q,flag/q,metric/q	0.7860571290744663,0.7546574428088292,0.7522395925833169		2551	-
+ru	speech	join/q	когда нужен хэш джон	hybrid	join/q,flag/q,metric/q	0.7860571290744663,0.7546574428088292,0.7522395925833169		2620	-
+en	near	join/q	Which equality join probes a hash table instead of walking sorted rows?	lex	join/q,sort/q,merge/q	28,15,15		13	-
+en	near	join/q	Which equality join probes a hash table instead of walking sorted rows?	vector	join/q,sort/q,merge/q	0.8752025272180608,0.8120062288849452,0.8113661349540952	join/q,sort/q,merge/q	4740	4740
+en	near	join/q	Which equality join probes a hash table instead of walking sorted rows?	hybrid	join/q,sort/q,merge/q	0.9032025272180608,0.8270062288849452,0.8263661349540952	join/q,sort/q,merge/q	4259	4260
+ru	near	join/q	В каком соединении ищут по хешу вместо обхода сортированных строк?	lex				17	-
+ru	near	join/q	В каком соединении ищут по хешу вместо обхода сортированных строк?	vector	join/q,sort/q,size/q	0.796727983776808,0.7792819204133739,0.7761932416967869		4982	-
+ru	near	join/q	В каком соединении ищут по хешу вместо обхода сортированных строк?	hybrid	join/q,sort/q,size/q	0.796727983776808,0.7792819204133739,0.7761932416967869		5093	-
+en	missing	-	What is the hash join memory budget?	lex	join/q,merge/q	50,28	join/q	11	12
+en	missing	-	What is the hash join memory budget?	vector	join/q,merge/q,read/q	0.8505939746738987,0.7956822686696524,0.7937871772844665	join/q	3263	3264
+en	missing	-	What is the hash join memory budget?	hybrid	join/q,merge/q,read/q	0.9005939746738988,0.8236822686696524,0.7937871772844665	join/q,merge/q	3751	3751
+ru	missing	-	Какой лимит памяти у хеш соединения?	lex				14	-
+ru	missing	-	Какой лимит памяти у хеш соединения?	vector	join/q,sort/q,read/q	0.7875993052922046,0.7730541894891123,0.7671025223769913		3269	-
+ru	missing	-	Какой лимит памяти у хеш соединения?	hybrid	join/q,sort/q,read/q	0.7875993052922046,0.7730541894891123,0.7671025223769913		3352	-
+en	paraphrase	merge/q	How can we combine two already ordered relations in one walk?	lex				11	-
+en	paraphrase	merge/q	How can we combine two already ordered relations in one walk?	vector	merge/q,work/q,blue/q	0.8584010745650872,0.8287879808717229,0.8250480425266455	merge/q,work/q,blue/q	3646	3647
+en	paraphrase	merge/q	How can we combine two already ordered relations in one walk?	hybrid	merge/q,work/q,blue/q	0.8584010745650872,0.8287879808717229,0.8250480425266455	merge/q,work/q,blue/q	3527	3528
+ru	paraphrase	merge/q	Как совместить два упорядоченных набора одним проходом?	lex				15	-
+ru	paraphrase	merge/q	Как совместить два упорядоченных набора одним проходом?	vector	merge/q,blue/q,sort/q	0.7751315767379089,0.7575930510795698,0.755664894233041		4277	-
+ru	paraphrase	merge/q	Как совместить два упорядоченных набора одним проходом?	hybrid	merge/q,blue/q,sort/q	0.7751315767379089,0.7575930510795698,0.755664894233041		3816	-
+en	speech	merge/q	how does merch joint work	lex	merge/q,flag/q,work/q	66,33,33	merge/q	12	12
+en	speech	merge/q	how does merch joint work	vector	merge/q,work/q,join/q	0.8601772366611218,0.8270780981377143,0.8164044313632246	merge/q,work/q,join/q	3024	3025
+en	speech	merge/q	how does merch joint work	hybrid	merge/q,work/q,flag/q	0.9261772366611218,0.8600780981377143,0.8483809042858328	merge/q,work/q,flag/q	3254	3254
+ru	speech	merge/q	как работает мёрдж джойн джон	lex				13	-
+ru	speech	merge/q	как работает мёрдж джойн джон	vector	merge/q,write/q,fan/q	0.8050166908420272,0.7690978863068171,0.7642569372076572	merge/q	3350	3350
+ru	speech	merge/q	как работает мёрдж джойн джон	hybrid	merge/q,write/q,fan/q	0.8050166908420272,0.7690978863068171,0.7642569372076572	merge/q	3459	3460
+en	near	merge/q	Which join needs sorted inputs instead of a hash table?	lex	join/q,sort/q,merge/q	33,18,18		17	-
+en	near	merge/q	Which join needs sorted inputs instead of a hash table?	vector	join/q,merge/q,sort/q	0.8865954765957628,0.8395851775231483,0.8190288406466327	join/q,merge/q,sort/q	4461	4463
+en	near	merge/q	Which join needs sorted inputs instead of a hash table?	hybrid	join/q,merge/q,sort/q	0.9195954765957628,0.8575851775231483,0.8370288406466327	join/q,merge/q,sort/q	4064	4064
+ru	near	merge/q	Какое соединение опирается на сортировку вместо хеш таблицы?	lex				22	-
+ru	near	merge/q	Какое соединение опирается на сортировку вместо хеш таблицы?	vector	join/q,sort/q,size/q	0.78167443631164,0.771707438796384,0.770607873548852		4262	-
+ru	near	merge/q	Какое соединение опирается на сортировку вместо хеш таблицы?	hybrid	join/q,sort/q,size/q	0.78167443631164,0.771707438796384,0.770607873548852		4196	-
+en	missing	-	When was merge join introduced in our engine?	lex	merge/q,join/q	40,36	merge/q,join/q	15	15
+en	missing	-	When was merge join introduced in our engine?	vector	merge/q,join/q,blue/q	0.8182159934193125,0.7757420741944738,0.7526412729691524	merge/q	3557	3558
+en	missing	-	When was merge join introduced in our engine?	hybrid	merge/q,join/q,blue/q	0.8582159934193125,0.8117420741944739,0.7526412729691524	merge/q,join/q	4041	4042
+ru	missing	-	В какой версии движка появилось соединение слиянием?	lex				17	-
+ru	missing	-	В какой версии движка появилось соединение слиянием?	vector	lock/q,flag/q,trace/q	0.7527866678321514,0.7499791984613813,0.742698488268458		3744	-
+ru	missing	-	В какой версии движка появилось соединение слиянием?	hybrid	lock/q,flag/q,trace/q	0.7527866678321514,0.7499791984613813,0.742698488268458		3670	-
+en	paraphrase	blue/q	Why duplicate production and switch all traffic in one step?	lex				15	-
+en	paraphrase	blue/q	Why duplicate production and switch all traffic in one step?	vector	blue/q,flag/q,work/q	0.8564580864366017,0.8426681660607025,0.8304422033424239	blue/q,flag/q,work/q	3906	3907
+en	paraphrase	blue/q	Why duplicate production and switch all traffic in one step?	hybrid	blue/q,flag/q,work/q	0.8564580864366017,0.8426681660607025,0.8304422033424239	blue/q,flag/q,work/q	3312	3312
+ru	paraphrase	blue/q	Зачем дублировать прод и переключать весь трафик сразу?	lex				20	-
+ru	paraphrase	blue/q	Зачем дублировать прод и переключать весь трафик сразу?	vector	blue/q,trace/q,fan/q	0.8046407834685968,0.7904196927479538,0.7879403682842703	blue/q	3588	3588
+ru	paraphrase	blue/q	Зачем дублировать прод и переключать весь трафик сразу?	hybrid	blue/q,trace/q,fan/q	0.8046407834685968,0.7904196927479538,0.7879403682842703	blue/q	3519	3519
+en	speech	blue/q	what is blew green deployment	lex	blue/q	66	blue/q	15	15
+en	speech	blue/q	what is blew green deployment	vector	blue/q,fan/q,canary/q	0.8647017390037115,0.7848479507275632,0.7768210423839202	blue/q	2953	2954
+en	speech	blue/q	what is blew green deployment	hybrid	blue/q,fan/q,canary/q	0.9307017390037116,0.7848479507275632,0.7768210423839202	blue/q	2774	2775
+ru	speech	blue/q	что такое блю грин деплой мент	lex				21	-
+ru	speech	blue/q	что такое блю грин деплой мент	vector	blue/q,fan/q,lock/q	0.7680151875896362,0.7502386119026784,0.7380727382935574		3326	-
+ru	speech	blue/q	что такое блю грин деплой мент	hybrid	blue/q,fan/q,lock/q	0.7680151875896362,0.7502386119026784,0.7380727382935574		3552	-
+en	near	blue/q	Which rollout cuts over everyone at once instead of a canary group?	lex	canary/q	16		16	-
+en	near	blue/q	Which rollout cuts over everyone at once instead of a canary group?	vector	canary/q,fan/q,lock/q	0.8077634507834927,0.7751128380782542,0.774833412620129	canary/q	4782	4783
+en	near	blue/q	Which rollout cuts over everyone at once instead of a canary group?	hybrid	canary/q,fan/q,lock/q	0.8237634507834927,0.7751128380782542,0.774833412620129	canary/q	4703	4703
+ru	near	blue/q	Где переключают сразу всех пользователей вместо канареечной группы?	lex				17	-
+ru	near	blue/q	Где переключают сразу всех пользователей вместо канареечной группы?	vector	canary/q,fan/q,work/q	0.765150649239195,0.7637128664595279,0.7455994402857428		4523	-
+ru	near	blue/q	Где переключают сразу всех пользователей вместо канареечной группы?	hybrid	canary/q,fan/q,work/q	0.765150649239195,0.7637128664595279,0.7455994402857428		4304	-
+en	missing	-	How much does blue green deployment cost per month?	lex	blue/q	60	blue/q	12	12
+en	missing	-	How much does blue green deployment cost per month?	vector	blue/q,fan/q,metric/q	0.8612686924604352,0.7750850874134287,0.76246056999576	blue/q	3749	3750
+en	missing	-	How much does blue green deployment cost per month?	hybrid	blue/q,fan/q,metric/q	0.9212686924604352,0.7750850874134287,0.76246056999576	blue/q	3914	3914
+ru	missing	-	Сколько в месяц стоит сине зелёное развёртывание?	lex				20	-
+ru	missing	-	Сколько в месяц стоит сине зелёное развёртывание?	vector	lock/q,write/q,zone/q	0.7135837121580141,0.7068236840086941,0.6954421752688563		4488	-
+ru	missing	-	Сколько в месяц стоит сине зелёное развёртывание?	hybrid	lock/q,write/q,zone/q	0.7135837121580141,0.7068236840086941,0.6954421752688563		4253	-
+en	paraphrase	canary/q	How can a few users try a build before everyone else?	lex				16	-
+en	paraphrase	canary/q	How can a few users try a build before everyone else?	vector	canary/q,join/q,lock/q	0.8510536267822034,0.8239129408023023,0.8166541857059885	canary/q,join/q,lock/q	4159	4159
+en	paraphrase	canary/q	How can a few users try a build before everyone else?	hybrid	canary/q,join/q,lock/q	0.8510536267822034,0.8239129408023023,0.8166541857059885	canary/q,join/q,lock/q	3928	3929
+ru	paraphrase	canary/q	Как испытать сборку на небольшой доле аудитории?	lex				15	-
+ru	paraphrase	canary/q	Как испытать сборку на небольшой доле аудитории?	vector	canary/q,join/q,lock/q	0.7887846678311622,0.7738917122717203,0.7661950971410846		4399	-
+ru	paraphrase	canary/q	Как испытать сборку на небольшой доле аудитории?	hybrid	canary/q,join/q,lock/q	0.7887846678311622,0.7738917122717203,0.7661950971410846		3707	-
+en	speech	canary/q	what is a cannery release	lex	canary/q	50	canary/q	10	10
+en	speech	canary/q	what is a cannery release	vector	canary/q,lock/q,lease/q	0.8719615287179294,0.7975793079040963,0.7886030794879498	canary/q	3330	3330
+en	speech	canary/q	what is a cannery release	hybrid	canary/q,lock/q,lease/q	0.9219615287179295,0.7975793079040963,0.7886030794879498	canary/q	3061	3063
+ru	speech	canary/q	что такое канарейка релиз релис	lex				15	-
+ru	speech	canary/q	что такое канарейка релиз релис	vector	canary/q,lock/q,lease/q	0.8062599463614457,0.7536868757967965,0.7442835384818483	canary/q	3933	3934
+ru	speech	canary/q	что такое канарейка релиз релис	hybrid	canary/q,lock/q,lease/q	0.8062599463614457,0.7536868757967965,0.7442835384818483	canary/q	3612	3613
+en	near	canary/q	Which release watches a small cohort instead of switching both environments at once?	lex	canary/q	15		13	-
+en	near	canary/q	Which release watches a small cohort instead of switching both environments at once?	vector	blue/q,flag/q,lock/q	0.789196916985559,0.7838046935435224,0.776989440177585		4289	-
+en	near	canary/q	Which release watches a small cohort instead of switching both environments at once?	hybrid	blue/q,canary/q,flag/q	0.789196916985559,0.7839620726515976,0.7838046935435224		4897	-
+ru	near	canary/q	Какой релиз следит за малой группой вместо переключения всего окружения?	lex				16	-
+ru	near	canary/q	Какой релиз следит за малой группой вместо переключения всего окружения?	vector	canary/q,lock/q,fan/q	0.7705992123420907,0.7479968496282583,0.7416214648419839		4731	-
+ru	near	canary/q	Какой релиз следит за малой группой вместо переключения всего окружения?	hybrid	canary/q,lock/q,fan/q	0.7705992123420907,0.7479968496282583,0.7416214648419839		4485	-
+en	missing	-	What percentage did yesterday's canary release reach?	lex	canary/q	50	canary/q	11	11
+en	missing	-	What percentage did yesterday's canary release reach?	vector	canary/q,lock/q,write/q	0.8174819716279131,0.7613035699652165,0.7513059747768702	canary/q	3797	3798
+en	missing	-	What percentage did yesterday's canary release reach?	hybrid	canary/q,lock/q,write/q	0.8674819716279132,0.7613035699652165,0.7513059747768702	canary/q	3736	3736
+ru	missing	-	Какой процент охватил вчерашний канареечный релиз?	lex				16	-
+ru	missing	-	Какой процент охватил вчерашний канареечный релиз?	vector	canary/q,lock/q,metric/q	0.7506638603275173,0.7221308106809177,0.7113269080641782		4539	-
+ru	missing	-	Какой процент охватил вчерашний канареечный релиз?	hybrid	canary/q,lock/q,metric/q	0.7506638603275173,0.7221308106809177,0.7113269080641782		4513	-
+en	paraphrase	trace/q	How can I follow a single call through several services?	lex				12	-
+en	paraphrase	trace/q	How can I follow a single call through several services?	vector	trace/q,fan/q,blue/q	0.8462376592756798,0.8319391081684567,0.8302550340516754	trace/q,fan/q,blue/q	3352	3353
+en	paraphrase	trace/q	How can I follow a single call through several services?	hybrid	trace/q,fan/q,blue/q	0.8462376592756798,0.8319391081684567,0.8302550340516754	trace/q,fan/q,blue/q	3397	3397
+ru	paraphrase	trace/q	Как проследить один запрос через несколько сервисов?	lex				17	-
+ru	paraphrase	trace/q	Как проследить один запрос через несколько сервисов?	vector	trace/q,metric/q,merge/q	0.8236894197370983,0.7977451130616904,0.7913890166843126	trace/q	3285	3285
+ru	paraphrase	trace/q	Как проследить один запрос через несколько сервисов?	hybrid	trace/q,metric/q,merge/q	0.8236894197370983,0.7977451130616904,0.7913890166843126	trace/q	3354	3354
+en	speech	trace/q	what is distributed racing	lex	lease/q,trace/q	50,50	lease/q,trace/q	13	13
+en	speech	trace/q	what is distributed racing	vector	trace/q,lease/q,fan/q	0.8405741869330666,0.8213394863719821,0.7942226269791617	trace/q,lease/q	3075	3075
+en	speech	trace/q	what is distributed racing	hybrid	trace/q,lease/q,fan/q	0.8905741869330667,0.8713394863719821,0.7942226269791617	trace/q,lease/q	3078	3078
+ru	speech	trace/q	что такое распределённая трасса ровка	lex				20	-
+ru	speech	trace/q	что такое распределённая трасса ровка	vector	lock/q,trace/q,flag/q	0.7675627406434211,0.7548356242644185,0.7516297240499438		3661	-
+ru	speech	trace/q	что такое распределённая трасса ровка	hybrid	lock/q,trace/q,flag/q	0.7675627406434211,0.7548356242644185,0.7516297240499438		3842	-
+en	near	trace/q	How do I connect spans for one request instead of aggregating latency?	lex	pool/q,metric/q	20,20		13	-
+en	near	trace/q	How do I connect spans for one request instead of aggregating latency?	vector	trace/q,metric/q,pool/q	0.8787368172992154,0.8661835383731692,0.830410893442332	trace/q,metric/q,pool/q	4460	4461
+en	near	trace/q	How do I connect spans for one request instead of aggregating latency?	hybrid	metric/q,trace/q,pool/q	0.8861835383731692,0.8787368172992154,0.850410893442332	metric/q,trace/q,pool/q	4764	4764
+ru	near	trace/q	Как связать спаны одного запроса вместо сбора общей статистики задержек?	lex				22	-
+ru	near	trace/q	Как связать спаны одного запроса вместо сбора общей статистики задержек?	vector	lock/q,size/q,trace/q	0.7956780800199682,0.7942955338301064,0.7896278245072864		4679	-
+ru	near	trace/q	Как связать спаны одного запроса вместо сбора общей статистики задержек?	hybrid	lock/q,size/q,trace/q	0.7956780800199682,0.7942955338301064,0.7896278245072864		4551	-
+en	missing	-	Which distributed tracing vendor did we select?	lex	trace/q,lease/q	50,25	trace/q	14	14
+en	missing	-	Which distributed tracing vendor did we select?	vector	trace/q,metric/q,blue/q	0.8526526284246244,0.7873568067009233,0.7773433498341821	trace/q	3574	3575
+en	missing	-	Which distributed tracing vendor did we select?	hybrid	trace/q,lease/q,metric/q	0.9026526284246245,0.7918270894302433,0.7873568067009233	trace/q	3587	3587
+ru	missing	-	Какого поставщика распределённой трассировки мы выбрали?	lex				19	-
+ru	missing	-	Какого поставщика распределённой трассировки мы выбрали?	vector	trace/q,flag/q,blue/q	0.7695485449180735,0.7554452751808728,0.7504377560262688		4325	-
+ru	missing	-	Какого поставщика распределённой трассировки мы выбрали?	hybrid	trace/q,flag/q,blue/q	0.7695485449180735,0.7554452751808728,0.7504377560262688		3984	-
+en	paraphrase	metric/q	How can I see request durations grouped into ranges?	lex				16	-
+en	paraphrase	metric/q	How can I see request durations grouped into ranges?	vector	metric/q,trace/q,fan/q	0.8512242313132617,0.8179807058242081,0.8162289864603668	metric/q,trace/q,fan/q	4446	4447
+en	paraphrase	metric/q	How can I see request durations grouped into ranges?	hybrid	metric/q,trace/q,fan/q	0.8512242313132617,0.8179807058242081,0.8162289864603668	metric/q,trace/q,fan/q	4340	4340
+ru	paraphrase	metric/q	Как увидеть распределение времени ответа по интервалам?	lex				26	-
+ru	paraphrase	metric/q	Как увидеть распределение времени ответа по интервалам?	vector	metric/q,expire/q,lock/q	0.8052251803963612,0.774156278204313,0.7618520334448465	metric/q	4467	4468
+ru	paraphrase	metric/q	Как увидеть распределение времени ответа по интервалам?	hybrid	metric/q,expire/q,lock/q	0.8052251803963612,0.774156278204313,0.7618520334448465	metric/q	4185	4186
+en	speech	metric/q	what does a late and see histogram show	lex	metric/q	85	metric/q	13	13
+en	speech	metric/q	what does a late and see histogram show	vector	metric/q,flag/q,expire/q	0.8844297114572809,0.8092891576088088,0.8084892140215365	metric/q,flag/q,expire/q	3858	3858
+en	speech	metric/q	what does a late and see histogram show	hybrid	metric/q,flag/q,expire/q	0.9694297114572809,0.8092891576088088,0.8084892140215365	metric/q,flag/q,expire/q	3843	3843
+ru	speech	metric/q	что показывает гисто грамма задержек	lex				17	-
+ru	speech	metric/q	что показывает гисто грамма задержек	vector	metric/q,lock/q,flag/q	0.8093531893337389,0.7805998734560031,0.7737632464125007	metric/q	3276	3276
+ru	speech	metric/q	что показывает гисто грамма задержек	hybrid	metric/q,lock/q,flag/q	0.8093531893337389,0.7805998734560031,0.7737632464125007	metric/q	3026	3026
+en	near	metric/q	Which chart counts slow requests by bucket rather than tracing one?	lex	trace/q	15		14	-
+en	near	metric/q	Which chart counts slow requests by bucket rather than tracing one?	vector	metric/q,trace/q,lock/q	0.874984250516604,0.818897436315913,0.7978301232904083	metric/q,trace/q	4610	4610
+en	near	metric/q	Which chart counts slow requests by bucket rather than tracing one?	hybrid	metric/q,trace/q,lock/q	0.874984250516604,0.8338974363159131,0.7978301232904083	metric/q,trace/q	4260	4260
+ru	near	metric/q	Какой график считает запросы по диапазонам задержки вместо трассировки одного?	lex				20	-
+ru	near	metric/q	Какой график считает запросы по диапазонам задержки вместо трассировки одного?	vector	metric/q,trace/q,lock/q	0.783119817062917,0.7777020801099112,0.7728425774690406		5493	-
+ru	near	metric/q	Какой график считает запросы по диапазонам задержки вместо трассировки одного?	hybrid	metric/q,trace/q,lock/q	0.783119817062917,0.7777020801099112,0.7728425774690406		5287	-
+en	missing	-	What are our latency histogram bucket boundaries?	lex	metric/q	50	metric/q	13	13
+en	missing	-	What are our latency histogram bucket boundaries?	vector	metric/q,flag/q,lock/q	0.8787724050076497,0.7955666096896797,0.7940928850669091	metric/q	4416	4416
+en	missing	-	What are our latency histogram bucket boundaries?	hybrid	metric/q,flag/q,lock/q	0.9287724050076498,0.7955666096896797,0.7940928850669091	metric/q	4377	4378
+ru	missing	-	Какие границы интервалов у нашей гистограммы задержек?	lex				18	-
+ru	missing	-	Какие границы интервалов у нашей гистограммы задержек?	vector	metric/q,sort/q,flag/q	0.7701559034903473,0.7560874592873115,0.7535318876556575		4579	-
+ru	missing	-	Какие границы интервалов у нашей гистограммы задержек?	hybrid	metric/q,sort/q,flag/q	0.7701559034903473,0.7560874592873115,0.7535318876556575		5018	-
+en	paraphrase	fan/q	How can every listener group receive the same event?	lex				15	-
+en	paraphrase	fan/q	How can every listener group receive the same event?	vector	fan/q,metric/q,work/q	0.8549667416910978,0.8210426146508456,0.8146126182551466	fan/q,metric/q,work/q	3374	3375
+en	paraphrase	fan/q	How can every listener group receive the same event?	hybrid	fan/q,metric/q,work/q	0.8549667416910978,0.8210426146508456,0.8146126182551466	fan/q,metric/q,work/q	3802	3803
+ru	paraphrase	fan/q	Как доставить событие каждой группе подписчиков?	lex				15	-
+ru	paraphrase	fan/q	Как доставить событие каждой группе подписчиков?	vector	fan/q,metric/q,lock/q	0.8342561379064581,0.7775324559364405,0.7597174046686831	fan/q	3122	3123
+ru	paraphrase	fan/q	Как доставить событие каждой группе подписчиков?	hybrid	fan/q,metric/q,lock/q	0.8342561379064581,0.7775324559364405,0.7597174046686831	fan/q	2959	2959
+en	speech	fan/q	how does pub leash subscribe work	lex	fan/q,lease/q,flag/q	50,33,28	fan/q	13	13
+en	speech	fan/q	how does pub leash subscribe work	vector	fan/q,flag/q,lease/q	0.8382616214813648,0.7988798016278003,0.7971053036092227	fan/q	3206	3206
+en	speech	fan/q	how does pub leash subscribe work	hybrid	fan/q,lease/q,flag/q	0.8882616214813649,0.8301053036092227,0.8268798016278003	fan/q,lease/q,flag/q	2856	2856
+ru	speech	fan/q	как работает паб саб сап	lex				14	-
+ru	speech	fan/q	как работает паб саб сап	vector	flag/q,fan/q,write/q	0.8062169569142608,0.8019066353552218,0.7960819073697853	flag/q,fan/q	2725	2725
+ru	speech	fan/q	как работает паб саб сап	hybrid	flag/q,fan/q,write/q	0.8062169569142608,0.8019066353552218,0.7960819073697853	flag/q,fan/q	2800	2801
+en	near	fan/q	Which broker pattern broadcasts instead of dividing work across consumers?	lex	work/q,flag/q,merge/q	33,16,16		16	-
+en	near	fan/q	Which broker pattern broadcasts instead of dividing work across consumers?	vector	fan/q,work/q,metric/q	0.8195762265632875,0.800493195860161,0.7806859194590603	fan/q,work/q	5109	5110
+en	near	fan/q	Which broker pattern broadcasts instead of dividing work across consumers?	hybrid	fan/q,work/q,flag/q	0.8345762265632876,0.833493195860161,0.7888788175830524	fan/q,work/q	5466	5466
+ru	near	fan/q	Как брокеру разослать копии вместо разделения задач между потребителями?	lex				23	-
+ru	near	fan/q	Как брокеру разослать копии вместо разделения задач между потребителями?	vector	fan/q,lock/q,work/q	0.8066083207077112,0.7712144315118942,0.7608573983267761	fan/q	6208	6209
+ru	near	fan/q	Как брокеру разослать копии вместо разделения задач между потребителями?	hybrid	fan/q,lock/q,work/q	0.8066083207077112,0.7712144315118942,0.7608573983267761	fan/q	5661	5661
+en	missing	-	How long does our publish subscribe broker retain events?	lex	fan/q	36	fan/q	15	15
+en	missing	-	How long does our publish subscribe broker retain events?	vector	fan/q,metric/q,lock/q	0.8884108727752077,0.7986055149589893,0.7978854361211519	fan/q	4476	4476
+en	missing	-	How long does our publish subscribe broker retain events?	hybrid	fan/q,metric/q,lock/q	0.9244108727752077,0.7986055149589893,0.7978854361211519	fan/q	4640	4640
+ru	missing	-	Сколько времени наш брокер подписок хранит события?	lex				22	-
+ru	missing	-	Сколько времени наш брокер подписок хранит события?	vector	fan/q,lock/q,metric/q	0.8117363913483595,0.7790934296336529,0.7758246641975787	fan/q	4246	4247
+ru	missing	-	Сколько времени наш брокер подписок хранит события?	hybrid	fan/q,lock/q,metric/q	0.8117363913483595,0.7790934296336529,0.7758246641975787	fan/q	4171	4172
+en	paraphrase	work/q	How can several workers divide up queued jobs?	lex	flag/q,merge/q,work/q	22,22,22		17	-
+en	paraphrase	work/q	How can several workers divide up queued jobs?	vector	work/q,thread/q,merge/q	0.870812041375226,0.816207831652466,0.8007870550730855	work/q,thread/q,merge/q	4100	4101
+en	paraphrase	work/q	How can several workers divide up queued jobs?	hybrid	work/q,merge/q,flag/q	0.8928120413752261,0.8227870550730855,0.8222081609551953	work/q,merge/q,flag/q	4030	4031
+ru	paraphrase	work/q	Как распределять задания из очереди между исполнителями?	lex				23	-
+ru	paraphrase	work/q	Как распределять задания из очереди между исполнителями?	vector	fan/q,merge/q,flag/q	0.7726251355351085,0.7665380012798692,0.7628863543635659		5398	-
+ru	paraphrase	work/q	Как распределять задания из очереди между исполнителями?	hybrid	fan/q,merge/q,flag/q	0.7726251355351085,0.7665380012798692,0.7628863543635659		5203	-
+en	speech	work/q	what are completing consumers	lex	work/q	80	work/q	14	14
+en	speech	work/q	what are completing consumers	vector	work/q,fan/q,metric/q	0.8458973349827422,0.8223636884903576,0.80181640173352	work/q,fan/q,metric/q	3621	3622
+en	speech	work/q	what are completing consumers	hybrid	work/q,fan/q,metric/q	0.9258973349827422,0.8223636884903576,0.80181640173352	work/q,fan/q,metric/q	3343	3344
+ru	speech	work/q	что такое конкурирующие потреби тели	lex				18	-
+ru	speech	work/q	что такое конкурирующие потреби тели	vector	lock/q,work/q,expire/q	0.7735370924190987,0.7609935344466826,0.7609487028580686		2911	-
+ru	speech	work/q	что такое конкурирующие потреби тели	hybrid	lock/q,work/q,expire/q	0.7735370924190987,0.7609935344466826,0.7609487028580686		3554	-
+en	near	work/q	Which queue pattern assigns just one worker instead of broadcasting copies?	lex	flag/q,merge/q,work/q	15,15,15		17	-
+en	near	work/q	Which queue pattern assigns just one worker instead of broadcasting copies?	vector	work/q,fan/q,flag/q	0.8327363899927233,0.806552121737435,0.7932790156524265	work/q,fan/q	5144	5144
+en	near	work/q	Which queue pattern assigns just one worker instead of broadcasting copies?	hybrid	work/q,fan/q,flag/q	0.8477363899927233,0.820552121737435,0.8082790156524265	work/q,fan/q,flag/q	6093	6093
+ru	near	work/q	Как назначить одного обработчика из очереди вместо рассылки копий?	lex				23	-
+ru	near	work/q	Как назначить одного обработчика из очереди вместо рассылки копий?	vector	fan/q,zone/q,lock/q	0.7974991539945577,0.7791511052561091,0.7782485006141253		5987	-
+ru	near	work/q	Как назначить одного обработчика из очереди вместо рассылки копий?	hybrid	fan/q,zone/q,lock/q	0.7974991539945577,0.7791511052561091,0.7782485006141253		5961	-
+en	missing	-	Which library implements competing consumers here?	lex	work/q	44	work/q	20	21
+en	missing	-	Which library implements competing consumers here?	vector	work/q,fan/q,flag/q	0.8116165924100418,0.7817851118312514,0.7619346955773387	work/q	4411	4412
+en	missing	-	Which library implements competing consumers here?	hybrid	work/q,fan/q,flag/q	0.8556165924100418,0.7817851118312514,0.7619346955773387	work/q	4467	4468
+ru	missing	-	Какой библиотекой у нас реализованы конкурирующие потребители?	lex				29	-
+ru	missing	-	Какой библиотекой у нас реализованы конкурирующие потребители?	vector	lock/q,fan/q,canary/q	0.7555156195374398,0.7437640798560144,0.7426953302647658		4553	-
+ru	missing	-	Какой библиотекой у нас реализованы конкурирующие потребители?	hybrid	lock/q,fan/q,canary/q	0.7555156195374398,0.7437640798560144,0.7426953302647658		4456	-
+en	paraphrase	zone/q	How does a secondary name server obtain its records?	lex				15	-
+en	paraphrase	zone/q	How does a secondary name server obtain its records?	vector	zone/q,expire/q,sort/q	0.874166191886645,0.8474703735857577,0.8278166333329281	zone/q,expire/q,sort/q	3817	3818
+en	paraphrase	zone/q	How does a secondary name server obtain its records?	hybrid	zone/q,expire/q,sort/q	0.874166191886645,0.8474703735857577,0.8278166333329281	zone/q,expire/q,sort/q	4160	4160
+ru	paraphrase	zone/q	Откуда второй сервер имён берёт записи зоны?	lex				18	-
+ru	paraphrase	zone/q	Откуда второй сервер имён берёт записи зоны?	vector	zone/q,merge/q,fan/q	0.802502619826748,0.7453335421307623,0.734740149151782	zone/q	4145	4145
+ru	paraphrase	zone/q	Откуда второй сервер имён берёт записи зоны?	hybrid	zone/q,merge/q,fan/q	0.802502619826748,0.7453335421307623,0.734740149151782	zone/q	4288	4288
+en	speech	zone/q	what is a dee en ess sewn transfer	lex	zone/q	25		18	-
+en	speech	zone/q	what is a dee en ess sewn transfer	vector	zone/q,blue/q,flag/q	0.7996293216272378,0.7899194206722221,0.7839800188017884		3982	-
+en	speech	zone/q	what is a dee en ess sewn transfer	hybrid	zone/q,blue/q,flag/q	0.8246293216272378,0.7899194206722221,0.7839800188017884	zone/q	3634	3634
+ru	speech	zone/q	как идёт трансфер зоны дэ эн эсс	lex				18	-
+ru	speech	zone/q	как идёт трансфер зоны дэ эн эсс	vector	zone/q,blue/q,fan/q	0.8022423596792757,0.7800812909921554,0.774761058276892	zone/q	4238	4239
+ru	speech	zone/q	как идёт трансфер зоны дэ эн эсс	hybrid	zone/q,blue/q,fan/q	0.8022423596792757,0.7800812909921554,0.774761058276892	zone/q	3681	3681
+en	near	zone/q	How do DNS servers copy zones rather than age out cached records?	lex	zone/q,read/q,expire/q	30,16,15		17	-
+en	near	zone/q	How do DNS servers copy zones rather than age out cached records?	vector	zone/q,expire/q,write/q	0.8930656442599835,0.8733907663333955,0.8689997364413186	zone/q,expire/q,write/q	4755	4757
+en	near	zone/q	How do DNS servers copy zones rather than age out cached records?	hybrid	zone/q,expire/q,write/q	0.9230656442599835,0.8883907663333955,0.8829997364413186	zone/q,expire/q,write/q	5272	5273
+ru	near	zone/q	Как DNS серверы копируют зоны вместо удаления устаревших записей кеша?	lex	zone/q,expire/q	15,15		23	-
+ru	near	zone/q	Как DNS серверы копируют зоны вместо удаления устаревших записей кеша?	vector	zone/q,expire/q,write/q	0.8420677645611225,0.7833752324522075,0.7786926358618149	zone/q	6586	6587
+ru	near	zone/q	Как DNS серверы копируют зоны вместо удаления устаревших записей кеша?	hybrid	zone/q,expire/q,write/q	0.8570677645611225,0.7983752324522075,0.7786926358618149	zone/q	5842	5843
+en	missing	-	Who owns DNS support?	lex	zone/q,expire/q	28,28		14	-
+en	missing	-	Who owns DNS support?	vector	zone/q,expire/q,fan/q	0.7912624140168443,0.7773334640838042,0.7682216912448437		3865	-
+en	missing	-	Who owns DNS support?	hybrid	zone/q,expire/q,fan/q	0.8192624140168443,0.8053334640838042,0.7682216912448437	zone/q,expire/q	3368	3369
+ru	missing	-	Кто отвечает за поддержку DNS?	lex	zone/q,expire/q	25,25		24	-
+ru	missing	-	Кто отвечает за поддержку DNS?	vector	zone/q,expire/q,trace/q	0.7811096938575952,0.7677080965676033,0.7523828155354068		3430	-
+ru	missing	-	Кто отвечает за поддержку DNS?	hybrid	zone/q,expire/q,trace/q	0.8061096938575952,0.7927080965676033,0.7523828155354068	zone/q	4079	4079
+en	paraphrase	expire/q	When must a resolver ask again for a cached record?	lex	read/q,write/q,join/q	22,18,18		19	-
+en	paraphrase	expire/q	When must a resolver ask again for a cached record?	vector	expire/q,read/q,write/q	0.8773579350843279,0.8161674107832343,0.8160402047947866	expire/q,read/q,write/q	4274	4275
+en	paraphrase	expire/q	When must a resolver ask again for a cached record?	hybrid	expire/q,read/q,write/q	0.8773579350843279,0.8381674107832343,0.8340402047947866	expire/q,read/q,write/q	4553	4554
+ru	paraphrase	expire/q	Что определяет срок хранения записи у резолвера?	lex				18	-
+ru	paraphrase	expire/q	Что определяет срок хранения записи у резолвера?	vector	expire/q,sort/q,lease/q	0.7829209491537619,0.7711343781044389,0.761388975932129		4409	-
+ru	paraphrase	expire/q	Что определяет срок хранения записи у резолвера?	hybrid	expire/q,sort/q,lease/q	0.7829209491537619,0.7711343781044389,0.761388975932129		4374	-
+en	speech	expire/q	what does dee en ess tea tea el control	lex	expire/q	22		15	-
+en	speech	expire/q	what does dee en ess tea tea el control	vector	expire/q,flag/q,blue/q	0.7983370753661453,0.7937877014605536,0.7836922701199424		3720	-
+en	speech	expire/q	what does dee en ess tea tea el control	hybrid	expire/q,flag/q,blue/q	0.8203370753661453,0.7937877014605536,0.7836922701199424	expire/q	3682	3682
+ru	speech	expire/q	что задаёт днс ти ти эль эль	lex				18	-
+ru	speech	expire/q	что задаёт днс ти ти эль эль	vector	zone/q,expire/q,fan/q	0.8139031573353118,0.8120511034109348,0.7980887953788721	zone/q,expire/q	5276	5277
+ru	speech	expire/q	что задаёт днс ти ти эль эль	hybrid	zone/q,expire/q,fan/q	0.8139031573353118,0.8120511034109348,0.7980887953788721	zone/q,expire/q	4291	4292
+en	near	expire/q	Which DNS field limits cache lifetime instead of copying zones?	lex	zone/q,read/q,expire/q	33,18,16		17	-
+en	near	expire/q	Which DNS field limits cache lifetime instead of copying zones?	vector	zone/q,expire/q,write/q	0.8597752719759039,0.8351601165205439,0.809346475444772	zone/q,expire/q,write/q	5744	5745
+en	near	expire/q	Which DNS field limits cache lifetime instead of copying zones?	hybrid	zone/q,expire/q,read/q	0.8927752719759039,0.8511601165205439,0.826570570742278	zone/q,expire/q,read/q	5315	5316
+ru	near	expire/q	Какое поле DNS ограничивает жизнь кеша вместо передачи зон?	lex	zone/q,expire/q	16,16		21	-
+ru	near	expire/q	Какое поле DNS ограничивает жизнь кеша вместо передачи зон?	vector	zone/q,expire/q,flag/q	0.8056827290296976,0.7736664037938921,0.7602690923072111	zone/q	5689	5689
+ru	near	expire/q	Какое поле DNS ограничивает жизнь кеша вместо передачи зон?	hybrid	zone/q,expire/q,flag/q	0.8216827290296976,0.7896664037938921,0.7602690923072111	zone/q	5146	5147
+en	missing	-	What DNS TTL did we set for the homepage?	lex	expire/q,zone/q	50,25	expire/q	19	20
+en	missing	-	What DNS TTL did we set for the homepage?	vector	expire/q,zone/q,flag/q	0.8172882300769995,0.7876263958471329,0.7662385191705609	expire/q	4951	4952
+en	missing	-	What DNS TTL did we set for the homepage?	hybrid	expire/q,zone/q,flag/q	0.8672882300769995,0.8126263958471329,0.7662385191705609	expire/q,zone/q	4551	4552
+ru	missing	-	Какой TTL записи DNS задан для главной страницы?	lex	expire/q,zone/q	36,18	expire/q	24	24
+ru	missing	-	Какой TTL записи DNS задан для главной страницы?	vector	expire/q,zone/q,flag/q	0.8306235865443208,0.8211341154243883,0.7723054580262289	expire/q,zone/q	5142	5143
+ru	missing	-	Какой TTL записи DNS задан для главной страницы?	hybrid	expire/q,zone/q,flag/q	0.8666235865443208,0.8391341154243883,0.7723054580262289	expire/q,zone/q	4380	4381
+en	unrelated	-	How do I tune a violin?	lex				13	-
+en	unrelated	-	How do I tune a violin?	vector	merge/q,sort/q,join/q	0.8095371741156698,0.7966918647474939,0.7919689445515843	merge/q	4686	4689
+en	unrelated	-	How do I tune a violin?	hybrid	merge/q,sort/q,join/q	0.8095371741156698,0.7966918647474939,0.7919689445515843	merge/q	3627	3627
+ru	unrelated	-	Как настроить скрипку?	lex				16	-
+ru	unrelated	-	Как настроить скрипку?	vector	size/q,fan/q,flag/q	0.7351243787972546,0.7237144244635956,0.7230176567954827		3723	-
+ru	unrelated	-	Как настроить скрипку?	hybrid	size/q,fan/q,flag/q	0.7351243787972546,0.7237144244635956,0.7230176567954827		3479	-
+en	unrelated	-	Which herbs tolerate frost?	lex				15	-
+en	unrelated	-	Which herbs tolerate frost?	vector	lock/q,metric/q,sort/q	0.7589068961603036,0.7476713112949591,0.7404794230629751		3589	-
+en	unrelated	-	Which herbs tolerate frost?	hybrid	lock/q,metric/q,sort/q	0.7589068961603036,0.7476713112949591,0.7404794230629751		4014	-
+ru	unrelated	-	Какие травы выдерживают заморозки?	lex				17	-
+ru	unrelated	-	Какие травы выдерживают заморозки?	vector	lock/q,size/q,write/q	0.7189124018811581,0.7170290935399305,0.7118252879486113		4204	-
+ru	unrelated	-	Какие травы выдерживают заморозки?	hybrid	lock/q,size/q,write/q	0.7189124018811581,0.7170290935399305,0.7118252879486113		4491	-
+en	unrelated	-	Why is the ocean salty?	lex				14	-
+en	unrelated	-	Why is the ocean salty?	vector	read/q,sort/q,metric/q	0.8175797895402834,0.8168418300162877,0.81601605144025	read/q,sort/q,metric/q	3182	3183
+en	unrelated	-	Why is the ocean salty?	hybrid	read/q,sort/q,metric/q	0.8175797895402834,0.8168418300162877,0.81601605144025	read/q,sort/q,metric/q	3026	3026
+ru	unrelated	-	Почему океан солёный?	lex				16	-
+ru	unrelated	-	Почему океан солёный?	vector	lock/q,metric/q,expire/q	0.711961424781377,0.711060572861963,0.7105946052673906		3584	-
+ru	unrelated	-	Почему океан солёный?	hybrid	lock/q,metric/q,expire/q	0.711961424781377,0.711060572861963,0.7105946052673906		3283	-
+en	unrelated	-	Where can I rent a kayak?	lex				14	-
+en	unrelated	-	Where can I rent a kayak?	vector	sort/q,write/q,read/q	0.7815804698064888,0.7759993875173201,0.7741381920938871		3181	-
+en	unrelated	-	Where can I rent a kayak?	hybrid	sort/q,write/q,read/q	0.7815804698064888,0.7759993875173201,0.7741381920938871		3365	-
+ru	unrelated	-	Где арендовать байдарку?	lex				16	-
+ru	unrelated	-	Где арендовать байдарку?	vector	blue/q,sort/q,lease/q	0.7325878084669808,0.7325812799805821,0.7321232897860369		4268	-
+ru	unrelated	-	Где арендовать байдарку?	hybrid	blue/q,sort/q,lease/q	0.7325878084669808,0.7325812799805821,0.7321232897860369		3611	-

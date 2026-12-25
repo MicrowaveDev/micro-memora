@@ -76,7 +76,19 @@ def report(split, path):
     header, *data = read(path)
     rows = [dict(zip(header, row)) for row in data]
     keys = {(q, m) for q, v in expected.items() if v[0] == split for m in METHODS}
+    ids = {v[3] for v in expected.values()} - {"-"}
     for r in rows:
+        raw = r["raw"].split(",") if r["raw"] else []
+        shown = r["shown"].split(",") if r["shown"] else []
+        scores = [float(s) for s in r["scores"].split(",") if s]
+        assert len(set(raw)) == len(raw) == len(scores) <= 3 and set(raw) <= ids
+        assert scores == sorted(scores, reverse=True)
+        if r["method"] != "lex":
+            assert len(raw) == 3
+        # No exact stopword-only titles occur in the frozen corpus.
+        cut = 36 if r["method"] == "lex" else 0.80
+        assert shown == [i for i, score in zip(raw, scores) if score >= cut]
+        assert bool(shown) == (r["answer_us"] != "-")
         keys.remove((r["query"], r["method"]))
         assert expected[r["query"]] == (split, r["lang"], r["group"], r["gold"])
     assert not keys

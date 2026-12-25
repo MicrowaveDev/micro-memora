@@ -239,6 +239,8 @@ mod tests {
         let hits = lexical("Why use a connection pool?", "team", &docs);
         assert_eq!(hits[0].id, "pool/q");
         assert!(hits[1].tagged);
+        docs[0].question = "Connection pool";
+        assert_eq!(display(&lexical("pool", "", &docs), 36.)[0], "pool/q");
         assert_eq!(display(&lexical("pool", "team", &docs), 36.)[0], "thread/q");
         assert_eq!(
             display(&lexical("covering index", "", &docs), 36.),

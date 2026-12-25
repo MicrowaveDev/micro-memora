@@ -41,6 +41,24 @@ cargo run --locked --offline --example probe -- "$runtime" .local/e5 > .local/re
 
 The example writes per-query comparisons to stdout and split summaries to stderr. Any ordered top-three change or absolute top-score delta above 0.00001 fails the run. See [M1 findings](docs/plan.md#m1--reproduce-retrieval-in-rust) for precision limits and misses.
 
+## Replay M2
+
+[Results and frozen protocol](docs/m2.md) give a **no-go** for integration. The separate example uses the same pinned runtime and model paths as above. It needs no sibling checkout. Use Python 3 with assertions enabled and the standard library. Run from the repository root on macOS after preparation.
+
+```sh
+set -e
+shasum -a 256 -c model.sha256
+cargo test --locked --offline --example evaluate
+cargo build --locked --offline --release --example evaluate
+for split in dev test; do
+  /usr/bin/time -l target/release/examples/evaluate "$runtime" .local/e5 "$split" >".local/$split.tsv" 2>".local/$split.log"
+  python3 evaluation/report.py "$split" ".local/$split.tsv" >".local/$split-summary.tsv"
+  diff -u "evaluation/results/$split-summary.tsv" ".local/$split-summary.tsv"
+done
+```
+
+The report checks document separation, labels, method coverage, display decisions and dev calibration. For a model-free review substitute `evaluation/results/$split.tsv` as its input. Compare quality tables across runs. Timings vary. The headerless [fixtures](evaluation/) use split, document, question and optional answer for cards, then anchor document, group, English and Russian for query pairs. Missing and unrelated groups have no correct answer.
+
 ## Library contract
 
 ```rust
