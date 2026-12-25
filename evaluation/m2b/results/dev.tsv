@@ -1,0 +1,177 @@
+lang	group	gold	query	method	raw	scores	shown	search_us	answer_us
+en	paraphrase	stack/q	Which item comes off the top after a push?	lex				10	-
+en	paraphrase	stack/q	Which item comes off the top after a push?	vector	stack/q,deque/q,capture/q	0.8525476334907114,0.8241680416664542,0.8050935720114788	stack/q,deque/q,capture/q	2696	2697
+en	paraphrase	stack/q	Which item comes off the top after a push?	hybrid	stack/q,deque/q,capture/q	0.8525476334907114,0.8241680416664542,0.8050935720114788	stack/q,deque/q,capture/q	2354	2355
+en	paraphrase	stack/q	Which item comes off the top after a push?	centered	stack/q,deque/q,capture/q	0.07293051333479561,0.04455092151053841,0.02547645185556302		2126	-
+ru	paraphrase	stack/q	Что снимется с вершины сразу после добавления?	lex				14	-
+ru	paraphrase	stack/q	Что снимется с вершины сразу после добавления?	vector	crop/q,scale/q,vector/q	0.7838311314673005,0.7767783671929249,0.7721676251562796		2409	-
+ru	paraphrase	stack/q	Что снимется с вершины сразу после добавления?	hybrid	crop/q,scale/q,vector/q	0.7838311314673005,0.7767783671929249,0.7721676251562796		2572	-
+ru	paraphrase	stack/q	Что снимется с вершины сразу после добавления?	centered	crop/q,scale/q,vector/q	0.0427231596198443,0.035670395345468675,0.03105965330882332		2489	-
+en	speech	stack/q	how do you pop a st ack	lex				10	-
+en	speech	stack/q	how do you pop a st ack	vector	stack/q,sprite/q,debounce/q	0.8450058043741834,0.8015837368729949,0.7969252592717455	stack/q,sprite/q	1836	1837
+en	speech	stack/q	how do you pop a st ack	hybrid	stack/q,sprite/q,debounce/q	0.8450058043741834,0.8015837368729949,0.7969252592717455	stack/q,sprite/q	1811	1811
+en	speech	stack/q	how do you pop a st ack	centered	stack/q,sprite/q,debounce/q	0.05986305154121396,0.016440984040025475,0.011782506438776097		2087	-
+ru	speech	stack/q	как снимают элемент со стекаа	lex				14	-
+ru	speech	stack/q	как снимают элемент со стекаа	vector	stack/q,scale/q,crop/q	0.8003095192926309,0.7795675125335468,0.7764195349752565	stack/q	2020	2021
+ru	speech	stack/q	как снимают элемент со стекаа	hybrid	stack/q,scale/q,crop/q	0.8003095192926309,0.7795675125335468,0.7764195349752565	stack/q	1946	1946
+ru	speech	stack/q	как снимают элемент со стекаа	centered	stack/q,scale/q,crop/q	0.043632576794390254,0.022890570035306146,0.01974259247701582		1736	-
+en	near	stack/q	Which end of a stack can I pop from unlike a deque?	lex	stack/q,deque/q	20,18		12	-
+en	near	stack/q	Which end of a stack can I pop from unlike a deque?	vector	stack/q,deque/q,vector/q	0.867665713893849,0.85128058061949,0.7960848963526214	stack/q,deque/q	2648	2648
+en	near	stack/q	Which end of a stack can I pop from unlike a deque?	hybrid	stack/q,deque/q,vector/q	0.8876657138938491,0.86928058061949,0.7960848963526214	stack/q,deque/q	2417	2417
+en	near	stack/q	Which end of a stack can I pop from unlike a deque?	centered	stack/q,deque/q,vector/q	0.08497638962176246,0.06859125634740337,0.013395572080534768		2485	-
+ru	near	stack/q	С какого конца можно извлекать из стека в отличие от дека?	lex				19	-
+ru	near	stack/q	С какого конца можно извлекать из стека в отличие от дека?	vector	deque/q,stack/q,crop/q	0.7936785039404886,0.7763254481526027,0.7570694228753557		2458	-
+ru	near	stack/q	С какого конца можно извлекать из стека в отличие от дека?	hybrid	deque/q,stack/q,crop/q	0.7936785039404886,0.7763254481526027,0.7570694228753557		2298	-
+ru	near	stack/q	С какого конца можно извлекать из стека в отличие от дека?	centered	deque/q,stack/q,crop/q	0.058766879396906724,0.041413823609020906,0.022157798331773892		2671	-
+en	missing	-	What is the stack capacity in bytes?	lex	stack/q	33		13	-
+en	missing	-	What is the stack capacity in bytes?	vector	stack/q,throttle/q,vector/q	0.8136457411522854,0.7918635172000528,0.7849321401755579	stack/q	2528	2528
+en	missing	-	What is the stack capacity in bytes?	hybrid	stack/q,throttle/q,vector/q	0.8466457411522854,0.7918635172000528,0.7849321401755579	stack/q	1815	1815
+en	missing	-	What is the stack capacity in bytes?	centered	stack/q,throttle/q,vector/q	0.0454847047362692,0.023702480784036584,0.016771103759541717		1740	-
+ru	missing	-	Сколько байт вмещает стек?	lex				11	-
+ru	missing	-	Сколько байт вмещает стек?	vector	scale/q,vector/q,stack/q	0.7585324240492495,0.7469877399176968,0.7469221005750946		1893	-
+ru	missing	-	Сколько байт вмещает стек?	hybrid	scale/q,vector/q,stack/q	0.7585324240492495,0.7469877399176968,0.7469221005750946		2250	-
+ru	missing	-	Сколько байт вмещает стек?	centered	scale/q,vector/q,stack/q	0.03172980781611934,0.020185123684566708,0.020119484341964422		2003	-
+en	paraphrase	deque/q	Which container accepts inserts at both ends?	lex				11	-
+en	paraphrase	deque/q	Which container accepts inserts at both ends?	vector	deque/q,throttle/q,stack/q	0.8428798493930795,0.7738595413815997,0.7733678907351944	deque/q	1971	1972
+en	paraphrase	deque/q	Which container accepts inserts at both ends?	hybrid	deque/q,throttle/q,stack/q	0.8428798493930795,0.7738595413815997,0.7733678907351944	deque/q	1793	1793
+en	paraphrase	deque/q	Which container accepts inserts at both ends?	centered	deque/q,throttle/q,stack/q	0.07761648056679182,0.008596172555312087,0.008104521908906759		1957	-
+ru	paraphrase	deque/q	Какая структура допускает вставку с двух сторон?	lex				11	-
+ru	paraphrase	deque/q	Какая структура допускает вставку с двух сторон?	vector	grid/q,flex/q,sprite/q	0.7341090802678891,0.7310506530522601,0.7268784021210615		2454	-
+ru	paraphrase	deque/q	Какая структура допускает вставку с двух сторон?	hybrid	grid/q,flex/q,sprite/q	0.7341090802678891,0.7310506530522601,0.7268784021210615		2360	-
+ru	paraphrase	deque/q	Какая структура допускает вставку с двух сторон?	centered	grid/q,flex/q,sprite/q	0.028034577699409757,0.024976150483780768,0.020803899552582106		2258	-
+en	speech	deque/q	can i remove from either side of a deck queue	lex	stack/q	22		12	-
+en	speech	deque/q	can i remove from either side of a deck queue	vector	deque/q,stack/q,vector/q	0.8471181671645982,0.8212937618580559,0.8056023212090702	deque/q,stack/q,vector/q	2503	2504
+en	speech	deque/q	can i remove from either side of a deck queue	hybrid	deque/q,stack/q,vector/q	0.8471181671645982,0.8432937618580559,0.8056023212090702	deque/q,stack/q,vector/q	2275	2275
+en	speech	deque/q	can i remove from either side of a deck queue	centered	deque/q,stack/q,vector/q	0.06489538734437228,0.03907098203782999,0.02337954138884424		2499	-
+ru	speech	deque/q	можно ли удалять с двух концов дэ ка	lex				15	-
+ru	speech	deque/q	можно ли удалять с двух концов дэ ка	vector	deque/q,stack/q,vector/q	0.8119555334926616,0.7801429446547044,0.7795829239276653	deque/q	2057	2057
+ru	speech	deque/q	можно ли удалять с двух концов дэ ка	hybrid	deque/q,stack/q,vector/q	0.8119555334926616,0.7801429446547044,0.7795829239276653	deque/q	1783	1783
+ru	speech	deque/q	можно ли удалять с двух концов дэ ка	centered	deque/q,stack/q,vector/q	0.05431998668515048,0.022507397847193245,0.021947377120154155		1886	-
+en	near	deque/q	How does a deque extend a stack's removal options?	lex	stack/q,deque/q	44,20	stack/q	9	9
+en	near	deque/q	How does a deque extend a stack's removal options?	vector	deque/q,stack/q,crop/q	0.862915167905558,0.853338855364791,0.8099671658670408	deque/q,stack/q,crop/q	2721	2722
+en	near	deque/q	How does a deque extend a stack's removal options?	hybrid	stack/q,deque/q,crop/q	0.8973388553647911,0.882915167905558,0.8099671658670408	stack/q,deque/q,crop/q	3004	3005
+en	near	deque/q	How does a deque extend a stack's removal options?	centered	deque/q,stack/q,crop/q	0.07002221807726727,0.06044590553650031,0.017074216038750034		2893	-
+ru	near	deque/q	Какие варианты удаления добавляет дек по сравнению со стеком?	lex				14	-
+ru	near	deque/q	Какие варианты удаления добавляет дек по сравнению со стеком?	vector	stack/q,deque/q,vector/q	0.7821989905380305,0.7813787412640054,0.7642578948817313		2845	-
+ru	near	deque/q	Какие варианты удаления добавляет дек по сравнению со стеком?	hybrid	stack/q,deque/q,vector/q	0.7821989905380305,0.7813787412640054,0.7642578948817313		2977	-
+ru	near	deque/q	Какие варианты удаления добавляет дек по сравнению со стеком?	centered	stack/q,deque/q,vector/q	0.04499509856469819,0.04417484929067306,0.02705400290839899		2710	-
+en	missing	-	Which library implements our deque?	lex	deque/q	22		9	-
+en	missing	-	Which library implements our deque?	vector	deque/q,bubble/q,vector/q	0.7863377098465691,0.7600713594924852,0.7589042508600305		1856	-
+en	missing	-	Which library implements our deque?	hybrid	deque/q,bubble/q,vector/q	0.8083377098465692,0.7600713594924852,0.7589042508600305	deque/q	1793	1793
+en	missing	-	Which library implements our deque?	centered	deque/q,bubble/q,vector/q	0.04122464179507401,0.014958291440990035,0.013791182808535418		2028	-
+ru	missing	-	Из какой библиотеки взяли дек?	lex				15	-
+ru	missing	-	Из какой библиотеки взяли дек?	vector	bubble/q,vector/q,deque/q	0.7196716359891803,0.7144119051636897,0.7073896787430204		1882	-
+ru	missing	-	Из какой библиотеки взяли дек?	hybrid	bubble/q,vector/q,deque/q	0.7196716359891803,0.7144119051636897,0.7073896787430204		1847	-
+ru	missing	-	Из какой библиотеки взяли дек?	centered	bubble/q,vector/q,deque/q	0.03016353676720318,0.024903805941712598,0.0178815795210433		2196	-
+en	paraphrase	crop/q	How can I cut the borders off a photo?	lex				12	-
+en	paraphrase	crop/q	How can I cut the borders off a photo?	vector	crop/q,lazy/q,vector/q	0.8414676889802265,0.8410373299890596,0.8365129183300118	crop/q,lazy/q,vector/q	2360	2360
+en	paraphrase	crop/q	How can I cut the borders off a photo?	hybrid	crop/q,lazy/q,vector/q	0.8414676889802265,0.8410373299890596,0.8365129183300118	crop/q,lazy/q,vector/q	2577	2577
+en	paraphrase	crop/q	How can I cut the borders off a photo?	centered	crop/q,lazy/q,vector/q	0.035521368556851174,0.03509100956568423,0.030566597906636517		1961	-
+ru	paraphrase	crop/q	Как отрезать поля у фотографии?	lex				11	-
+ru	paraphrase	crop/q	Как отрезать поля у фотографии?	vector	scale/q,crop/q,lazy/q	0.7923162172227018,0.7892671881675392,0.780005233364013		1810	-
+ru	paraphrase	crop/q	Как отрезать поля у фотографии?	hybrid	scale/q,crop/q,lazy/q	0.7923162172227018,0.7892671881675392,0.780005233364013		1717	-
+ru	paraphrase	crop/q	Как отрезать поля у фотографии?	centered	scale/q,crop/q,lazy/q	0.05229319306790903,0.04924416401274634,0.03998220920922013		1703	-
+en	speech	crop/q	what does image cropp ing do	lex	crop/q,scale/q,lazy/q	66,33,33	crop/q	9	9
+en	speech	crop/q	what does image cropp ing do	vector	crop/q,scale/q,vector/q	0.8636383561375613,0.8121113971050853,0.8032906064872403	crop/q,scale/q,vector/q	1855	1856
+en	speech	crop/q	what does image cropp ing do	hybrid	crop/q,scale/q,lazy/q	0.9296383561375614,0.8451113971050853,0.829141958919952	crop/q,scale/q,lazy/q	1962	1962
+en	speech	crop/q	what does image cropp ing do	centered	crop/q,scale/q,vector/q	0.08192735806679285,0.030400399034316794,0.021579608416471774		1516	-
+ru	speech	crop/q	что делает об резка фото	lex				10	-
+ru	speech	crop/q	что делает об резка фото	vector	scale/q,crop/q,lazy/q	0.8123029634374882,0.8065948150251216,0.7816355982305543	scale/q,crop/q	1752	1752
+ru	speech	crop/q	что делает об резка фото	hybrid	scale/q,crop/q,lazy/q	0.8123029634374882,0.8065948150251216,0.7816355982305543	scale/q,crop/q	1784	1784
+ru	speech	crop/q	что делает об резка фото	centered	scale/q,crop/q,lazy/q	0.049882622864669934,0.04417447445230338,0.019215257657736018		1786	-
+en	near	crop/q	Which edit loses the edges instead of scaling everything?	lex				9	-
+en	near	crop/q	Which edit loses the edges instead of scaling everything?	vector	scale/q,vector/q,crop/q	0.8132115198312327,0.8125709754035366,0.8121803327073216	scale/q,vector/q,crop/q	2842	2843
+en	near	crop/q	Which edit loses the edges instead of scaling everything?	hybrid	scale/q,vector/q,crop/q	0.8132115198312327,0.8125709754035366,0.8121803327073216	scale/q,vector/q,crop/q	2388	2388
+en	near	crop/q	Which edit loses the edges instead of scaling everything?	centered	scale/q,vector/q,crop/q	0.02813197344660323,0.02749142901890711,0.027100786322692083		2145	-
+ru	near	crop/q	Какая правка убирает края вместо изменения масштаба?	lex				11	-
+ru	near	crop/q	Какая правка убирает края вместо изменения масштаба?	vector	crop/q,vector/q,scale/q	0.7846677458693224,0.769325183540363,0.7592937969319545		2198	-
+ru	near	crop/q	Какая правка убирает края вместо изменения масштаба?	hybrid	crop/q,vector/q,scale/q	0.7846677458693224,0.769325183540363,0.7592937969319545		2799	-
+ru	near	crop/q	Какая правка убирает края вместо изменения масштаба?	centered	crop/q,vector/q,scale/q	0.04606913866477047,0.030726576335810996,0.020695189727402585		2644	-
+en	missing	-	What crop ratio is required for avatars?	lex	crop/q	28		12	-
+en	missing	-	What crop ratio is required for avatars?	vector	crop/q,scale/q,vector/q	0.8103131999347692,0.7906997626894964,0.773076717645542	crop/q	2337	2337
+en	missing	-	What crop ratio is required for avatars?	hybrid	crop/q,scale/q,vector/q	0.8383131999347693,0.7906997626894964,0.773076717645542	crop/q	2087	2087
+en	missing	-	What crop ratio is required for avatars?	centered	crop/q,scale/q,vector/q	0.05480987991075481,0.03519644266548194,0.017573397621527542		2317	-
+ru	missing	-	Какие пропорции нужны при обрезке аватара?	lex				13	-
+ru	missing	-	Какие пропорции нужны при обрезке аватара?	vector	scale/q,vector/q,throttle/q	0.7658844664561942,0.7595253625930068,0.7549403485997621		2268	-
+ru	missing	-	Какие пропорции нужны при обрезке аватара?	hybrid	scale/q,vector/q,throttle/q	0.7658844664561942,0.7595253625930068,0.7549403485997621		2051	-
+ru	missing	-	Какие пропорции нужны при обрезке аватара?	centered	scale/q,vector/q,throttle/q	0.03505062288681293,0.028691519023625545,0.02410650503038081		2014	-
+en	paraphrase	scale/q	How can I shrink a picture without losing the edges?	lex				8	-
+en	paraphrase	scale/q	How can I shrink a picture without losing the edges?	vector	scale/q,vector/q,lazy/q	0.871507885514837,0.8619714314440465,0.8432452643134221	scale/q,vector/q,lazy/q	2613	2614
+en	paraphrase	scale/q	How can I shrink a picture without losing the edges?	hybrid	scale/q,vector/q,lazy/q	0.871507885514837,0.8619714314440465,0.8432452643134221	scale/q,vector/q,lazy/q	2827	2827
+en	paraphrase	scale/q	How can I shrink a picture without losing the edges?	centered	scale/q,vector/q,lazy/q	0.05550536571480991,0.045968911644019395,0.027242744513394923		2367	-
+ru	paraphrase	scale/q	Как уменьшить картинку и оставить края?	lex				10	-
+ru	paraphrase	scale/q	Как уменьшить картинку и оставить края?	vector	scale/q,crop/q,vector/q	0.8124559781992207,0.807299723258874,0.8063675889005875	scale/q,crop/q,vector/q	1851	1852
+ru	paraphrase	scale/q	Как уменьшить картинку и оставить края?	hybrid	scale/q,crop/q,vector/q	0.8124559781992207,0.807299723258874,0.8063675889005875	scale/q,crop/q,vector/q	1845	1845
+ru	paraphrase	scale/q	Как уменьшить картинку и оставить края?	centered	scale/q,crop/q,vector/q	0.043868858422760115,0.038712603482413455,0.037780469124126914		2108	-
+en	speech	scale/q	how to re size a whole photo	lex				11	-
+en	speech	scale/q	how to re size a whole photo	vector	scale/q,vector/q,crop/q	0.8711318796389513,0.8257811615103433,0.8127123344840239	scale/q,vector/q,crop/q	2030	2031
+en	speech	scale/q	how to re size a whole photo	hybrid	scale/q,vector/q,crop/q	0.8711318796389513,0.8257811615103433,0.8127123344840239	scale/q,vector/q,crop/q	1947	1947
+en	speech	scale/q	how to re size a whole photo	centered	scale/q,vector/q,crop/q	0.0810058996847074,0.03565518155609937,0.022586354529779973		1919	-
+ru	speech	scale/q	как из менить размер всего снимка	lex				11	-
+ru	speech	scale/q	как из менить размер всего снимка	vector	scale/q,vector/q,crop/q	0.8171540218667176,0.7997427896847629,0.7839940193592464	scale/q	2058	2059
+ru	speech	scale/q	как из менить размер всего снимка	hybrid	scale/q,vector/q,crop/q	0.8171540218667176,0.7997427896847629,0.7839940193592464	scale/q	1986	1986
+ru	speech	scale/q	как из менить размер всего снимка	centered	scale/q,vector/q,crop/q	0.05841486885767244,0.041003636675717714,0.025254866350201244		1973	-
+en	near	scale/q	What happens to pixels during resizing instead of cropping?	lex	capture/q,crop/q,scale/q	40,22,22	capture/q	12	12
+en	near	scale/q	What happens to pixels during resizing instead of cropping?	vector	scale/q,crop/q,vector/q	0.8917231837566743,0.8908383687155237,0.8436352456739934	scale/q,crop/q,vector/q	2439	2439
+en	near	scale/q	What happens to pixels during resizing instead of cropping?	hybrid	scale/q,crop/q,capture/q	0.9137231837566743,0.9128383687155237,0.851191240718843	scale/q,crop/q,capture/q	2266	2266
+en	near	scale/q	What happens to pixels during resizing instead of cropping?	centered	scale/q,crop/q,vector/q	0.07785868112871808,0.07697386608756751,0.029770743046037218		2443	-
+ru	near	scale/q	Что происходит с пикселями при масштабировании вместо обрезки?	lex				20	-
+ru	near	scale/q	Что происходит с пикселями при масштабировании вместо обрезки?	vector	scale/q,vector/q,crop/q	0.8215260900348027,0.7974973834703355,0.7931380810080236	scale/q	3131	3132
+ru	near	scale/q	Что происходит с пикселями при масштабировании вместо обрезки?	hybrid	scale/q,vector/q,crop/q	0.8215260900348027,0.7974973834703355,0.7931380810080236	scale/q	3013	3013
+ru	near	scale/q	Что происходит с пикселями при масштабировании вместо обрезки?	centered	scale/q,vector/q,crop/q	0.06606658263000076,0.04203787606553355,0.03767857360322169		2897	-
+en	missing	-	Which interpolation filter is used for resizing?	lex	scale/q	25		15	-
+en	missing	-	Which interpolation filter is used for resizing?	vector	scale/q,crop/q,vector/q	0.8283672348079254,0.7866202989806766,0.7845911870565866	scale/q	2088	2089
+en	missing	-	Which interpolation filter is used for resizing?	hybrid	scale/q,crop/q,vector/q	0.8533672348079254,0.7866202989806766,0.7845911870565866	scale/q	1890	1890
+en	missing	-	Which interpolation filter is used for resizing?	centered	scale/q,crop/q,vector/q	0.06683348401814271,0.025086548190893954,0.0230574362668039		1842	-
+ru	missing	-	Каким фильтром интерполируют при изменении размера?	lex				11	-
+ru	missing	-	Каким фильтром интерполируют при изменении размера?	vector	scale/q,throttle/q,vector/q	0.7791929994188188,0.7622395217101237,0.7560229780402394		2477	-
+ru	missing	-	Каким фильтром интерполируют при изменении размера?	hybrid	scale/q,throttle/q,vector/q	0.7791929994188188,0.7622395217101237,0.7560229780402394		2806	-
+ru	missing	-	Каким фильтром интерполируют при изменении размера?	centered	scale/q,throttle/q,vector/q	0.04076325334234543,0.023809775633650276,0.017593231963766054		2738	-
+en	paraphrase	lazy/q	When should pictures below the fold be fetched?	lex	session/q	18		11	-
+en	paraphrase	lazy/q	When should pictures below the fold be fetched?	vector	lazy/q,crop/q,alt/q	0.8317323126978221,0.8098705460858647,0.8063700442601722	lazy/q,crop/q,alt/q	1888	1888
+en	paraphrase	lazy/q	When should pictures below the fold be fetched?	hybrid	lazy/q,crop/q,alt/q	0.8317323126978221,0.8098705460858647,0.8063700442601722	lazy/q,crop/q,alt/q	1826	1826
+en	paraphrase	lazy/q	When should pictures below the fold be fetched?	centered	lazy/q,crop/q,alt/q	0.047785172796355746,0.025923406184398368,0.022422904358705864		1917	-
+ru	paraphrase	lazy/q	Когда загружать картинки за пределами экрана?	lex				15	-
+ru	paraphrase	lazy/q	Когда загружать картинки за пределами экрана?	vector	lazy/q,scale/q,crop/q	0.8162584866852283,0.7882599877576764,0.7882036686567935	lazy/q	2502	2502
+ru	paraphrase	lazy/q	Когда загружать картинки за пределами экрана?	hybrid	lazy/q,scale/q,crop/q	0.8162584866852283,0.7882599877576764,0.7882036686567935	lazy/q	2480	2480
+ru	paraphrase	lazy/q	Когда загружать картинки за пределами экрана?	centered	lazy/q,scale/q,crop/q	0.05407383615080996,0.026075337223258055,0.02601901812237517		1918	-
+en	speech	lazy/q	why use lay zee image loading	lex	lazy/q,crop/q,scale/q	50,25,25	lazy/q	13	13
+en	speech	lazy/q	why use lay zee image loading	vector	lazy/q,scale/q,worker/q	0.8573295299101713,0.817525452982296,0.8128036426824172	lazy/q,scale/q,worker/q	1814	1815
+en	speech	lazy/q	why use lay zee image loading	hybrid	lazy/q,scale/q,worker/q	0.9073295299101714,0.842525452982296,0.8378036426824172	lazy/q,scale/q,worker/q	2127	2128
+en	speech	lazy/q	why use lay zee image loading	centered	lazy/q,scale/q,worker/q	0.07102851537152244,0.031224438443647085,0.02650262814376836		1776	-
+ru	speech	lazy/q	зачем лени вая загрузка картинок	lex				11	-
+ru	speech	lazy/q	зачем лени вая загрузка картинок	vector	lazy/q,scale/q,alt/q	0.8237343373900949,0.7989364002728065,0.7989304460040586	lazy/q	2078	2078
+ru	speech	lazy/q	зачем лени вая загрузка картинок	hybrid	lazy/q,scale/q,alt/q	0.8237343373900949,0.7989364002728065,0.7989304460040586	lazy/q	1998	1998
+ru	speech	lazy/q	зачем лени вая загрузка картинок	centered	lazy/q,scale/q,alt/q	0.04712984017119293,0.022331903053904534,0.02232594878515659		2348	-
+en	near	lazy/q	Can I postpone image downloads instead of reducing dimensions?	lex	crop/q,scale/q,lazy/q	22,22,22		9	-
+en	near	lazy/q	Can I postpone image downloads instead of reducing dimensions?	vector	lazy/q,scale/q,vector/q	0.853416104262762,0.8465316743693804,0.8445437738543234	lazy/q,scale/q,vector/q	2909	2909
+en	near	lazy/q	Can I postpone image downloads instead of reducing dimensions?	hybrid	lazy/q,scale/q,crop/q	0.8754161042627621,0.8685316743693804,0.8542068183638171	lazy/q,scale/q,crop/q	2225	2225
+en	near	lazy/q	Can I postpone image downloads instead of reducing dimensions?	centered	lazy/q,scale/q,vector/q	0.03785404896120592,0.03096961906782425,0.02898171855276732		2250	-
+ru	near	lazy/q	Как отложить загрузку фото вместо уменьшения размера?	lex				12	-
+ru	near	lazy/q	Как отложить загрузку фото вместо уменьшения размера?	vector	lazy/q,scale/q,vector/q	0.8156652602093819,0.7980761721475202,0.7892408398176477	lazy/q	2612	2612
+ru	near	lazy/q	Как отложить загрузку фото вместо уменьшения размера?	hybrid	lazy/q,scale/q,vector/q	0.8156652602093819,0.7980761721475202,0.7892408398176477	lazy/q	2514	2514
+ru	near	lazy/q	Как отложить загрузку фото вместо уменьшения размера?	centered	lazy/q,scale/q,vector/q	0.057164937910239244,0.03957584984837759,0.03074051751850504		2713	-
+en	missing	-	How many pixels ahead does lazy loading start?	lex	lazy/q	22		10	-
+en	missing	-	How many pixels ahead does lazy loading start?	vector	lazy/q,scale/q,vector/q	0.8627102710265743,0.8176481290006385,0.7976769399045399	lazy/q,scale/q	2183	2183
+en	missing	-	How many pixels ahead does lazy loading start?	hybrid	lazy/q,scale/q,vector/q	0.8847102710265743,0.8176481290006385,0.7976769399045399	lazy/q,scale/q	2860	2860
+en	missing	-	How many pixels ahead does lazy loading start?	centered	lazy/q,scale/q,vector/q	0.08826897876537076,0.04320683673943504,0.02323564764333641		2471	-
+ru	missing	-	За сколько пикселей начинается ленивая загрузка?	lex				12	-
+ru	missing	-	За сколько пикселей начинается ленивая загрузка?	vector	lazy/q,scale/q,throttle/q	0.7877019860431084,0.7797819489953245,0.7686236870500869		2246	-
+ru	missing	-	За сколько пикселей начинается ленивая загрузка?	hybrid	lazy/q,scale/q,throttle/q	0.7877019860431084,0.7797819489953245,0.7686236870500869		2166	-
+ru	missing	-	За сколько пикселей начинается ленивая загрузка?	centered	lazy/q,scale/q,throttle/q	0.041088901729678384,0.033168864681894505,0.022010602736656892		2406	-
+en	unrelated	-	When do cranes migrate south?	lex	session/q	25		10	-
+en	unrelated	-	When do cranes migrate south?	vector	crop/q,bubble/q,lazy/q	0.7888962420879502,0.7605567971434719,0.756191856650559		1817	-
+en	unrelated	-	When do cranes migrate south?	hybrid	crop/q,bubble/q,lazy/q	0.7888962420879502,0.7605567971434719,0.756191856650559		1771	-
+en	unrelated	-	When do cranes migrate south?	centered	crop/q,bubble/q,lazy/q	0.04343646637536003,0.015097021430881763,0.010732080937968846		1725	-
+ru	unrelated	-	Когда журавли улетают на юг?	lex				10	-
+ru	unrelated	-	Когда журавли улетают на юг?	vector	bubble/q,capture/q,crop/q	0.7250148859953492,0.7074969059040335,0.7020756181897032		2077	-
+ru	unrelated	-	Когда журавли улетают на юг?	hybrid	bubble/q,capture/q,crop/q	0.7250148859953492,0.7074969059040335,0.7020756181897032		2104	-
+ru	unrelated	-	Когда журавли улетают на юг?	centered	bubble/q,capture/q,crop/q	0.04426356577883572,0.026745585687519946,0.021324297973189688		2447	-
+en	unrelated	-	How do I roast chestnuts?	lex				11	-
+en	unrelated	-	How do I roast chestnuts?	vector	sprite/q,scale/q,worker/q	0.8096823937055028,0.8031234345517413,0.8018191989968779	sprite/q,scale/q,worker/q	2762	2762
+en	unrelated	-	How do I roast chestnuts?	hybrid	sprite/q,scale/q,worker/q	0.8096823937055028,0.8031234345517413,0.8018191989968779	sprite/q,scale/q,worker/q	2144	2144
+en	unrelated	-	How do I roast chestnuts?	centered	sprite/q,scale/q,worker/q	0.026162712373814623,0.019603753220053144,0.01829951766518978		2158	-
+ru	unrelated	-	Как запечь каштаны?	lex				10	-
+ru	unrelated	-	Как запечь каштаны?	vector	sprite/q,scale/q,grid/q	0.7491112010342933,0.7320592400340908,0.7221968284102197		2152	-
+ru	unrelated	-	Как запечь каштаны?	hybrid	sprite/q,scale/q,grid/q	0.7491112010342933,0.7320592400340908,0.7221968284102197		2317	-
+ru	unrelated	-	Как запечь каштаны?	centered	sprite/q,scale/q,grid/q	0.03571007827342765,0.018658117273225194,0.008795705649354058		2022	-

@@ -14,9 +14,9 @@ def read(path):
         return list(csv.reader(source, delimiter="\t"))
 
 
-def fixtures():
+def fixtures(root):
     docs = {}
-    for split, doc, question, *answer in read(ROOT / "cards.tsv"):
+    for split, doc, question, *answer in read(root / "cards.tsv"):
         assert doc not in docs and question and split in ("dev", "test")
         if answer:
             assert len(answer) == 1 and answer[0].strip()
@@ -26,7 +26,7 @@ def fixtures():
     expected = {}
     for split, count in (("dev", 44), ("test", 120)):
         anchors = set()
-        for doc, group, en, ru in read(ROOT / (split + ".tsv")):
+        for doc, group, en, ru in read(root / (split + ".tsv")):
             assert group in GROUPS
             if group == "unrelated":
                 assert doc == "-"
@@ -42,15 +42,15 @@ def fixtures():
     return expected
 
 
-def calibration(rows):
+def calibration(rows, methods, cuts):
     neg = [r for r in rows if r["gold"] == "-"]
     budget = sum(bool(r["shown"]) for r in neg if r["method"] == "lex")
-    for method in METHODS[1:]:
+    for method in methods:
         scores = [float(r["scores"].split(",")[0]) for r in neg if r["method"] == method]
         cut = next(i / 100 for i in range(112)
                    if sum(s >= i / 100 for s in scores) <= budget)
         print(method, "dev FP budget", budget, "cut", cut, file=sys.stderr)
-        assert cut == 0.80, "calibration drift"
+        assert cut == cuts[method], "calibration drift"
 
 
 def percentile(rows, field, p):
@@ -72,10 +72,15 @@ def summarize(rows, stage):
 
 
 def report(split, path):
-    expected = fixtures()
+    second = split.startswith("m2b-")
+    methods = METHODS + ("centered",) if second else METHODS
+    cuts = dict(lex=36, vector=0.80, hybrid=0.80, centered=0.09)
+    expected = fixtures(ROOT / "m2b" if second else ROOT)
+    split = split.removeprefix("m2b-")
+    assert split in ("dev", "test")
     header, *data = read(path)
     rows = [dict(zip(header, row)) for row in data]
-    keys = {(q, m) for q, v in expected.items() if v[0] == split for m in METHODS}
+    keys = {(q, m) for q, v in expected.items() if v[0] == split for m in methods}
     ids = {v[3] for v in expected.values()} - {"-"}
     for r in rows:
         raw = r["raw"].split(",") if r["raw"] else []
@@ -86,16 +91,25 @@ def report(split, path):
         if r["method"] != "lex":
             assert len(raw) == 3
         # No exact stopword-only titles occur in the frozen corpus.
-        cut = 36 if r["method"] == "lex" else 0.80
+        cut = cuts[r["method"]]
         assert shown == [i for i, score in zip(raw, scores) if score >= cut]
         assert bool(shown) == (r["answer_us"] != "-")
         keys.remove((r["query"], r["method"]))
         assert expected[r["query"]] == (split, r["lang"], r["group"], r["gold"])
     assert not keys
+    if second:
+        vectors = {r["query"]: r for r in rows if r["method"] == "vector"}
+        for r in rows:
+            if r["method"] == "centered":
+                base = vectors[r["query"]]
+                assert base["raw"] == r["raw"]
+                offsets = [float(a) - float(b) for a, b in
+                           zip(base["scores"].split(","), r["scores"].split(","))]
+                assert max(offsets) - min(offsets) < 1e-12
     if split == "dev":
-        calibration(rows)
+        calibration(rows, ("centered",) if second else METHODS[1:], cuts)
     print("method stage lang group pos neg top1 top3 wrong fp empty".replace(" ", "\t"))
-    for method in METHODS:
+    for method in methods:
         subset = [r for r in rows if r["method"] == method]
         print(method, "search/answer p50,p95 us",
               *(percentile(subset, f, p) for f in ("search_us", "answer_us")

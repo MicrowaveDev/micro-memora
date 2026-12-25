@@ -1,4 +1,4 @@
-//! Offline M2 experiment. All host policy stays in this example.
+//! Offline M2 and M2b experiments. All host policy stays in this example.
 use micro_memora::{E5, Index};
 use std::{collections::HashSet, env, path::Path, time::Instant};
 
@@ -10,8 +10,8 @@ struct Card {
     tag: &'static str,
 }
 
-fn cards() -> Vec<Card> {
-    include_str!("../evaluation/cards.tsv")
+fn cards(source: &'static str) -> Vec<Card> {
+    source
         .lines()
         .filter_map(|line| {
             let mut f = line.split('\t');
@@ -123,22 +123,37 @@ fn resolve<'a>(ids: &[&str], docs: &'a [Card]) -> Result<Vec<&'a Card>, &'static
     Ok(out)
 }
 
+fn center(hits: &mut [Hit]) {
+    let mean = hits.iter().map(|h| h.score).sum::<f64>() / hits.len() as f64;
+    for hit in hits {
+        hit.score -= mean;
+    }
+}
+
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let start = Instant::now();
     let args: Vec<_> = env::args().collect();
     if args.len() != 4 {
-        return Err("usage: evaluate RUNTIME MODEL dev|test".into());
+        return Err("usage: evaluate RUNTIME MODEL dev|test|m2b-dev|m2b-test".into());
     }
-    let cuts = [36., 0.80, 0.80];
+    let mut methods = vec![("lex", 36.), ("vector", 0.80), ("hybrid", 0.80)];
+    let source = if args[3].starts_with("m2b-") {
+        methods.push(("centered", 0.09));
+        include_str!("../evaluation/m2b/cards.tsv")
+    } else {
+        include_str!("../evaluation/cards.tsv")
+    };
     let rows = match args[3].as_str() {
         "dev" => include_str!("../evaluation/dev.tsv"),
         "test" => include_str!("../evaluation/test.tsv"),
+        "m2b-dev" => include_str!("../evaluation/m2b/dev.tsv"),
+        "m2b-test" => include_str!("../evaluation/m2b/test.tsv"),
         _ => return Err("unknown split".into()),
     };
     let model = E5::load(Path::new(&args[1]), Path::new(&args[2]))?;
     eprintln!("load_ms={:.3}", start.elapsed().as_secs_f64() * 1000.);
     let build = Instant::now();
-    let docs = cards();
+    let docs = cards(source);
     let texts: Vec<_> = docs
         .iter()
         .map(|c| format!("{} {}", c.question, c.answer))
@@ -159,7 +174,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             _ => format!("{}/q", fields[0]),
         };
         for (lang, q) in [("en", fields[2]), ("ru", fields[3])] {
-            for (method, cut) in ["lex", "vector", "hybrid"].into_iter().zip(cuts) {
+            for &(method, cut) in &methods {
                 let timer = Instant::now();
                 let hits = if method == "lex" {
                     let mut hits = lexical(q, "", &docs);
@@ -185,6 +200,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                             h.score += 0.001 * titles.iter().find(|x| x.id == h.id).unwrap().score;
                         }
                         ranked(&mut hits);
+                    } else if method == "centered" {
+                        center(&mut hits);
                     }
                     hits
                 };
@@ -227,8 +244,25 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 mod tests {
     use super::*;
     #[test]
+    fn relative_scores_use_even_the_tail() {
+        let docs = cards(include_str!("../evaluation/m2b/cards.tsv"));
+        assert_eq!(docs.len(), 19);
+        let mut hits = lexical("", "", &docs);
+        hits.truncate(4);
+        for (h, score) in hits.iter_mut().zip([0.875, 0.75, 0.625, 0.25]) {
+            h.score = score;
+        }
+        center(&mut hits);
+        assert_eq!(
+            hits.iter().map(|h| h.score).collect::<Vec<_>>(),
+            [0.25, 0.125, 0., -0.375]
+        );
+        assert_eq!(display(&hits, 0.125), ["stack/q", "deque/q"]);
+    }
+
+    #[test]
     fn host() {
-        let mut docs = cards();
+        let mut docs = cards(include_str!("../evaluation/cards.tsv"));
         assert_eq!(docs.len(), 19);
         assert!(!docs.iter().any(|c| c.id == "blank/q"));
         assert!(resolve(&["stale/q"], &docs).is_err());
