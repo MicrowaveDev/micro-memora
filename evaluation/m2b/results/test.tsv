@@ -1,0 +1,481 @@
+lang	group	gold	query	method	raw	scores	shown	search_us	answer_us
+en	paraphrase	grid/q	How can I align tiles across both rows and columns?	lex				11	-
+en	paraphrase	grid/q	How can I align tiles across both rows and columns?	vector	grid/q,flex/q,sprite/q	0.8628387448057991,0.8472911625344064,0.8204143473180978	grid/q,flex/q,sprite/q	4358	4359
+en	paraphrase	grid/q	How can I align tiles across both rows and columns?	hybrid	grid/q,flex/q,sprite/q	0.8628387448057991,0.8472911625344064,0.8204143473180978	grid/q,flex/q,sprite/q	3164	3164
+en	paraphrase	grid/q	How can I align tiles across both rows and columns?	centered	grid/q,flex/q,sprite/q	0.06013439317030944,0.044586810898916696,0.017709995682608115		3182	-
+ru	paraphrase	grid/q	Как выровнять плитки по строкам и столбцам одновременно?	lex				18	-
+ru	paraphrase	grid/q	Как выровнять плитки по строкам и столбцам одновременно?	vector	flex/q,scale/q,vector/q	0.7867305852418257,0.780941749665319,0.7808507947004775		3011	-
+ru	paraphrase	grid/q	Как выровнять плитки по строкам и столбцам одновременно?	hybrid	flex/q,scale/q,vector/q	0.7867305852418257,0.780941749665319,0.7808507947004775		2666	-
+ru	paraphrase	grid/q	Как выровнять плитки по строкам и столбцам одновременно?	centered	flex/q,scale/q,vector/q	0.03307595994857537,0.027287124372068705,0.027196169407227133		2485	-
+en	speech	grid/q	what is see ess ess grit layout	lex	grid/q	28		11	-
+en	speech	grid/q	what is see ess ess grit layout	vector	grid/q,vector/q,flex/q	0.8222941357949267,0.8039813458777686,0.7972634654016879	grid/q,vector/q	2284	2284
+en	speech	grid/q	what is see ess ess grit layout	hybrid	grid/q,vector/q,flex/q	0.8502941357949267,0.8039813458777686,0.7972634654016879	grid/q,vector/q	2340	2340
+en	speech	grid/q	what is see ess ess grit layout	centered	grid/q,vector/q,flex/q	0.041050093819720246,0.022737303902562123,0.01601942342648144		2212	-
+ru	speech	grid/q	что такое си эс эс грид раз метка	lex				14	-
+ru	speech	grid/q	что такое си эс эс грид раз метка	vector	grid/q,scale/q,sprite/q	0.7793566864619679,0.7681766740532956,0.7679662495565193		2363	-
+ru	speech	grid/q	что такое си эс эс грид раз метка	hybrid	grid/q,scale/q,sprite/q	0.7793566864619679,0.7681766740532956,0.7679662495565193		2511	-
+ru	speech	grid/q	что такое си эс эс грид раз метка	centered	grid/q,scale/q,sprite/q	0.025179612599651402,0.013999600190979122,0.013789175694202793		2372	-
+en	near	grid/q	Which layout controls two axes instead of a flex line?	lex	grid/q,flex/q	18,18		13	-
+en	near	grid/q	Which layout controls two axes instead of a flex line?	vector	flex/q,grid/q,vector/q	0.8237865986438331,0.8212242618757793,0.7857551751775437	flex/q,grid/q	4198	4199
+en	near	grid/q	Which layout controls two axes instead of a flex line?	hybrid	flex/q,grid/q,vector/q	0.8417865986438331,0.8392242618757794,0.7857551751775437	flex/q,grid/q	3280	3280
+en	near	grid/q	Which layout controls two axes instead of a flex line?	centered	flex/q,grid/q,vector/q	0.05504206604333117,0.05247972927527744,0.017010642577041768		3288	-
+ru	near	grid/q	Что управляет двумя осями вместо одной линии флекса?	lex				18	-
+ru	near	grid/q	Что управляет двумя осями вместо одной линии флекса?	vector	flex/q,grid/q,throttle/q	0.777665455697125,0.761096520899084,0.756648627272682		3194	-
+ru	near	grid/q	Что управляет двумя осями вместо одной линии флекса?	hybrid	flex/q,grid/q,throttle/q	0.777665455697125,0.761096520899084,0.756648627272682		2796	-
+ru	near	grid/q	Что управляет двумя осями вместо одной линии флекса?	centered	flex/q,grid/q,throttle/q	0.04547136574568733,0.02890243094764633,0.024454537321244363		3612	-
+en	missing	-	Which browser version first shipped CSS grid?	lex	grid/q,sprite/q,bubble/q	40,22,20	grid/q	15	15
+en	missing	-	Which browser version first shipped CSS grid?	vector	grid/q,sprite/q,bubble/q	0.8036024091314161,0.78939763996868,0.785493638045265	grid/q	2746	2747
+en	missing	-	Which browser version first shipped CSS grid?	hybrid	grid/q,sprite/q,bubble/q	0.8436024091314162,0.81139763996868,0.805493638045265	grid/q,sprite/q,bubble/q	2692	2692
+en	missing	-	Which browser version first shipped CSS grid?	centered	grid/q,sprite/q,bubble/q	0.050197764392693855,0.03599299522995769,0.03208899330654269		2947	-
+ru	missing	-	В какой версии браузера впервые появилась сетка CSS?	lex	sprite/q,grid/q	20,18		14	-
+ru	missing	-	В какой версии браузера впервые появилась сетка CSS?	vector	sprite/q,bubble/q,grid/q	0.7531343947784427,0.743368650946271,0.7333018605679924		2560	-
+ru	missing	-	В какой версии браузера впервые появилась сетка CSS?	hybrid	sprite/q,grid/q,bubble/q	0.7731343947784427,0.7513018605679924,0.743368650946271		2059	-
+ru	missing	-	В какой версии браузера впервые появилась сетка CSS?	centered	sprite/q,bubble/q,grid/q	0.045621602223066104,0.035855858390894446,0.025789068012615823		2248	-
+en	paraphrase	flex/q	How can I share free space along one axis?	lex	vector/q	20		11	-
+en	paraphrase	flex/q	How can I share free space along one axis?	vector	flex/q,vector/q,scale/q	0.8726477443570727,0.8275457392975456,0.8267814472468749	flex/q,vector/q,scale/q	2047	2047
+en	paraphrase	flex/q	How can I share free space along one axis?	hybrid	flex/q,vector/q,scale/q	0.8726477443570727,0.8475457392975456,0.8267814472468749	flex/q,vector/q,scale/q	1987	1987
+en	paraphrase	flex/q	How can I share free space along one axis?	centered	flex/q,vector/q,scale/q	0.06903269027792536,0.02393068521839825,0.023166393167727506		1998	-
+ru	paraphrase	flex/q	Как распределить свободное место вдоль одной оси?	lex				13	-
+ru	paraphrase	flex/q	Как распределить свободное место вдоль одной оси?	vector	flex/q,vector/q,scale/q	0.8065347808210133,0.7825124418385835,0.7811399927358497	flex/q	2940	2941
+ru	paraphrase	flex/q	Как распределить свободное место вдоль одной оси?	hybrid	flex/q,vector/q,scale/q	0.8065347808210133,0.7825124418385835,0.7811399927358497	flex/q	3248	3249
+ru	paraphrase	flex/q	Как распределить свободное место вдоль одной оси?	centered	flex/q,vector/q,scale/q	0.048527871407181844,0.024505532424752063,0.023133083322018244		3029	-
+en	speech	flex/q	how does flex box arrange child elements	lex	flex/q,stack/q	75,25	flex/q	13	13
+en	speech	flex/q	how does flex box arrange child elements	vector	flex/q,stack/q,grid/q	0.8915758537093451,0.8070314101463008,0.8057912203313448	flex/q,stack/q,grid/q	2558	2558
+en	speech	flex/q	how does flex box arrange child elements	hybrid	flex/q,stack/q,grid/q	0.9665758537093451,0.8320314101463008,0.8057912203313448	flex/q,stack/q,grid/q	2077	2077
+en	speech	flex/q	how does flex box arrange child elements	centered	flex/q,stack/q,grid/q	0.10988118403147096,0.0253367404684266,0.024096550653470605	flex/q	2573	2574
+ru	speech	flex/q	как флекс бокс рас ставляет дочерние элементы	lex				41	-
+ru	speech	flex/q	как флекс бокс рас ставляет дочерние элементы	vector	flex/q,stack/q,bubble/q	0.8042078070757384,0.7732841684314714,0.7716212785107912	flex/q	3432	3432
+ru	speech	flex/q	как флекс бокс рас ставляет дочерние элементы	hybrid	flex/q,stack/q,bubble/q	0.8042078070757384,0.7732841684314714,0.7716212785107912	flex/q	2134	2135
+ru	speech	flex/q	как флекс бокс рас ставляет дочерние элементы	centered	flex/q,stack/q,bubble/q	0.046726616565445855,0.015802977921178907,0.014140088000498707		2201	-
+en	near	flex/q	How does flexbox distribute space without a two dimensional grid?	lex	grid/q,flex/q	20,20		14	-
+en	near	flex/q	How does flexbox distribute space without a two dimensional grid?	vector	flex/q,grid/q,scale/q	0.8837878632075146,0.850651564450976,0.8285769549644683	flex/q,grid/q,scale/q	3717	3718
+en	near	flex/q	How does flexbox distribute space without a two dimensional grid?	hybrid	flex/q,grid/q,scale/q	0.9037878632075146,0.870651564450976,0.8285769549644683	flex/q,grid/q,scale/q	2770	2770
+en	near	flex/q	How does flexbox distribute space without a two dimensional grid?	centered	flex/q,grid/q,scale/q	0.07811522573560781,0.044978926979069245,0.0229043174925615		3164	-
+ru	near	flex/q	Как флекс распределяет место без двумерной сетки?	lex				15	-
+ru	near	flex/q	Как флекс распределяет место без двумерной сетки?	vector	flex/q,scale/q,grid/q	0.7884393918898701,0.7690870902829698,0.7601832611540796		4055	-
+ru	near	flex/q	Как флекс распределяет место без двумерной сетки?	hybrid	flex/q,scale/q,grid/q	0.7884393918898701,0.7690870902829698,0.7601832611540796		7567	-
+ru	near	flex/q	Как флекс распределяет место без двумерной сетки?	centered	flex/q,scale/q,grid/q	0.05074688710393971,0.03139458549703944,0.022490756368149234		33773	-
+en	missing	-	What is the default flex shrink factor?	lex	flex/q	28		15	-
+en	missing	-	What is the default flex shrink factor?	vector	flex/q,vector/q,throttle/q	0.7957712921158999,0.7825876828188215,0.7761645913203027		9922	-
+en	missing	-	What is the default flex shrink factor?	hybrid	flex/q,vector/q,throttle/q	0.8237712921159,0.7825876828188215,0.7761645913203027	flex/q	8105	8105
+en	missing	-	What is the default flex shrink factor?	centered	flex/q,vector/q,throttle/q	0.036630548271308516,0.023446938974230114,0.017023847475711285		4274	-
+ru	missing	-	Какой коэффициент сжатия по умолчанию у флекс элемента?	lex				16	-
+ru	missing	-	Какой коэффициент сжатия по умолчанию у флекс элемента?	vector	flex/q,throttle/q,scale/q	0.7612339919342396,0.7535702005426759,0.7519919777340899		3931	-
+ru	missing	-	Какой коэффициент сжатия по умолчанию у флекс элемента?	hybrid	flex/q,throttle/q,scale/q	0.7612339919342396,0.7535702005426759,0.7519919777340899		7692	-
+ru	missing	-	Какой коэффициент сжатия по умолчанию у флекс элемента?	centered	flex/q,throttle/q,scale/q	0.028575442157063202,0.0209116507654995,0.019333427956913507		2858	-
+en	paraphrase	bubble/q	Where does a click go after the target?	lex				12	-
+en	paraphrase	bubble/q	Where does a click go after the target?	vector	bubble/q,capture/q,label/q	0.849768548232124,0.8408678743476798,0.8183283066796069	bubble/q,capture/q,label/q	2491	2492
+en	paraphrase	bubble/q	Where does a click go after the target?	hybrid	bubble/q,capture/q,label/q	0.849768548232124,0.8408678743476798,0.8183283066796069	bubble/q,capture/q,label/q	1969	1969
+en	paraphrase	bubble/q	Where does a click go after the target?	centered	bubble/q,capture/q,label/q	0.05352717517687522,0.044626501292431064,0.022086933624358096		1957	-
+ru	paraphrase	bubble/q	Куда идёт клик после целевого элемента?	lex				17	-
+ru	paraphrase	bubble/q	Куда идёт клик после целевого элемента?	vector	bubble/q,label/q,capture/q	0.7954057695796442,0.7704498106183024,0.767217882419673		2208	-
+ru	paraphrase	bubble/q	Куда идёт клик после целевого элемента?	hybrid	bubble/q,label/q,capture/q	0.7954057695796442,0.7704498106183024,0.767217882419673		2246	-
+ru	paraphrase	bubble/q	Куда идёт клик после целевого элемента?	centered	bubble/q,label/q,capture/q	0.0465641344199792,0.02160817545863747,0.018376247260008083		2164	-
+en	speech	bubble/q	how do events bub bull up	lex	bubble/q,capture/q	28,25		10	-
+en	speech	bubble/q	how do events bub bull up	vector	bubble/q,capture/q,debounce/q	0.8735349608386733,0.8360426960235061,0.8070591700813855	bubble/q,capture/q,debounce/q	1698	1698
+en	speech	bubble/q	how do events bub bull up	hybrid	bubble/q,capture/q,debounce/q	0.9015349608386733,0.8610426960235061,0.8070591700813855	bubble/q,capture/q,debounce/q	1785	1785
+en	speech	bubble/q	how do events bub bull up	centered	bubble/q,capture/q,debounce/q	0.08607137980621882,0.04857911499105161,0.019595589048930995		1649	-
+ru	speech	bubble/q	как всплы вают события	lex				12	-
+ru	speech	bubble/q	как всплы вают события	vector	bubble/q,capture/q,lazy/q	0.8323372941147354,0.8110217490401719,0.7841715337214059	bubble/q,capture/q	1989	1990
+ru	speech	bubble/q	как всплы вают события	hybrid	bubble/q,capture/q,lazy/q	0.8323372941147354,0.8110217490401719,0.7841715337214059	bubble/q,capture/q	1851	1852
+ru	speech	bubble/q	как всплы вают события	centered	bubble/q,capture/q,lazy/q	0.0547675801377121,0.03345203506314853,0.006601819744382564		1729	-
+en	near	bubble/q	Which direction does propagation take once capture and target are done?	lex	capture/q	16		12	-
+en	near	bubble/q	Which direction does propagation take once capture and target are done?	vector	capture/q,bubble/q,crop/q	0.8436577972742705,0.8009772971561946,0.7984426198553152	capture/q,bubble/q	2514	2515
+en	near	bubble/q	Which direction does propagation take once capture and target are done?	hybrid	capture/q,bubble/q,crop/q	0.8596577972742705,0.8009772971561946,0.7984426198553152	capture/q,bubble/q	2481	2481
+en	near	bubble/q	Which direction does propagation take once capture and target are done?	centered	capture/q,bubble/q,crop/q	0.07907918256498447,0.03639868244690858,0.033864005146029164		2266	-
+ru	near	bubble/q	Куда распространяется событие после захвата и целевой фазы?	lex				13	-
+ru	near	bubble/q	Куда распространяется событие после захвата и целевой фазы?	vector	capture/q,bubble/q,scale/q	0.8222563203439079,0.8035528420999557,0.7589814002257951	capture/q,bubble/q	2788	2788
+ru	near	bubble/q	Куда распространяется событие после захвата и целевой фазы?	hybrid	capture/q,bubble/q,scale/q	0.8222563203439079,0.8035528420999557,0.7589814002257951	capture/q,bubble/q	2903	2903
+ru	near	bubble/q	Куда распространяется событие после захвата и целевой фазы?	centered	capture/q,bubble/q,scale/q	0.0751453071308199,0.05644182888686766,0.01187038701270704		2605	-
+en	missing	-	Which events never bubble?	lex	bubble/q,capture/q	57,25	bubble/q	11	11
+en	missing	-	Which events never bubble?	vector	bubble/q,capture/q,local/q	0.8495383134494822,0.8178180836170945,0.7933287593321585	bubble/q,capture/q	1755	1756
+en	missing	-	Which events never bubble?	hybrid	bubble/q,capture/q,local/q	0.9065383134494822,0.8428180836170945,0.7933287593321585	bubble/q,capture/q	1997	1997
+en	missing	-	Which events never bubble?	centered	bubble/q,capture/q,local/q	0.07529877914535354,0.0435785493129659,0.0190892250280299		1836	-
+ru	missing	-	Какие события никогда не всплывают?	lex				12	-
+ru	missing	-	Какие события никогда не всплывают?	vector	bubble/q,capture/q,local/q	0.7774932491269271,0.7620121724232043,0.7447822442067565		1990	-
+ru	missing	-	Какие события никогда не всплывают?	hybrid	bubble/q,capture/q,local/q	0.7774932491269271,0.7620121724232043,0.7447822442067565		1851	-
+ru	missing	-	Какие события никогда не всплывают?	centered	bubble/q,capture/q,local/q	0.04618504703419535,0.030703970330472563,0.013474042114024809		2049	-
+en	paraphrase	capture/q	Which nodes receive the click before the target?	lex				14	-
+en	paraphrase	capture/q	Which nodes receive the click before the target?	vector	bubble/q,capture/q,label/q	0.838112296110926,0.8254471949132366,0.8003203137469604	bubble/q,capture/q,label/q	2306	2307
+en	paraphrase	capture/q	Which nodes receive the click before the target?	hybrid	bubble/q,capture/q,label/q	0.838112296110926,0.8254471949132366,0.8003203137469604	bubble/q,capture/q,label/q	2140	2140
+en	paraphrase	capture/q	Which nodes receive the click before the target?	centered	bubble/q,capture/q,label/q	0.0545776145863871,0.041912513388697725,0.016785632222421576		2647	-
+ru	paraphrase	capture/q	Какие узлы получают клик до целевого элемента?	lex				15	-
+ru	paraphrase	capture/q	Какие узлы получают клик до целевого элемента?	vector	bubble/q,label/q,throttle/q	0.7913190659112472,0.7839584107497981,0.7735034704195018		2713	-
+ru	paraphrase	capture/q	Какие узлы получают клик до целевого элемента?	hybrid	bubble/q,label/q,throttle/q	0.7913190659112472,0.7839584107497981,0.7735034704195018		2451	-
+ru	paraphrase	capture/q	Какие узлы получают клик до целевого элемента?	centered	bubble/q,label/q,throttle/q	0.04248988997491199,0.03512923481346286,0.024674294483166603		2250	-
+en	speech	capture/q	what happens in event cap chair	lex	capture/q,bubble/q	50,28	capture/q	10	10
+en	speech	capture/q	what happens in event cap chair	vector	capture/q,bubble/q,debounce/q	0.867556568559267,0.8161559548177817,0.7859787801991879	capture/q,bubble/q	2255	2256
+en	speech	capture/q	what happens in event cap chair	hybrid	capture/q,bubble/q,debounce/q	0.917556568559267,0.8441559548177817,0.7859787801991879	capture/q,bubble/q	2737	2737
+en	speech	capture/q	what happens in event cap chair	centered	capture/q,bubble/q,debounce/q	0.08963127993900988,0.038230666197524577,0.00805349157893076		1852	-
+ru	speech	capture/q	как идёт за хват события	lex				11	-
+ru	speech	capture/q	как идёт за хват события	vector	capture/q,bubble/q,throttle/q	0.8398085669854976,0.8294455183565618,0.7820324620023579	capture/q,bubble/q	1905	1905
+ru	speech	capture/q	как идёт за хват события	hybrid	capture/q,bubble/q,throttle/q	0.8398085669854976,0.8294455183565618,0.7820324620023579	capture/q,bubble/q	1927	1927
+ru	speech	capture/q	как идёт за хват события	centered	capture/q,bubble/q,throttle/q	0.07225526261943649,0.06189221399050071,0.014479157636296813		1791	-
+en	near	capture/q	Which phase descends the tree rather than bubbling up?	lex	bubble/q	18		14	-
+en	near	capture/q	Which phase descends the tree rather than bubbling up?	vector	bubble/q,capture/q,crop/q	0.8082491338256879,0.8019468302713324,0.7849812876367258	bubble/q,capture/q	2379	2379
+en	near	capture/q	Which phase descends the tree rather than bubbling up?	hybrid	bubble/q,capture/q,crop/q	0.8262491338256879,0.8019468302713324,0.7849812876367258	bubble/q,capture/q	2414	2414
+en	near	capture/q	Which phase descends the tree rather than bubbling up?	centered	bubble/q,capture/q,crop/q	0.05217879842263995,0.04587649486828449,0.0289109522336779		2916	-
+ru	near	capture/q	На какой фазе идём вниз по дереву вместо всплытия?	lex				15	-
+ru	near	capture/q	На какой фазе идём вниз по дереву вместо всплытия?	vector	bubble/q,crop/q,flex/q	0.7542929416084476,0.7515465109145048,0.7432292189736244		2745	-
+ru	near	capture/q	На какой фазе идём вниз по дереву вместо всплытия?	hybrid	bubble/q,crop/q,flex/q	0.7542929416084476,0.7515465109145048,0.7432292189736244		2801	-
+ru	near	capture/q	На какой фазе идём вниз по дереву вместо всплытия?	centered	bubble/q,crop/q,flex/q	0.023879603827908547,0.021133173133965677,0.012815881193085299		3101	-
+en	missing	-	How do I register a capture listener in code?	lex	capture/q	25		13	-
+en	missing	-	How do I register a capture listener in code?	vector	capture/q,throttle/q,label/q	0.8157091947615188,0.8114932903908966,0.8099576622512101	capture/q,throttle/q,label/q	2095	2095
+en	missing	-	How do I register a capture listener in code?	hybrid	capture/q,throttle/q,label/q	0.8407091947615188,0.8114932903908966,0.8099576622512101	capture/q,throttle/q,label/q	2171	2172
+en	missing	-	How do I register a capture listener in code?	centered	capture/q,throttle/q,label/q	0.03488172464338579,0.030665820272763544,0.029130192133077104		2500	-
+ru	missing	-	Как в коде зарегистрировать слушатель на фазе захвата?	lex				15	-
+ru	missing	-	Как в коде зарегистрировать слушатель на фазе захвата?	vector	throttle/q,capture/q,debounce/q	0.7564486681402876,0.7489925804011819,0.7435004497068282		2972	-
+ru	missing	-	Как в коде зарегистрировать слушатель на фазе захвата?	hybrid	throttle/q,capture/q,debounce/q	0.7564486681402876,0.7489925804011819,0.7435004497068282		2725	-
+ru	missing	-	Как в коде зарегистрировать слушатель на фазе захвата?	centered	throttle/q,capture/q,debounce/q	0.03077999719306468,0.023323909453959013,0.017831778759605288		2686	-
+en	paraphrase	debounce/q	How can I wait until the user finishes typing?	lex	debounce/q,label/q	25,22		11	-
+en	paraphrase	debounce/q	How can I wait until the user finishes typing?	vector	debounce/q,throttle/q,worker/q	0.8744467726301016,0.8589267040886731,0.8553630593096149	debounce/q,throttle/q,worker/q	2399	2400
+en	paraphrase	debounce/q	How can I wait until the user finishes typing?	hybrid	debounce/q,throttle/q,worker/q	0.8994467726301016,0.8589267040886731,0.8553630593096149	debounce/q,throttle/q,worker/q	2523	2523
+en	paraphrase	debounce/q	How can I wait until the user finishes typing?	centered	debounce/q,throttle/q,worker/q	0.049762084732312806,0.034242016190884295,0.030678371411826055		2647	-
+ru	paraphrase	debounce/q	Как дождаться пока пользователь перестанет печатать?	lex				15	-
+ru	paraphrase	debounce/q	Как дождаться пока пользователь перестанет печатать?	vector	debounce/q,worker/q,throttle/q	0.8139970584790632,0.7986418740652295,0.7969168946807677	debounce/q	2652	2652
+ru	paraphrase	debounce/q	Как дождаться пока пользователь перестанет печатать?	hybrid	debounce/q,worker/q,throttle/q	0.8139970584790632,0.7986418740652295,0.7969168946807677	debounce/q	2084	2084
+ru	paraphrase	debounce/q	Как дождаться пока пользователь перестанет печатать?	centered	debounce/q,worker/q,throttle/q	0.040695259145440255,0.025340074731606488,0.023615095347144677		2194	-
+en	speech	debounce/q	why dee bounce keyboard input	lex	debounce/q	28		13	-
+en	speech	debounce/q	why dee bounce keyboard input	vector	debounce/q,worker/q,bubble/q	0.8594952539217567,0.8142700010057037,0.8132160431763985	debounce/q,worker/q,bubble/q	1680	1680
+en	speech	debounce/q	why dee bounce keyboard input	hybrid	debounce/q,worker/q,bubble/q	0.8874952539217568,0.8142700010057037,0.8132160431763985	debounce/q,worker/q,bubble/q	1858	1858
+en	speech	debounce/q	why dee bounce keyboard input	centered	debounce/q,worker/q,bubble/q	0.0702209276438367,0.024995674727783634,0.02394171689847846		2004	-
+ru	speech	debounce/q	зачем де баунс при вводе	lex				14	-
+ru	speech	debounce/q	зачем де баунс при вводе	vector	debounce/q,bubble/q,capture/q	0.7728964006440967,0.7678192170235578,0.7653085747467812		1935	-
+ru	speech	debounce/q	зачем де баунс при вводе	hybrid	debounce/q,bubble/q,capture/q	0.7728964006440967,0.7678192170235578,0.7653085747467812		2493	-
+ru	speech	debounce/q	зачем де баунс при вводе	centered	debounce/q,bubble/q,capture/q	0.021296357585989134,0.01621917396545025,0.013708531688673586		2198	-
+en	near	debounce/q	Which timer resets on input instead of allowing periodic calls?	lex	debounce/q	18		12	-
+en	near	debounce/q	Which timer resets on input instead of allowing periodic calls?	vector	debounce/q,throttle/q,worker/q	0.8631447943265526,0.8255329103297426,0.799021842336173	debounce/q,throttle/q	2651	2652
+en	near	debounce/q	Which timer resets on input instead of allowing periodic calls?	hybrid	debounce/q,throttle/q,worker/q	0.8811447943265526,0.8255329103297426,0.799021842336173	debounce/q,throttle/q	2651	2651
+en	near	debounce/q	Which timer resets on input instead of allowing periodic calls?	centered	debounce/q,throttle/q,worker/q	0.08158377387154458,0.04397188987473466,0.017460821881165045		2943	-
+ru	near	debounce/q	Какой таймер сбрасывается при вводе вместо периодических вызовов?	lex				16	-
+ru	near	debounce/q	Какой таймер сбрасывается при вводе вместо периодических вызовов?	vector	debounce/q,throttle/q,local/q	0.7820774417596282,0.7752905542957155,0.756577066019705		3316	-
+ru	near	debounce/q	Какой таймер сбрасывается при вводе вместо периодических вызовов?	hybrid	debounce/q,throttle/q,local/q	0.7820774417596282,0.7752905542957155,0.756577066019705		3197	-
+ru	near	debounce/q	Какой таймер сбрасывается при вводе вместо периодических вызовов?	centered	debounce/q,throttle/q,local/q	0.04474841568984034,0.03796152822592758,0.019248039949917084		2928	-
+en	missing	-	What debounce delay in milliseconds did we choose?	lex	debounce/q	25		15	-
+en	missing	-	What debounce delay in milliseconds did we choose?	vector	debounce/q,lazy/q,throttle/q	0.8236419609152007,0.7970384486510479,0.7779986742155925	debounce/q	2908	2909
+en	missing	-	What debounce delay in milliseconds did we choose?	hybrid	debounce/q,lazy/q,throttle/q	0.8486419609152007,0.7970384486510479,0.7779986742155925	debounce/q	2653	2653
+en	missing	-	What debounce delay in milliseconds did we choose?	centered	debounce/q,lazy/q,throttle/q	0.06218059488603622,0.035577082621883416,0.016537308186428068		2642	-
+ru	missing	-	Сколько миллисекунд задержки выбрали для дебаунса?	lex				16	-
+ru	missing	-	Сколько миллисекунд задержки выбрали для дебаунса?	vector	deque/q,throttle/q,debounce/q	0.7264258657857178,0.7237145316898876,0.7190144266669926		3612	-
+ru	missing	-	Сколько миллисекунд задержки выбрали для дебаунса?	hybrid	deque/q,throttle/q,debounce/q	0.7264258657857178,0.7237145316898876,0.7190144266669926		3306	-
+ru	missing	-	Сколько миллисекунд задержки выбрали для дебаунса?	centered	deque/q,throttle/q,debounce/q	0.021895315987548236,0.019183981891718105,0.01448387686882302		2985	-
+en	paraphrase	throttle/q	How can I cap calls while scrolling continuously?	lex	throttle/q	22		11	-
+en	paraphrase	throttle/q	How can I cap calls while scrolling continuously?	vector	throttle/q,debounce/q,worker/q	0.9006856590415427,0.8487560463066429,0.8419249968305044	throttle/q,debounce/q,worker/q	2242	2242
+en	paraphrase	throttle/q	How can I cap calls while scrolling continuously?	hybrid	throttle/q,debounce/q,worker/q	0.9226856590415428,0.8487560463066429,0.8419249968305044	throttle/q,debounce/q,worker/q	2428	2428
+en	paraphrase	throttle/q	How can I cap calls while scrolling continuously?	centered	throttle/q,debounce/q,worker/q	0.07170352993021945,0.019773917195319624,0.012942867719181073		2517	-
+ru	paraphrase	throttle/q	Как ограничить частоту вызовов при непрерывной прокрутке?	lex				13	-
+ru	paraphrase	throttle/q	Как ограничить частоту вызовов при непрерывной прокрутке?	vector	throttle/q,debounce/q,lazy/q	0.8267380467587913,0.7981473450864995,0.7598432192108336	throttle/q	2951	2951
+ru	paraphrase	throttle/q	Как ограничить частоту вызовов при непрерывной прокрутке?	hybrid	throttle/q,debounce/q,lazy/q	0.8267380467587913,0.7981473450864995,0.7598432192108336	throttle/q	2679	2679
+ru	paraphrase	throttle/q	Как ограничить частоту вызовов при непрерывной прокрутке?	centered	throttle/q,debounce/q,lazy/q	0.07739107906840281,0.048800377396111094,0.010496251520445199		2821	-
+en	speech	throttle/q	how does throat ling work on scroll	lex	throttle/q,scale/q,worker/q	50,28,28	throttle/q	13	13
+en	speech	throttle/q	how does throat ling work on scroll	vector	throttle/q,debounce/q,bubble/q	0.8594328850345054,0.8214149411327316,0.8117678088699146	throttle/q,debounce/q,bubble/q	2094	2094
+en	speech	throttle/q	how does throat ling work on scroll	hybrid	throttle/q,worker/q,debounce/q	0.9094328850345055,0.8275669250756206,0.8214149411327316	throttle/q,worker/q,debounce/q	1991	1991
+en	speech	throttle/q	how does throat ling work on scroll	centered	throttle/q,debounce/q,bubble/q	0.07050185688704058,0.03248391298526676,0.022836780722449768		1948	-
+ru	speech	throttle/q	как работает трот линг при скролле	lex				14	-
+ru	speech	throttle/q	как работает трот линг при скролле	vector	throttle/q,capture/q,bubble/q	0.835836484215053,0.7831296017695683,0.7781726531291524	throttle/q	2613	2614
+ru	speech	throttle/q	как работает трот линг при скролле	hybrid	throttle/q,capture/q,bubble/q	0.835836484215053,0.7831296017695683,0.7781726531291524	throttle/q	2499	2500
+ru	speech	throttle/q	как работает трот линг при скролле	centered	throttle/q,capture/q,bubble/q	0.07422393879097,0.021517056345485286,0.016560107705069438		2363	-
+en	near	throttle/q	How do I keep periodic scroll updates without waiting for silence?	lex	throttle/q	18		12	-
+en	near	throttle/q	How do I keep periodic scroll updates without waiting for silence?	vector	throttle/q,debounce/q,worker/q	0.8700718199403836,0.8512650286826909,0.8381476143379915	throttle/q,debounce/q,worker/q	2531	2531
+en	near	throttle/q	How do I keep periodic scroll updates without waiting for silence?	hybrid	throttle/q,debounce/q,worker/q	0.8880718199403836,0.8512650286826909,0.8381476143379915	throttle/q,debounce/q,worker/q	2536	2536
+en	near	throttle/q	How do I keep periodic scroll updates without waiting for silence?	centered	throttle/q,debounce/q,worker/q	0.05414920842241866,0.03534241716472597,0.022225002820026485		3096	-
+ru	near	throttle/q	Как обновляться периодически при прокрутке без ожидания паузы?	lex				16	-
+ru	near	throttle/q	Как обновляться периодически при прокрутке без ожидания паузы?	vector	debounce/q,throttle/q,service/q	0.8101928558195168,0.7954701708368835,0.7736809322393076	debounce/q	3688	3688
+ru	near	throttle/q	Как обновляться периодически при прокрутке без ожидания паузы?	hybrid	debounce/q,throttle/q,service/q	0.8101928558195168,0.7954701708368835,0.7736809322393076	debounce/q	3316	3316
+ru	near	throttle/q	Как обновляться периодически при прокрутке без ожидания паузы?	centered	debounce/q,throttle/q,service/q	0.051032290532162405,0.03630960554952911,0.014520366951953134		2917	-
+en	missing	-	Which package supplies our scroll throttle?	lex	throttle/q	40	throttle/q	15	16
+en	missing	-	Which package supplies our scroll throttle?	vector	throttle/q,stack/q,capture/q	0.8232630174703403,0.7662630330779664,0.7636114910830564	throttle/q	3214	3215
+en	missing	-	Which package supplies our scroll throttle?	hybrid	throttle/q,stack/q,capture/q	0.8632630174703403,0.7662630330779664,0.7636114910830564	throttle/q	2804	2804
+en	missing	-	Which package supplies our scroll throttle?	centered	throttle/q,stack/q,capture/q	0.06644638712801221,0.009446402735638348,0.006794860740728326		2471	-
+ru	missing	-	Какой пакет ограничивает частоту обработчика прокрутки в проекте?	lex				16	-
+ru	missing	-	Какой пакет ограничивает частоту обработчика прокрутки в проекте?	vector	throttle/q,vector/q,worker/q	0.77242522981771,0.7431475740806633,0.7426096199552279		3129	-
+ru	missing	-	Какой пакет ограничивает частоту обработчика прокрутки в проекте?	hybrid	throttle/q,vector/q,worker/q	0.77242522981771,0.7431475740806633,0.7426096199552279		2718	-
+ru	missing	-	Какой пакет ограничивает частоту обработчика прокрутки в проекте?	centered	throttle/q,vector/q,worker/q	0.045655334574977724,0.016377678837931064,0.015839724712495618		2683	-
+en	paraphrase	sprite/q	How can many icons share one background file?	lex	vector/q	20		12	-
+en	paraphrase	sprite/q	How can many icons share one background file?	vector	sprite/q,scale/q,flex/q	0.8362250035071361,0.8133313103795686,0.8095248746307965	sprite/q,scale/q,flex/q	2154	2154
+en	paraphrase	sprite/q	How can many icons share one background file?	hybrid	sprite/q,scale/q,vector/q	0.8362250035071361,0.8133313103795686,0.8131353058503198	sprite/q,scale/q,vector/q	2810	2810
+en	paraphrase	sprite/q	How can many icons share one background file?	centered	sprite/q,scale/q,flex/q	0.050308497658234974,0.02741480453066747,0.023608368781895317		2207	-
+ru	paraphrase	sprite/q	Как разместить много иконок в одном фоновом файле?	lex				15	-
+ru	paraphrase	sprite/q	Как разместить много иконок в одном фоновом файле?	vector	sprite/q,flex/q,scale/q	0.7952183998946708,0.7823689011801803,0.7807369556568898		2538	-
+ru	paraphrase	sprite/q	Как разместить много иконок в одном фоновом файле?	hybrid	sprite/q,flex/q,scale/q	0.7952183998946708,0.7823689011801803,0.7807369556568898		2737	-
+ru	paraphrase	sprite/q	Как разместить много иконок в одном фоновом файле?	centered	sprite/q,flex/q,scale/q	0.04419397635558542,0.03134447764109494,0.029712532117804447		2635	-
+en	speech	sprite/q	what is a sea ess ess spright	lex	sprite/q	40	sprite/q	13	13
+en	speech	sprite/q	what is a sea ess ess spright	vector	sprite/q,vector/q,flex/q	0.7993558819961825,0.7884141886847139,0.7842048017357982		2339	-
+en	speech	sprite/q	what is a sea ess ess spright	hybrid	sprite/q,vector/q,flex/q	0.8393558819961825,0.7884141886847139,0.7842048017357982	sprite/q	2095	2095
+en	speech	sprite/q	what is a sea ess ess spright	centered	sprite/q,vector/q,flex/q	0.029300686870678327,0.01835899355920978,0.014149606610294074		2107	-
+ru	speech	sprite/q	что такое си эс эс сп райт	lex				13	-
+ru	speech	sprite/q	что такое си эс эс сп райт	vector	sprite/q,session/q,debounce/q	0.7610415485241891,0.7590408348902477,0.7514460259364347		2127	-
+ru	speech	sprite/q	что такое си эс эс сп райт	hybrid	sprite/q,session/q,debounce/q	0.7610415485241891,0.7590408348902477,0.7514460259364347		1800	-
+ru	speech	sprite/q	что такое си эс эс сп райт	centered	sprite/q,session/q,debounce/q	0.019153509358851406,0.01715279572490991,0.009557986771096982		1820	-
+en	near	sprite/q	How do I show one icon from a sheet without cropping the file?	lex	crop/q	18		10	-
+en	near	sprite/q	How do I show one icon from a sheet without cropping the file?	vector	sprite/q,alt/q,crop/q	0.8599945737989081,0.8167577003012995,0.814858692585459	sprite/q,alt/q,crop/q	2619	2619
+en	near	sprite/q	How do I show one icon from a sheet without cropping the file?	hybrid	sprite/q,crop/q,alt/q	0.8599945737989081,0.832858692585459,0.8167577003012995	sprite/q,crop/q,alt/q	2662	2662
+en	near	sprite/q	How do I show one icon from a sheet without cropping the file?	centered	sprite/q,alt/q,crop/q	0.06339303049192757,0.02015615699431894,0.018257149278478435		2580	-
+ru	near	sprite/q	Как показать одну иконку из набора без обрезки файла?	lex				13	-
+ru	near	sprite/q	Как показать одну иконку из набора без обрезки файла?	vector	sprite/q,lazy/q,scale/q	0.7924434140775868,0.7781172987258065,0.7761758556187572		2363	-
+ru	near	sprite/q	Как показать одну иконку из набора без обрезки файла?	hybrid	sprite/q,lazy/q,scale/q	0.7924434140775868,0.7781172987258065,0.7761758556187572		2281	-
+ru	near	sprite/q	Как показать одну иконку из набора без обрезки файла?	centered	sprite/q,lazy/q,scale/q	0.03845124698081204,0.024125131629031737,0.022183688521982492		2420	-
+en	missing	-	Who updates the CSS sprite sheet?	lex	sprite/q,grid/q	57,25	sprite/q	14	14
+en	missing	-	Who updates the CSS sprite sheet?	vector	sprite/q,bubble/q,grid/q	0.8433009960825822,0.789449131543809,0.7890649004763785	sprite/q	3046	3047
+en	missing	-	Who updates the CSS sprite sheet?	hybrid	sprite/q,grid/q,bubble/q	0.9003009960825823,0.8140649004763785,0.789449131543809	sprite/q,grid/q	1947	1947
+en	missing	-	Who updates the CSS sprite sheet?	centered	sprite/q,bubble/q,grid/q	0.06714342927346684,0.013291564734693617,0.012907333667263043		1776	-
+ru	missing	-	Кто обновляет таблицу спрайтов CSS?	lex	sprite/q,grid/q	28,25		15	-
+ru	missing	-	Кто обновляет таблицу спрайтов CSS?	vector	sprite/q,grid/q,session/q	0.785746112802686,0.7710277805886036,0.7649299131055453		2288	-
+ru	missing	-	Кто обновляет таблицу спрайтов CSS?	hybrid	sprite/q,grid/q,session/q	0.813746112802686,0.7960277805886036,0.7649299131055453	sprite/q	2220	2220
+ru	missing	-	Кто обновляет таблицу спрайтов CSS?	centered	sprite/q,grid/q,session/q	0.0408339719715588,0.026115639757476328,0.020017772274418033		1973	-
+en	paraphrase	vector/q	Why do paths look crisp when zoomed in?	lex	session/q	22		14	-
+en	paraphrase	vector/q	Why do paths look crisp when zoomed in?	vector	vector/q,scale/q,lazy/q	0.8707680525981871,0.8687423174058901,0.8622119680566017	vector/q,scale/q,lazy/q	2259	2259
+en	paraphrase	vector/q	Why do paths look crisp when zoomed in?	hybrid	vector/q,scale/q,lazy/q	0.8707680525981871,0.8687423174058901,0.8622119680566017	vector/q,scale/q,lazy/q	2493	2493
+en	paraphrase	vector/q	Why do paths look crisp when zoomed in?	centered	vector/q,scale/q,lazy/q	0.041025447569539075,0.03899971237724209,0.03246936302795367		2689	-
+ru	paraphrase	vector/q	Почему контуры остаются чёткими при увеличении?	lex				15	-
+ru	paraphrase	vector/q	Почему контуры остаются чёткими при увеличении?	vector	vector/q,scale/q,throttle/q	0.7714179748138918,0.7593454627187706,0.7506513722426178		2648	-
+ru	paraphrase	vector/q	Почему контуры остаются чёткими при увеличении?	hybrid	vector/q,scale/q,throttle/q	0.7714179748138918,0.7593454627187706,0.7506513722426178		2394	-
+ru	paraphrase	vector/q	Почему контуры остаются чёткими при увеличении?	centered	vector/q,scale/q,throttle/q	0.0360878076431842,0.02401529554806292,0.015321205071910149		2196	-
+en	speech	vector/q	how do vect or graphics stay sharp	lex	vector/q	88	vector/q	13	13
+en	speech	vector/q	how do vect or graphics stay sharp	vector	vector/q,local/q,scale/q	0.9120964463332626,0.8423094609920699,0.8284270935655682	vector/q,local/q,scale/q	2115	2116
+en	speech	vector/q	how do vect or graphics stay sharp	hybrid	vector/q,local/q,scale/q	1.0000964463332627,0.8423094609920699,0.8284270935655682	vector/q,local/q,scale/q	2682	2682
+en	speech	vector/q	how do vect or graphics stay sharp	centered	vector/q,local/q,scale/q	0.10400566178162429,0.03421867644043164,0.02033630901392991	vector/q	2205	2205
+ru	speech	vector/q	почему век торная графика не размывается	lex				12	-
+ru	speech	vector/q	почему век торная графика не размывается	vector	vector/q,local/q,scale/q	0.8129095109941552,0.7769594979774,0.7744108441474579	vector/q	2252	2252
+ru	speech	vector/q	почему век торная графика не размывается	hybrid	vector/q,local/q,scale/q	0.8129095109941552,0.7769594979774,0.7744108441474579	vector/q	1954	1954
+ru	speech	vector/q	почему век торная графика не размывается	centered	vector/q,local/q,scale/q	0.05466012433309397,0.018710111316338818,0.016161457486396635		2055	-
+en	near	vector/q	What avoids pixelation unlike resizing a bitmap?	lex	scale/q	25		12	-
+en	near	vector/q	What avoids pixelation unlike resizing a bitmap?	vector	vector/q,scale/q,lazy/q	0.8543651639903661,0.852963573892522,0.8253563822660397	vector/q,scale/q,lazy/q	2276	2276
+en	near	vector/q	What avoids pixelation unlike resizing a bitmap?	hybrid	scale/q,vector/q,lazy/q	0.877963573892522,0.8543651639903661,0.8253563822660397	scale/q,vector/q,lazy/q	2246	2246
+en	near	vector/q	What avoids pixelation unlike resizing a bitmap?	centered	vector/q,scale/q,lazy/q	0.06559814517355622,0.06419655507571209,0.036589363449229806		2234	-
+ru	near	vector/q	Что позволяет избежать пикселизации в отличие от увеличения растра?	lex				14	-
+ru	near	vector/q	Что позволяет избежать пикселизации в отличие от увеличения растра?	vector	scale/q,vector/q,lazy/q	0.7912234561201504,0.789294892596132,0.7803428044939722		2760	-
+ru	near	vector/q	Что позволяет избежать пикселизации в отличие от увеличения растра?	hybrid	scale/q,vector/q,lazy/q	0.7912234561201504,0.789294892596132,0.7803428044939722		2564	-
+ru	near	vector/q	Что позволяет избежать пикселизации в отличие от увеличения растра?	centered	scale/q,vector/q,lazy/q	0.04759029137219328,0.04566172784817479,0.036709639746015044		2428	-
+en	missing	-	Which editor created our vector graphics?	lex	vector/q	40	vector/q	11	11
+en	missing	-	Which editor created our vector graphics?	vector	vector/q,scale/q,crop/q	0.8100700150949127,0.7659760113883933,0.7630561933047515	vector/q	2121	2121
+en	missing	-	Which editor created our vector graphics?	hybrid	vector/q,scale/q,crop/q	0.8500700150949128,0.7659760113883933,0.7630561933047515	vector/q	2232	2232
+en	missing	-	Which editor created our vector graphics?	centered	vector/q,scale/q,crop/q	0.0669396202079201,0.022845616501400712,0.019925798417758878		2316	-
+ru	missing	-	В каком редакторе сделали нашу векторную графику?	lex				15	-
+ru	missing	-	В каком редакторе сделали нашу векторную графику?	vector	vector/q,scale/q,worker/q	0.7797498666314353,0.7312324364206558,0.7265504645388062		2753	-
+ru	missing	-	В каком редакторе сделали нашу векторную графику?	hybrid	vector/q,scale/q,worker/q	0.7797498666314353,0.7312324364206558,0.7265504645388062		2356	-
+ru	missing	-	В каком редакторе сделали нашу векторную графику?	centered	vector/q,scale/q,worker/q	0.06855177799029022,0.02003434777951074,0.015352375897661141		2382	-
+en	paraphrase	alt/q	How can a blind visitor hear what a picture depicts?	lex				11	-
+en	paraphrase	alt/q	How can a blind visitor hear what a picture depicts?	vector	alt/q,scale/q,lazy/q	0.8753564920482321,0.8489734126385194,0.8457533632317141	alt/q,scale/q,lazy/q	3182	3182
+en	paraphrase	alt/q	How can a blind visitor hear what a picture depicts?	hybrid	alt/q,scale/q,lazy/q	0.8753564920482321,0.8489734126385194,0.8457533632317141	alt/q,scale/q,lazy/q	3070	3071
+en	paraphrase	alt/q	How can a blind visitor hear what a picture depicts?	centered	alt/q,scale/q,lazy/q	0.06443163159673304,0.03804855218702041,0.0348285027802151		3028	-
+ru	paraphrase	alt/q	Как незрячему посетителю узнать что на фотографии?	lex				17	-
+ru	paraphrase	alt/q	Как незрячему посетителю узнать что на фотографии?	vector	alt/q,lazy/q,scale/q	0.7822760460319504,0.770468397604088,0.7684407566091739		2777	-
+ru	paraphrase	alt/q	Как незрячему посетителю узнать что на фотографии?	hybrid	alt/q,lazy/q,scale/q	0.7822760460319504,0.770468397604088,0.7684407566091739		2501	-
+ru	paraphrase	alt/q	Как незрячему посетителю узнать что на фотографии?	centered	alt/q,lazy/q,scale/q	0.04861975331863644,0.03681210489077402,0.034784463895859874		2323	-
+en	speech	alt/q	why add all text to images	lex	alt/q,crop/q,scale/q	75,28,28	alt/q	13	13
+en	speech	alt/q	why add all text to images	vector	alt/q,lazy/q,scale/q	0.8778836695601797,0.8399876155004502,0.8357615598783785	alt/q,lazy/q,scale/q	1751	1751
+en	speech	alt/q	why add all text to images	hybrid	alt/q,lazy/q,scale/q	0.9528836695601797,0.8679876155004502,0.8637615598783785	alt/q,lazy/q,scale/q	1951	1951
+en	speech	alt/q	why add all text to images	centered	alt/q,lazy/q,scale/q	0.06931561042205636,0.03141955636232685,0.027193500740255172		1810	-
+ru	speech	alt/q	для чего аль т текст у картинки	lex				14	-
+ru	speech	alt/q	для чего аль т текст у картинки	vector	alt/q,lazy/q,scale/q	0.823836674574684,0.7917293929184575,0.7846198072206538	alt/q	1645	1645
+ru	speech	alt/q	для чего аль т текст у картинки	hybrid	alt/q,lazy/q,scale/q	0.823836674574684,0.7917293929184575,0.7846198072206538	alt/q	1999	1999
+ru	speech	alt/q	для чего аль т текст у картинки	centered	alt/q,lazy/q,scale/q	0.056020252814583005,0.023912971158356444,0.016803385460552822		1852	-
+en	near	alt/q	What describes a photo to readers instead of naming a form field?	lex	label/q	18		11	-
+en	near	alt/q	What describes a photo to readers instead of naming a form field?	vector	alt/q,label/q,crop/q	0.8288883244358654,0.7987155296504554,0.7881273765339214	alt/q	2647	2647
+en	near	alt/q	What describes a photo to readers instead of naming a form field?	hybrid	alt/q,label/q,crop/q	0.8288883244358654,0.8167155296504555,0.7881273765339214	alt/q,label/q	2819	2819
+en	near	alt/q	What describes a photo to readers instead of naming a form field?	centered	alt/q,label/q,crop/q	0.06878108909632363,0.03860829431091373,0.028020141194379677		2751	-
+ru	near	alt/q	Что описывает фото для программы чтения вместо подписи поля формы?	lex				17	-
+ru	near	alt/q	Что описывает фото для программы чтения вместо подписи поля формы?	vector	alt/q,lazy/q,crop/q	0.7862055046690721,0.7823708251243506,0.7725900189558013		2941	-
+ru	near	alt/q	Что описывает фото для программы чтения вместо подписи поля формы?	hybrid	alt/q,lazy/q,crop/q	0.7862055046690721,0.7823708251243506,0.7725900189558013		2655	-
+ru	near	alt/q	Что описывает фото для программы чтения вместо подписи поля формы?	centered	alt/q,lazy/q,crop/q	0.04606695390870785,0.042232274363986355,0.03245146819543698		2460	-
+en	missing	-	What is our character limit for alternative text?	lex	alt/q,throttle/q	44,22	alt/q	11	11
+en	missing	-	What is our character limit for alternative text?	vector	alt/q,throttle/q,vector/q	0.8158689427421251,0.7960216777213571,0.7888465450246854	alt/q	1974	1974
+en	missing	-	What is our character limit for alternative text?	hybrid	alt/q,throttle/q,vector/q	0.8598689427421251,0.8180216777213571,0.7888465450246854	alt/q,throttle/q	1878	1878
+en	missing	-	What is our character limit for alternative text?	centered	alt/q,throttle/q,vector/q	0.0466251328177113,0.026777867796943355,0.019602735100271662		1816	-
+ru	missing	-	Сколько символов разрешено в альтернативном тексте у нас?	lex				15	-
+ru	missing	-	Сколько символов разрешено в альтернативном тексте у нас?	vector	alt/q,throttle/q,local/q	0.7668487731736064,0.7458616980316238,0.7417149596975174		2743	-
+ru	missing	-	Сколько символов разрешено в альтернативном тексте у нас?	hybrid	alt/q,throttle/q,local/q	0.7668487731736064,0.7458616980316238,0.7417149596975174		2811	-
+ru	missing	-	Сколько символов разрешено в альтернативном тексте у нас?	centered	alt/q,throttle/q,local/q	0.04486340489601237,0.023876329754029757,0.019729591419923365		2669	-
+en	paraphrase	label/q	Why can clicking a caption focus the field?	lex	capture/q	25		14	-
+en	paraphrase	label/q	Why can clicking a caption focus the field?	vector	label/q,alt/q,crop/q	0.886164056710356,0.8466222244933923,0.8416877987007655	label/q,alt/q,crop/q	2555	2555
+en	paraphrase	label/q	Why can clicking a caption focus the field?	hybrid	label/q,capture/q,alt/q	0.886164056710356,0.8614787431873524,0.8466222244933923	label/q,capture/q,alt/q	2459	2459
+en	paraphrase	label/q	Why can clicking a caption focus the field?	centered	label/q,alt/q,crop/q	0.07077611669152672,0.031234284474563,0.026299858681936183		2398	-
+ru	paraphrase	label/q	Почему щелчок по подписи переводит фокус в поле?	lex				14	-
+ru	paraphrase	label/q	Почему щелчок по подписи переводит фокус в поле?	vector	crop/q,throttle/q,label/q	0.773084323821738,0.7612115694195546,0.7599161674010696		2384	-
+ru	paraphrase	label/q	Почему щелчок по подписи переводит фокус в поле?	hybrid	crop/q,throttle/q,label/q	0.773084323821738,0.7612115694195546,0.7599161674010696		2278	-
+ru	paraphrase	label/q	Почему щелчок по подписи переводит фокус в поле?	centered	crop/q,throttle/q,label/q	0.0302451374217505,0.018372383019567118,0.017076981001082125		2202	-
+en	speech	label/q	how do four m labels help	lex	label/q	50	label/q	12	12
+en	speech	label/q	how do four m labels help	vector	label/q,vector/q,throttle/q	0.8380415244011438,0.8095596619404568,0.797853641564138	label/q,vector/q	1859	1860
+en	speech	label/q	how do four m labels help	hybrid	label/q,vector/q,throttle/q	0.8880415244011438,0.8095596619404568,0.797853641564138	label/q,vector/q	1658	1658
+en	speech	label/q	how do four m labels help	centered	label/q,vector/q,throttle/q	0.05102243345211244,0.02254057099142548,0.01083455061510663		1543	-
+ru	speech	label/q	как помогают мет ки формы	lex				10	-
+ru	speech	label/q	как помогают мет ки формы	vector	label/q,sprite/q,scale/q	0.7802064379066916,0.7757361986701483,0.7707184330470129		1696	-
+ru	speech	label/q	как помогают мет ки формы	hybrid	label/q,sprite/q,scale/q	0.7802064379066916,0.7757361986701483,0.7707184330470129		1654	-
+ru	speech	label/q	как помогают мет ки формы	centered	label/q,sprite/q,scale/q	0.023004826709611015,0.018534587473067687,0.013516821849932303		1629	-
+en	near	label/q	What names an input rather than describing an image?	lex	crop/q,scale/q,lazy/q	22,22,22		9	-
+en	near	label/q	What names an input rather than describing an image?	vector	alt/q,label/q,scale/q	0.8231665495695359,0.8198033040120656,0.8149527703995975	alt/q,label/q,scale/q	2308	2309
+en	near	label/q	What names an input rather than describing an image?	hybrid	alt/q,scale/q,lazy/q	0.843166549569536,0.8369527703995975,0.8309291249034464	alt/q,scale/q,lazy/q	2196	2196
+en	near	label/q	What names an input rather than describing an image?	centered	alt/q,label/q,scale/q	0.04470025891528395,0.04133701335781359,0.03648647974534547		2368	-
+ru	near	label/q	Что задаёт имя полю ввода вместо описания картинки?	lex				13	-
+ru	near	label/q	Что задаёт имя полю ввода вместо описания картинки?	vector	alt/q,lazy/q,label/q	0.767355037478617,0.7633633240610718,0.7539192015561966		2821	-
+ru	near	label/q	Что задаёт имя полю ввода вместо описания картинки?	hybrid	alt/q,lazy/q,label/q	0.767355037478617,0.7633633240610718,0.7539192015561966		2546	-
+ru	near	label/q	Что задаёт имя полю ввода вместо описания картинки?	centered	alt/q,lazy/q,label/q	0.030444831922084137,0.02645311850453891,0.017008995999663767		3003	-
+en	missing	-	Which font do form labels use?	lex	label/q,worker/q	44,25	label/q	11	11
+en	missing	-	Which font do form labels use?	vector	label/q,vector/q,alt/q	0.849650940486992,0.7747888740173433,0.7723376004466938	label/q	2018	2018
+en	missing	-	Which font do form labels use?	hybrid	label/q,worker/q,vector/q	0.893650940486992,0.7829321618830813,0.7747888740173433	label/q	1786	1786
+en	missing	-	Which font do form labels use?	centered	label/q,vector/q,alt/q	0.09365283649540779,0.01879077002575913,0.01633949645510957	label/q	1889	1890
+ru	missing	-	Каким шрифтом набраны подписи формы?	lex				14	-
+ru	missing	-	Каким шрифтом набраны подписи формы?	vector	label/q,sprite/q,alt/q	0.7590679708011129,0.7359608500920356,0.7209716359266839		2512	-
+ru	missing	-	Каким шрифтом набраны подписи формы?	hybrid	label/q,sprite/q,alt/q	0.7590679708011129,0.7359608500920356,0.7209716359266839		2014	-
+ru	missing	-	Каким шрифтом набраны подписи формы?	centered	label/q,sprite/q,alt/q	0.05165055581074596,0.02854343510166868,0.013554220936316974		1911	-
+en	paraphrase	session/q	What happens to tab scoped data on close?	lex	capture/q	22		10	-
+en	paraphrase	session/q	What happens to tab scoped data on close?	vector	session/q,bubble/q,local/q	0.8616151470671939,0.812705196620809,0.8104332153811403	session/q,bubble/q,local/q	2098	2098
+en	paraphrase	session/q	What happens to tab scoped data on close?	hybrid	session/q,capture/q,bubble/q	0.8616151470671939,0.8288279398288596,0.812705196620809	session/q,capture/q,bubble/q	2447	2448
+en	paraphrase	session/q	What happens to tab scoped data on close?	centered	session/q,bubble/q,local/q	0.06671532684532278,0.017805376398937867,0.015533395159269214		2457	-
+ru	paraphrase	session/q	Что происходит с данными вкладки при её закрытии?	lex				15	-
+ru	paraphrase	session/q	Что происходит с данными вкладки при её закрытии?	vector	session/q,local/q,bubble/q	0.8118455245091528,0.7894381660803612,0.7667253490203709	session/q	2240	2240
+ru	paraphrase	session/q	Что происходит с данными вкладки при её закрытии?	hybrid	session/q,local/q,bubble/q	0.8118455245091528,0.7894381660803612,0.7667253490203709	session/q	2112	2113
+ru	paraphrase	session/q	Что происходит с данными вкладки при её закрытии?	centered	session/q,local/q,bubble/q	0.06157669094829232,0.03916933251950072,0.016456515459510435		2328	-
+en	speech	session/q	when does sesh un storage expire	lex	session/q,local/q	66,22	session/q	10	10
+en	speech	session/q	when does sesh un storage expire	vector	session/q,local/q,debounce/q	0.8551683828946317,0.8326861205743991,0.7862309028461906	session/q,local/q	1868	1869
+en	speech	session/q	when does sesh un storage expire	hybrid	session/q,local/q,debounce/q	0.9211683828946318,0.8546861205743991,0.7862309028461906	session/q,local/q	2308	2308
+en	speech	session/q	when does sesh un storage expire	centered	session/q,local/q,debounce/q	0.08516952075826678,0.06268725843803413,0.016232040709825646		2189	-
+ru	speech	session/q	когда очищается сешн сто радж	lex				11	-
+ru	speech	session/q	когда очищается сешн сто радж	vector	session/q,stack/q,local/q	0.7710164178412313,0.7597910501985388,0.7597056806530987		2165	-
+ru	speech	session/q	когда очищается сешн сто радж	hybrid	session/q,stack/q,local/q	0.7710164178412313,0.7597910501985388,0.7597056806530987		2179	-
+ru	speech	session/q	когда очищается сешн сто радж	centered	session/q,stack/q,local/q	0.03421837371652858,0.02299300607383603,0.022907636528396003		2178	-
+en	near	session/q	Which store ends with the tab instead of surviving restarts?	lex	session/q,local/q	18,18		13	-
+en	near	session/q	Which store ends with the tab instead of surviving restarts?	vector	session/q,local/q,deque/q	0.8287775722318272,0.8150387929692225,0.7917356678663688	session/q,local/q	2579	2580
+en	near	session/q	Which store ends with the tab instead of surviving restarts?	hybrid	session/q,local/q,deque/q	0.8467775722318273,0.8330387929692226,0.7917356678663688	session/q,local/q	2631	2631
+en	near	session/q	Which store ends with the tab instead of surviving restarts?	centered	session/q,local/q,deque/q	0.06688960347222539,0.053150824209620695,0.02984769910676699		2509	-
+ru	near	session/q	Какое хранилище исчезает с вкладкой вместо сохранения после перезапуска?	lex				15	-
+ru	near	session/q	Какое хранилище исчезает с вкладкой вместо сохранения после перезапуска?	vector	local/q,session/q,stack/q	0.8013175032234742,0.7934942507348831,0.7619279600260943	local/q	3019	3019
+ru	near	session/q	Какое хранилище исчезает с вкладкой вместо сохранения после перезапуска?	hybrid	local/q,session/q,stack/q	0.8013175032234742,0.7934942507348831,0.7619279600260943	local/q	2827	2827
+ru	near	session/q	Какое хранилище исчезает с вкладкой вместо сохранения после перезапуска?	centered	local/q,session/q,stack/q	0.05264011321350348,0.04481686072491242,0.01325057001612362		3142	-
+en	missing	-	What is the session storage quota in megabytes?	lex	session/q,local/q	50,25	session/q	13	13
+en	missing	-	What is the session storage quota in megabytes?	vector	session/q,local/q,vector/q	0.8242803745279688,0.8098293369521372,0.7944823679593156	session/q,local/q	2666	2667
+en	missing	-	What is the session storage quota in megabytes?	hybrid	session/q,local/q,vector/q	0.8742803745279688,0.8348293369521372,0.7944823679593156	session/q,local/q	2488	2488
+en	missing	-	What is the session storage quota in megabytes?	centered	session/q,local/q,vector/q	0.05548923470892697,0.04103819713309542,0.025691228140273803		2479	-
+ru	missing	-	Сколько мегабайт выделено для хранилища сеанса?	lex				31	-
+ru	missing	-	Сколько мегабайт выделено для хранилища сеанса?	vector	scale/q,session/q,throttle/q	0.755878438626525,0.7524296703276125,0.7523510969861581		2709	-
+ru	missing	-	Сколько мегабайт выделено для хранилища сеанса?	hybrid	scale/q,session/q,throttle/q	0.755878438626525,0.7524296703276125,0.7523510969861581		2500	-
+ru	missing	-	Сколько мегабайт выделено для хранилища сеанса?	centered	scale/q,session/q,throttle/q	0.024810918932059223,0.021362150633146726,0.02128357729169228		2722	-
+en	paraphrase	local/q	Where can values survive reopening the browser?	lex	bubble/q,service/q	25,20		17	-
+en	paraphrase	local/q	Where can values survive reopening the browser?	vector	local/q,bubble/q,service/q	0.8705599005061736,0.8267728613468815,0.8201815409821351	local/q,bubble/q,service/q	2529	2529
+en	paraphrase	local/q	Where can values survive reopening the browser?	hybrid	local/q,bubble/q,service/q	0.8705599005061736,0.8517728613468816,0.8401815409821352	local/q,bubble/q,service/q	2557	2557
+en	paraphrase	local/q	Where can values survive reopening the browser?	centered	local/q,bubble/q,service/q	0.07796154729831672,0.03417450813902467,0.02758318777427826		2173	-
+ru	paraphrase	local/q	Где значения переживут повторное открытие браузера?	lex				12	-
+ru	paraphrase	local/q	Где значения переживут повторное открытие браузера?	vector	local/q,bubble/q,session/q	0.821842474122092,0.7981348584581359,0.7889920569282148	local/q	2228	2228
+ru	paraphrase	local/q	Где значения переживут повторное открытие браузера?	hybrid	local/q,bubble/q,session/q	0.821842474122092,0.7981348584581359,0.7889920569282148	local/q	2601	2602
+ru	paraphrase	local/q	Где значения переживут повторное открытие браузера?	centered	local/q,bubble/q,session/q	0.06609498716495865,0.04238737150100258,0.033244569971081495		2720	-
+en	speech	local/q	how long does low cal storage last	lex	local/q,session/q	44,22	local/q	12	12
+en	speech	local/q	how long does low cal storage last	vector	local/q,session/q,throttle/q	0.8598942399188338,0.8291077859997816,0.8091241796892311	local/q,session/q,throttle/q	2019	2019
+en	speech	local/q	how long does low cal storage last	hybrid	local/q,session/q,throttle/q	0.9038942399188339,0.8511077859997817,0.8091241796892311	local/q,session/q,throttle/q	1573	1574
+en	speech	local/q	how long does low cal storage last	centered	local/q,session/q,throttle/q	0.06946246133213518,0.03867600741308297,0.018692401102532452		1687	-
+ru	speech	local/q	как долго живёт ло кал сторидж	lex				16	-
+ru	speech	local/q	как долго живёт ло кал сторидж	vector	local/q,throttle/q,session/q	0.779622133974783,0.7532947844839912,0.7473353586184542		2497	-
+ru	speech	local/q	как долго живёт ло кал сторидж	hybrid	local/q,throttle/q,session/q	0.779622133974783,0.7532947844839912,0.7473353586184542		2370	-
+ru	speech	local/q	как долго живёт ло кал сторидж	centered	local/q,throttle/q,session/q	0.06206158934994632,0.03573423985915458,0.029774813993617588		2570	-
+en	near	local/q	What persists between restarts unlike tab storage?	lex	local/q,session/q	40,20	local/q	10	11
+en	near	local/q	What persists between restarts unlike tab storage?	vector	session/q,local/q,vector/q	0.8425246255368614,0.8271249392699369,0.7890668056084484	session/q,local/q	2530	2530
+en	near	local/q	What persists between restarts unlike tab storage?	hybrid	local/q,session/q,vector/q	0.867124939269937,0.8625246255368614,0.7890668056084484	local/q,session/q	2217	2217
+en	near	local/q	What persists between restarts unlike tab storage?	centered	session/q,local/q,vector/q	0.07293014337847648,0.057530457111552025,0.019472323450063556		2076	-
+ru	near	local/q	Что сохраняется между перезапусками в отличие от хранилища вкладки?	lex				14	-
+ru	near	local/q	Что сохраняется между перезапусками в отличие от хранилища вкладки?	vector	local/q,session/q,throttle/q	0.7838751930576856,0.7749282398883783,0.7622198097215287		3859	-
+ru	near	local/q	Что сохраняется между перезапусками в отличие от хранилища вкладки?	hybrid	local/q,session/q,throttle/q	0.7838751930576856,0.7749282398883783,0.7622198097215287		3288	-
+ru	near	local/q	Что сохраняется между перезапусками в отличие от хранилища вкладки?	centered	local/q,session/q,throttle/q	0.03566161906728227,0.026714665897975,0.01400623573112536		3107	-
+en	missing	-	Which key holds the theme in local storage?	lex	local/q,session/q	40,20	local/q	13	13
+en	missing	-	Which key holds the theme in local storage?	vector	local/q,session/q,scale/q	0.7977063940464272,0.7832749850827762,0.7602765449753187		2601	-
+en	missing	-	Which key holds the theme in local storage?	hybrid	local/q,session/q,scale/q	0.8377063940464272,0.8032749850827762,0.7602765449753187	local/q,session/q	2568	2568
+en	missing	-	Which key holds the theme in local storage?	centered	local/q,session/q,scale/q	0.04772523468953194,0.03329382572588091,0.01029538561842347		2159	-
+ru	missing	-	По какому ключу хранится тема в локальном хранилище?	lex				13	-
+ru	missing	-	По какому ключу хранится тема в локальном хранилище?	vector	local/q,session/q,bubble/q	0.7547196991055721,0.7458034347660755,0.7457231810801547		2582	-
+ru	missing	-	По какому ключу хранится тема в локальном хранилище?	hybrid	local/q,session/q,bubble/q	0.7547196991055721,0.7458034347660755,0.7457231810801547		2755	-
+ru	missing	-	По какому ключу хранится тема в локальном хранилище?	centered	local/q,session/q,bubble/q	0.025663539461067142,0.016747275121570482,0.016667021435649687		2486	-
+en	paraphrase	worker/q	How can I run heavy calculations without freezing the page?	lex				11	-
+en	paraphrase	worker/q	How can I run heavy calculations without freezing the page?	vector	worker/q,vector/q,throttle/q	0.8597700446761863,0.842521894238984,0.8406767609223605	worker/q,vector/q,throttle/q	2259	2259
+en	paraphrase	worker/q	How can I run heavy calculations without freezing the page?	hybrid	worker/q,vector/q,throttle/q	0.8597700446761863,0.842521894238984,0.8406767609223605	worker/q,vector/q,throttle/q	2291	2292
+en	paraphrase	worker/q	How can I run heavy calculations without freezing the page?	centered	worker/q,vector/q,throttle/q	0.04242778259845559,0.025179632161253296,0.023334498844629792		2627	-
+ru	paraphrase	worker/q	Как выполнять тяжёлые расчёты без зависания страницы?	lex				11	-
+ru	paraphrase	worker/q	Как выполнять тяжёлые расчёты без зависания страницы?	vector	worker/q,vector/q,scale/q	0.7801908685557222,0.776003282403898,0.7744325750304626		2800	-
+ru	paraphrase	worker/q	Как выполнять тяжёлые расчёты без зависания страницы?	hybrid	worker/q,vector/q,scale/q	0.7801908685557222,0.776003282403898,0.7744325750304626		2585	-
+ru	paraphrase	worker/q	Как выполнять тяжёлые расчёты без зависания страницы?	centered	worker/q,vector/q,scale/q	0.02829167239513175,0.02410408624330762,0.022533378869872167		2640	-
+en	speech	worker/q	why use a web work her	lex	worker/q,scale/q,service/q	85,28,22	worker/q	11	11
+en	speech	worker/q	why use a web work her	vector	worker/q,service/q,scale/q	0.8956669103039906,0.8333673757378789,0.8045401333307716	worker/q,service/q,scale/q	2052	2052
+en	speech	worker/q	why use a web work her	hybrid	worker/q,service/q,scale/q	0.9806669103039906,0.8553673757378789,0.8325401333307716	worker/q,service/q,scale/q	1728	1728
+en	speech	worker/q	why use a web work her	centered	worker/q,service/q,scale/q	0.09886250936199115,0.036562974795879444,0.007735732388772121	worker/q	2062	2063
+ru	speech	worker/q	зачем нужен веб вор кер	lex				13	-
+ru	speech	worker/q	зачем нужен веб вор кер	vector	worker/q,service/q,bubble/q	0.8265793357630766,0.7955961482024054,0.7883731985283708	worker/q	2255	2256
+ru	speech	worker/q	зачем нужен веб вор кер	hybrid	worker/q,service/q,bubble/q	0.8265793357630766,0.7955961482024054,0.7883731985283708	worker/q	2036	2037
+ru	speech	worker/q	зачем нужен веб вор кер	centered	worker/q,service/q,bubble/q	0.05984960735806033,0.02886641979738913,0.021643470123354547		2296	-
+en	near	worker/q	Which worker offloads computation instead of intercepting requests?	lex	service/q,scale/q,worker/q	33,20,20		11	-
+en	near	worker/q	Which worker offloads computation instead of intercepting requests?	vector	service/q,worker/q,throttle/q	0.8452976555635676,0.8356125504643728,0.7982452971805885	service/q,worker/q	2740	2740
+en	near	worker/q	Which worker offloads computation instead of intercepting requests?	hybrid	service/q,worker/q,throttle/q	0.8782976555635676,0.8556125504643728,0.7982452971805885	service/q,worker/q	2555	2555
+en	near	worker/q	Which worker offloads computation instead of intercepting requests?	centered	service/q,worker/q,throttle/q	0.07474735808892952,0.06506225298973467,0.02769499970595035		2878	-
+ru	near	worker/q	Какой воркер разгружает вычисления вместо перехвата запросов?	lex				13	-
+ru	near	worker/q	Какой воркер разгружает вычисления вместо перехвата запросов?	vector	throttle/q,worker/q,service/q	0.7747783585031868,0.7711651296428946,0.7638795911287335		3483	-
+ru	near	worker/q	Какой воркер разгружает вычисления вместо перехвата запросов?	hybrid	throttle/q,worker/q,service/q	0.7747783585031868,0.7711651296428946,0.7638795911287335		3278	-
+ru	near	worker/q	Какой воркер разгружает вычисления вместо перехвата запросов?	centered	throttle/q,worker/q,service/q	0.034615386550092,0.03100215768979986,0.02371661917563872		3591	-
+en	missing	-	How many web workers may a tab spawn?	lex	worker/q,scale/q,service/q	44,22,18	worker/q	15	16
+en	missing	-	How many web workers may a tab spawn?	vector	worker/q,service/q,session/q	0.8216077535034624,0.8051634295515367,0.7873105043165355	worker/q,service/q	2699	2699
+en	missing	-	How many web workers may a tab spawn?	hybrid	worker/q,service/q,session/q	0.8656077535034624,0.8231634295515368,0.7873105043165355	worker/q,service/q	2164	2164
+en	missing	-	How many web workers may a tab spawn?	centered	worker/q,service/q,session/q	0.05924359323234085,0.04279926928041522,0.02494634404541396		2100	-
+ru	missing	-	Сколько веб воркеров разрешено запустить во вкладке?	lex				14	-
+ru	missing	-	Сколько веб воркеров разрешено запустить во вкладке?	vector	throttle/q,worker/q,local/q	0.766054331560792,0.7614639141574011,0.7577846019623795		2701	-
+ru	missing	-	Сколько веб воркеров разрешено запустить во вкладке?	hybrid	throttle/q,worker/q,local/q	0.766054331560792,0.7614639141574011,0.7577846019623795		2727	-
+ru	missing	-	Сколько веб воркеров разрешено запустить во вкладке?	centered	throttle/q,worker/q,local/q	0.03676533778553037,0.03217492038213954,0.028495608187117938		2493	-
+en	paraphrase	service/q	How can a page serve saved responses without internet?	lex	service/q	18		14	-
+en	paraphrase	service/q	How can a page serve saved responses without internet?	vector	service/q,worker/q,alt/q	0.8884912455495474,0.8536825349667146,0.847572998184575	service/q,worker/q,alt/q	4910	4911
+en	paraphrase	service/q	How can a page serve saved responses without internet?	hybrid	service/q,worker/q,alt/q	0.9064912455495474,0.8536825349667146,0.847572998184575	service/q,worker/q,alt/q	2379	2379
+en	paraphrase	service/q	How can a page serve saved responses without internet?	centered	service/q,worker/q,alt/q	0.06477660456851775,0.029967893985685,0.023858357203545344		2335	-
+ru	paraphrase	service/q	Как страница отдаёт сохранённые ответы без интернета?	lex				14	-
+ru	paraphrase	service/q	Как страница отдаёт сохранённые ответы без интернета?	vector	local/q,service/q,session/q	0.7988693132137087,0.7972617927220415,0.7710085655623599		3530	-
+ru	paraphrase	service/q	Как страница отдаёт сохранённые ответы без интернета?	hybrid	local/q,service/q,session/q	0.7988693132137087,0.7972617927220415,0.7710085655623599		2550	-
+ru	paraphrase	service/q	Как страница отдаёт сохранённые ответы без интернета?	centered	local/q,service/q,session/q	0.052817945688796164,0.05121042519712893,0.024957198037447337		2609	-
+en	speech	service/q	how does a serve is worker work offline	lex	service/q,scale/q,worker/q	75,33,33	service/q	12	12
+en	speech	service/q	how does a serve is worker work offline	vector	service/q,worker/q,debounce/q	0.8906951056150323,0.8464009019691061,0.8043853574114156	service/q,worker/q,debounce/q	2011	2012
+en	speech	service/q	how does a serve is worker work offline	hybrid	service/q,worker/q,debounce/q	0.9656951056150322,0.8794009019691061,0.8043853574114156	service/q,worker/q,debounce/q	2159	2159
+en	speech	service/q	how does a serve is worker work offline	centered	service/q,worker/q,debounce/q	0.10096557355427371,0.056671369908347535,0.014655825350657015	service/q	1940	1941
+ru	speech	service/q	как сервис вор кер работает офлайн	lex				12	-
+ru	speech	service/q	как сервис вор кер работает офлайн	vector	service/q,worker/q,scale/q	0.8046683894703738,0.7795892337172767,0.757985889112451	service/q	2163	2164
+ru	speech	service/q	как сервис вор кер работает офлайн	hybrid	service/q,worker/q,scale/q	0.8046683894703738,0.7795892337172767,0.757985889112451	service/q	1883	1883
+ru	speech	service/q	как сервис вор кер работает офлайн	centered	service/q,worker/q,scale/q	0.059707681557482184,0.034628525804385135,0.013025181199559421		1896	-
+en	near	service/q	Which worker intercepts requests rather than running calculations?	lex	scale/q,worker/q,service/q	18,18,15		10	-
+en	near	service/q	Which worker intercepts requests rather than running calculations?	vector	service/q,worker/q,throttle/q	0.8398892096430605,0.8272143022082943,0.8061544376369806	service/q,worker/q,throttle/q	2781	2781
+en	near	service/q	Which worker intercepts requests rather than running calculations?	hybrid	service/q,worker/q,throttle/q	0.8548892096430605,0.8452143022082943,0.8061544376369806	service/q,worker/q,throttle/q	2815	2815
+en	near	service/q	Which worker intercepts requests rather than running calculations?	centered	service/q,worker/q,throttle/q	0.07302519428634913,0.060350286851582946,0.039290422280269244		2525	-
+ru	near	service/q	Какой воркер перехватывает запросы вместо выполнения расчётов?	lex				13	-
+ru	near	service/q	Какой воркер перехватывает запросы вместо выполнения расчётов?	vector	service/q,throttle/q,bubble/q	0.7776329463572532,0.7733167411806854,0.7674279026916332		2841	-
+ru	near	service/q	Какой воркер перехватывает запросы вместо выполнения расчётов?	hybrid	service/q,throttle/q,bubble/q	0.7776329463572532,0.7733167411806854,0.7674279026916332		3190	-
+ru	near	service/q	Какой воркер перехватывает запросы вместо выполнения расчётов?	centered	service/q,throttle/q,bubble/q	0.0325366760450333,0.028220470868465464,0.02233163237941327		2979	-
+en	missing	-	What is our service worker update schedule?	lex	service/q,scale/q,worker/q	40,25,25	service/q	12	12
+en	missing	-	What is our service worker update schedule?	vector	service/q,worker/q,scale/q	0.8248038586342797,0.809263080081664,0.7752525426875	service/q,worker/q	2610	2611
+en	missing	-	What is our service worker update schedule?	hybrid	service/q,worker/q,scale/q	0.8648038586342798,0.834263080081664,0.8002525426875	service/q,worker/q,scale/q	2439	2439
+en	missing	-	What is our service worker update schedule?	centered	service/q,worker/q,scale/q	0.05560211021090267,0.04006133165828696,0.006050794264122916		1950	-
+ru	missing	-	По какому расписанию обновляется наш сервис воркер?	lex				15	-
+ru	missing	-	По какому расписанию обновляется наш сервис воркер?	vector	service/q,local/q,worker/q	0.7480059461475126,0.7405735268408831,0.7391323224799169		2867	-
+ru	missing	-	По какому расписанию обновляется наш сервис воркер?	hybrid	service/q,local/q,worker/q	0.7480059461475126,0.7405735268408831,0.7391323224799169		2760	-
+ru	missing	-	По какому расписанию обновляется наш сервис воркер?	centered	service/q,local/q,worker/q	0.029903697179823108,0.022471277873193585,0.02103007351222741		2658	-
+en	unrelated	-	How do I repair a bicycle chain?	lex				12	-
+en	unrelated	-	How do I repair a bicycle chain?	vector	vector/q,worker/q,scale/q	0.8085862621530382,0.8066656124107594,0.8065605652610436	vector/q,worker/q,scale/q	6050	6051
+en	unrelated	-	How do I repair a bicycle chain?	hybrid	vector/q,worker/q,scale/q	0.8085862621530382,0.8066656124107594,0.8065605652610436	vector/q,worker/q,scale/q	1937	1938
+en	unrelated	-	How do I repair a bicycle chain?	centered	vector/q,worker/q,scale/q	0.02533925983410079,0.023418610091822,0.02331356294210618		1926	-
+ru	unrelated	-	Как починить велосипедную цепь?	lex				13	-
+ru	unrelated	-	Как починить велосипедную цепь?	vector	worker/q,vector/q,deque/q	0.7552642496798787,0.7538291352182952,0.7538052335145599		2165	-
+ru	unrelated	-	Как починить велосипедную цепь?	hybrid	worker/q,vector/q,deque/q	0.7552642496798787,0.7538291352182952,0.7538052335145599		2232	-
+ru	unrelated	-	Как починить велосипедную цепь?	centered	worker/q,vector/q,deque/q	0.0252715657558511,0.02383645129426759,0.02381254959053225		2281	-
+en	unrelated	-	Which spices go into mulled wine?	lex				13	-
+en	unrelated	-	Which spices go into mulled wine?	vector	bubble/q,scale/q,stack/q	0.7551512288482966,0.7487925852356572,0.7487404722450316		1987	-
+en	unrelated	-	Which spices go into mulled wine?	hybrid	bubble/q,scale/q,stack/q	0.7551512288482966,0.7487925852356572,0.7487404722450316		1898	-
+en	unrelated	-	Which spices go into mulled wine?	centered	bubble/q,scale/q,stack/q	0.025270754246154548,0.018912110633515167,0.018859997642889592		1838	-
+ru	unrelated	-	Какие специи кладут в глинтвейн?	lex				13	-
+ru	unrelated	-	Какие специи кладут в глинтвейн?	vector	throttle/q,crop/q,capture/q	0.728417236537986,0.7258055506004174,0.7163600787821144		2193	-
+ru	unrelated	-	Какие специи кладут в глинтвейн?	hybrid	throttle/q,crop/q,capture/q	0.728417236537986,0.7258055506004174,0.7163600787821144		2179	-
+ru	unrelated	-	Какие специи кладут в глинтвейн?	centered	throttle/q,crop/q,capture/q	0.025996433202628233,0.02338474726505968,0.01393927544675666		2007	-
+en	unrelated	-	Why do tides change?	lex	crop/q	40	crop/q	11	11
+en	unrelated	-	Why do tides change?	vector	crop/q,scale/q,bubble/q	0.8464722605992235,0.8326765646352942,0.8309726236342145	crop/q,scale/q,bubble/q	1718	1718
+en	unrelated	-	Why do tides change?	hybrid	crop/q,scale/q,bubble/q	0.8864722605992236,0.8326765646352942,0.8309726236342145	crop/q,scale/q,bubble/q	1674	1674
+en	unrelated	-	Why do tides change?	centered	crop/q,scale/q,bubble/q	0.0390436864558279,0.02524799049189852,0.023544049490818897		1705	-
+ru	unrelated	-	Почему меняются приливы?	lex				16	-
+ru	unrelated	-	Почему меняются приливы?	vector	crop/q,bubble/q,scale/q	0.757770440156592,0.7435613709944977,0.7341834905859133		1829	-
+ru	unrelated	-	Почему меняются приливы?	hybrid	crop/q,bubble/q,scale/q	0.757770440156592,0.7435613709944977,0.7341834905859133		1646	-
+ru	unrelated	-	Почему меняются приливы?	centered	crop/q,bubble/q,scale/q	0.032023075311487514,0.017814006149393213,0.008436125740808764		2011	-
+en	unrelated	-	When should roses be pruned?	lex	session/q	22		14	-
+en	unrelated	-	When should roses be pruned?	vector	deque/q,stack/q,scale/q	0.7654084227120259,0.763846595428386,0.7637732027488676		2020	-
+en	unrelated	-	When should roses be pruned?	hybrid	session/q,deque/q,stack/q	0.7712688013892824,0.7654084227120259,0.763846595428386		1877	-
+en	unrelated	-	When should roses be pruned?	centered	deque/q,stack/q,scale/q	0.01626646770632123,0.01470464042268127,0.014631247743162934		2246	-
+ru	unrelated	-	Когда обрезать розы?	lex				12	-
+ru	unrelated	-	Когда обрезать розы?	vector	scale/q,crop/q,deque/q	0.7398613515173468,0.7347393675012258,0.7343743393767055		2079	-
+ru	unrelated	-	Когда обрезать розы?	hybrid	scale/q,crop/q,deque/q	0.7398613515173468,0.7347393675012258,0.7343743393767055		1788	-
+ru	unrelated	-	Когда обрезать розы?	centered	scale/q,crop/q,deque/q	0.03256577907205549,0.027443795055934528,0.0270787669314142		1594	-
