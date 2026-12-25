@@ -1,0 +1,60 @@
+read	paraphrase	Who loads an absent entry on a read through miss?	Кто подгружает значение при промахе в сквозном кеше чтения?
+read	speech	how does reed threw cashing work	как работает рид тру кэш кэш
+read	near	Which caching pattern fetches missing data instead of deferring writes?	В какой схеме кеш сам читает из базы при промахе вместо отложенной записи?
+read	missing	How big is the read through cache?	Какой объём у кеша сквозного чтения?
+write	paraphrase	Can cached writes finish before disk persistence?	Когда можно подтвердить запись в кеш до сохранения на диск?
+write	speech	what is right behind cashing	что такое райт бихайнд кэш инк
+write	near	Which cache delays writes rather than loading on read misses?	Какой кеш откладывает запись вместо загрузки по промаху чтения?
+write	missing	How often is our write behind cache flushed?	Каков интервал сброса кеша отложенной записи?
+lease	paraphrase	How can exclusive access expire automatically?	Как выдать исключительное право на ресурс на время?
+lease	speech	what is a distributed least	что такое распределённая арен да
+lease	near	Which lock expires unless renewed instead of checking row versions?	Что истекает без продления и не требует сверять версию строки?
+lease	missing	What is the default distributed lease duration?	Какой срок аренды по умолчанию в нашем кластере?
+lock	paraphrase	Why reject a save if the row changed since reading?	Почему при сохранении проверяют версию прочитанной строки?
+lock	speech	how does optimistic logging stop lost updates	как оптимистическая блоки ровка спасает от потери изменений
+lock	near	Which concurrency approach checks versions instead of renewing leases?	Где проверяют версии вместо продления аренды ресурса?
+lock	missing	How many optimistic locking retries are configured?	Сколько повторов настроено при конфликте оптимистической блокировки?
+join	paraphrase	Which join builds a lookup table from the smaller relation?	При каком соединении строят таблицу поиска по меньшему набору?
+join	speech	when to use ash joint	когда нужен хэш джон
+join	near	Which equality join probes a hash table instead of walking sorted rows?	В каком соединении ищут по хешу вместо обхода сортированных строк?
+join	missing	What is the hash join memory budget?	Какой лимит памяти у хеш соединения?
+merge	paraphrase	How can we combine two already ordered relations in one walk?	Как совместить два упорядоченных набора одним проходом?
+merge	speech	how does merch joint work	как работает мёрдж джойн джон
+merge	near	Which join needs sorted inputs instead of a hash table?	Какое соединение опирается на сортировку вместо хеш таблицы?
+merge	missing	When was merge join introduced in our engine?	В какой версии движка появилось соединение слиянием?
+blue	paraphrase	Why duplicate production and switch all traffic in one step?	Зачем дублировать прод и переключать весь трафик сразу?
+blue	speech	what is blew green deployment	что такое блю грин деплой мент
+blue	near	Which rollout cuts over everyone at once instead of a canary group?	Где переключают сразу всех пользователей вместо канареечной группы?
+blue	missing	How much does blue green deployment cost per month?	Сколько в месяц стоит сине зелёное развёртывание?
+canary	paraphrase	How can a few users try a build before everyone else?	Как испытать сборку на небольшой доле аудитории?
+canary	speech	what is a cannery release	что такое канарейка релиз релис
+canary	near	Which release watches a small cohort instead of switching both environments at once?	Какой релиз следит за малой группой вместо переключения всего окружения?
+canary	missing	What percentage did yesterday's canary release reach?	Какой процент охватил вчерашний канареечный релиз?
+trace	paraphrase	How can I follow a single call through several services?	Как проследить один запрос через несколько сервисов?
+trace	speech	what is distributed racing	что такое распределённая трасса ровка
+trace	near	How do I connect spans for one request instead of aggregating latency?	Как связать спаны одного запроса вместо сбора общей статистики задержек?
+trace	missing	Which distributed tracing vendor did we select?	Какого поставщика распределённой трассировки мы выбрали?
+metric	paraphrase	How can I see request durations grouped into ranges?	Как увидеть распределение времени ответа по интервалам?
+metric	speech	what does a late and see histogram show	что показывает гисто грамма задержек
+metric	near	Which chart counts slow requests by bucket rather than tracing one?	Какой график считает запросы по диапазонам задержки вместо трассировки одного?
+metric	missing	What are our latency histogram bucket boundaries?	Какие границы интервалов у нашей гистограммы задержек?
+fan	paraphrase	How can every listener group receive the same event?	Как доставить событие каждой группе подписчиков?
+fan	speech	how does pub leash subscribe work	как работает паб саб сап
+fan	near	Which broker pattern broadcasts instead of dividing work across consumers?	Как брокеру разослать копии вместо разделения задач между потребителями?
+fan	missing	How long does our publish subscribe broker retain events?	Сколько времени наш брокер подписок хранит события?
+work	paraphrase	How can several workers divide up queued jobs?	Как распределять задания из очереди между исполнителями?
+work	speech	what are completing consumers	что такое конкурирующие потреби тели
+work	near	Which queue pattern assigns just one worker instead of broadcasting copies?	Как назначить одного обработчика из очереди вместо рассылки копий?
+work	missing	Which library implements competing consumers here?	Какой библиотекой у нас реализованы конкурирующие потребители?
+zone	paraphrase	How does a secondary name server obtain its records?	Откуда второй сервер имён берёт записи зоны?
+zone	speech	what is a dee en ess sewn transfer	как идёт трансфер зоны дэ эн эсс
+zone	near	How do DNS servers copy zones rather than age out cached records?	Как DNS серверы копируют зоны вместо удаления устаревших записей кеша?
+zone	missing	Who owns DNS support?	Кто отвечает за поддержку DNS?
+expire	paraphrase	When must a resolver ask again for a cached record?	Что определяет срок хранения записи у резолвера?
+expire	speech	what does dee en ess tea tea el control	что задаёт днс ти ти эль эль
+expire	near	Which DNS field limits cache lifetime instead of copying zones?	Какое поле DNS ограничивает жизнь кеша вместо передачи зон?
+expire	missing	What DNS TTL did we set for the homepage?	Какой TTL записи DNS задан для главной страницы?
+-	unrelated	How do I tune a violin?	Как настроить скрипку?
+-	unrelated	Which herbs tolerate frost?	Какие травы выдерживают заморозки?
+-	unrelated	Why is the ocean salty?	Почему океан солёный?
+-	unrelated	Where can I rent a kayak?	Где арендовать байдарку?

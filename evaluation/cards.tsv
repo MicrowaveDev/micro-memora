@@ -1,0 +1,20 @@
+dev	pool	Why use a connection pool?	Reuse open database connections across requests to avoid repeated handshakes.
+dev	thread	What is a thread pool?	A fixed set of workers executes submitted tasks without spawning a thread per job.
+dev	size	What does a covering index store?	All columns needed by a query so it can skip table reads.
+dev	flag	How do feature flags work?	A switch enables selected functionality independently of shipping code.
+dev	sort	What makes a sort stable?	Records with equal keys keep their original order.
+test	read	What is read through caching?	On a miss the cache itself fetches the value from storage and saves it.
+test	write	How does write behind caching work?	The cache acknowledges updates before asynchronously flushing them to persistent storage.
+test	lease	What is a distributed lease?	A holder gets exclusive use of a resource until a deadline unless renewed.
+test	lock	How does optimistic locking prevent lost updates?	Compare a row version at commit and reject writes based on stale versions.
+test	join	When is a hash join useful?	For equality joins build a hash table on the smaller input and probe it with the other.
+test	merge	How does a merge join work?	Walk two inputs ordered by the join key together to find matching records.
+test	blue	What is blue green deployment?	Run two complete environments and switch traffic to the new one at once.
+test	canary	What is a canary release?	Expose a new build to a small fraction of users and monitor errors before widening rollout.
+test	trace	What is distributed tracing?	Connect spans under one trace ID to follow a request across services.
+test	metric	What does a latency histogram show?	Bucket counts capture the distribution of response times across requests.
+test	fan	How does publish subscribe messaging work?	A broker sends a copy of each event to every subscribed group.
+test	work	How do competing consumers work?	Workers share a queue and each task goes to one worker at a time.
+test	zone	What is a DNS zone transfer?	A secondary name server copies zone records from the primary.
+test	expire	What does DNS TTL control?	Resolvers cache a record for the specified number of seconds before asking again.
+test	blank	Who owns DNS support?
